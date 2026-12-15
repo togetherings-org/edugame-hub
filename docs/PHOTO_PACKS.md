@@ -1,7 +1,7 @@
 # Photo packs
 
 Photo packs hold the street photos for games that use the `photo-guess` service, such as
-[BeaconHunt](https://github.com/togetherings/beacon-hunt). Each pack covers one region of the
+[BeaconHunt](https://github.com/togetherings-org/beacon-hunt). Each pack covers one region of the
 world (for example West Africa). A game plays photos from every pack on the device, either on
 the whole world map or on one continent's map.
 

@@ -17,7 +17,7 @@ classroom laptop, a Raspberry Pi, or a server on a local network.
 ## Install
 
 Download `edugame-hub-standalone-<version>.tar.gz` from the
-[latest release](https://github.com/togetherings/edugame-hub/releases/latest), copy it to the
+[latest release](https://github.com/togetherings-org/edugame-hub/releases/latest), copy it to the
 computer, and run:
 
 ```bash
@@ -27,7 +27,7 @@ cd edugame-hub-standalone-*
 ~/edugame-hub/venv/bin/edugame-hub serve --data ~/edugame-hub/data
 ```
 
-With internet, `pip install "edugame-hub[wikipedia] @ git+https://github.com/togetherings/edugame-hub"`
+With internet, `pip install "edugame-hub[wikipedia] @ git+https://github.com/togetherings-org/edugame-hub"`
 works too.
 
 The first start prints a link like `http://localhost:8080/admin?setup=...`: open it to set the

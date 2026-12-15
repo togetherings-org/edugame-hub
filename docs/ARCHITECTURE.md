@@ -32,7 +32,7 @@ The manifest's `type` says which kind a game is (`manifest.py`, [GAME_FORMAT.md]
   `photo-guess`, `smoke-signals`), because the server runs the rules, keeps the answers or brings
   players together.
 
-Saved and Scored Games are made with [Edugame Kit](https://github.com/togetherings/edugame-kit)
+Saved and Scored Games are made with [Edugame Kit](https://github.com/togetherings-org/edugame-kit)
 and reach learners through Kolibri Studio, as HTML5 apps in channels, played in Learn (and
 outside Kolibri altogether). For Scored Games in channels, the plugin only reads the scores they
 save, to show scoreboards (`channel.py`, [CHANNEL_GAMES.md](CHANNEL_GAMES.md)). Saved Games in

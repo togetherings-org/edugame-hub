@@ -5,7 +5,7 @@
 # this machine, e.g. on Internet-in-a-Box. Safe to run again: it updates to the
 # newest release and leaves your games and results alone.
 #
-#   Online:   curl -fsSL https://raw.githubusercontent.com/togetherings/edugame-hub/main/install.sh | sudo bash
+#   Online:   curl -fsSL https://raw.githubusercontent.com/togetherings-org/edugame-hub/main/install.sh | sudo bash
 #   Version:  ... | sudo bash -s -- --version 0.1.0
 #   Offline:  unpack the offline bundle, then:  sudo ./install.sh
 #   Remove:   sudo ./install.sh --uninstall
@@ -20,7 +20,7 @@
 #   --uninstall     disable and remove the plugin (results stay in Kolibri's database)
 set -euo pipefail
 
-REPO="togetherings/edugame-hub"
+REPO="togetherings-org/edugame-hub"
 PACKAGE="edugame-hub"
 PLUGIN="edugame_hub"
 VERSION=""

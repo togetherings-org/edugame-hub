@@ -8,7 +8,7 @@ Edugame Hub has three kinds of game. The `type` field in the manifest says which
 | **Scored Games** | `"scored"` | Progress and scores, for scoreboards | Through Kolibri Studio, in a channel |
 | **Server Games** | `"server"` | Progress and scores worked out by the server | Installed on the games page |
 
-**Saved and Scored Games are made with [Edugame Kit](https://github.com/togetherings/edugame-kit)**
+**Saved and Scored Games are made with [Edugame Kit](https://github.com/togetherings-org/edugame-kit)**
 and added to Kolibri through Kolibri Studio. The kit builds one zip that works in Kolibri channels,
 on the Edugame Hub scoreboards, in Moodle and other learning systems, RACHEL, Sugarizer and
 Kiwix, and adds the right `edugame-hub.json` for you. See [CHANNEL_GAMES.md](CHANNEL_GAMES.md).

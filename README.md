@@ -3,15 +3,15 @@
 Edugame Hub is a plugin for [Kolibri](https://learningequality.org/kolibri/) that adds a games
 page, scoreboards, challenges, and multiplayer games. It also runs on its own, without Kolibri
 (see [Without Kolibri](#without-kolibri)). Anyone can make games for it, most easily
-with [Edugame Kit](https://github.com/togetherings/edugame-kit) and
-[Edugame Template](https://github.com/togetherings/edugame-template). It works fully offline and
+with [Edugame Kit](https://github.com/togetherings-org/edugame-kit) and
+[Edugame Template](https://github.com/togetherings-org/edugame-template). It works fully offline and
 is built with [Internet-in-a-Box](https://internet-in-a-box.org/) in mind.
 
-- Edugame Hubs site: <https://togetherings.github.io/edugame-hub/>
-- Kit docs and examples: <https://togetherings.github.io/edugame-kit/>
-- All our games and tools: <https://togetherings.github.io/>
+- Edugame Hubs site: <https://faya.togetherings.org/edugame-hub/>
+- Kit docs and examples: <https://faya.togetherings.org/edugame-kit/>
+- All our games and tools: <https://faya.togetherings.org/>
 
-Edugame Hub is made by [Togetherings](https://github.com/togetherings), the makers of Faya Games.
+Edugame Hub is made by [Togetherings](https://github.com/togetherings-org), the makers of Faya Games.
 It's an independent project, not made by or connected with Learning Equality, the makers of
 Kolibri.
 
@@ -25,7 +25,7 @@ Kolibri.
 - **Saved and Scored Games are added through Kolibri Studio**, as ordinary HTML5 apps in a
   channel. Learners open them from Learn (also offline in the Kolibri app), coaches assign them
   in lessons, and the games page shows Scored Games' scoreboards from the scores they save. Make
-  them with [Edugame Kit](https://github.com/togetherings/edugame-kit).
+  them with [Edugame Kit](https://github.com/togetherings-org/edugame-kit).
 - **Server Games are installed on the games page**, because they can't go through Studio.
 - **Challenges.** Coaches set a game up for a class, with its own settings, dates and scoreboard.
 - **Learners sign in with Kolibri.** Results are saved to their account.
@@ -39,16 +39,16 @@ Kolibri.
 
 | Game | Kind | What it is | Where to get it |
 |---|---|---|---|
-| **Wiki BLAZE** (Browsing Links A-to-Z Exploration) | Server Game | Race from one Wikipedia article to another by following links, using the Wikipedia file already on the device. See [docs/WIKI_BLAZE.md](docs/WIKI_BLAZE.md). | Attached to each [release](https://github.com/togetherings/edugame-hub/releases) here |
-| **[BeaconHunt](https://github.com/togetherings/beacon-hunt)** | Server Game | Guess where in the world a street photo was taken. | Its releases |
-| **Smoke Signals** (Sketches Morph Oddly, Kindling Excitement) | Server Game | A drawing and guessing game for a group: write something, the next player draws it, the next guesses the drawing, and so on. See [docs/SMOKE_SIGNALS.md](docs/SMOKE_SIGNALS.md). | Attached to each [release](https://github.com/togetherings/edugame-hub/releases) here |
-| **[Lessons In Typing](https://github.com/togetherings/lit)** (LIT) | Scored Game | Touch-typing lessons in several languages and keyboard layouts, scored by accuracy and speed. | Its releases, through Kolibri Studio |
-| **[Studies In Geography](https://github.com/togetherings/singe)** (SINGE) | Scored Game | Find regions, capitals and flags on maps. | Its releases, through Kolibri Studio |
-| **[Sparkle](https://github.com/togetherings/sparkle)** | Scored Game | Guess the hidden word from letter clues: a new word every day, plus practice words. | Its releases |
-| **[BoBo Na Mi](https://github.com/togetherings/bobo-na-mi)** | Saved Game | Push words to change the rules and solve puzzles. | Coming soon |
-| **[Number Hunt and Memory Match](https://github.com/togetherings/edugame-kit/tree/main/examples)** | Scored Games | Small example games. | Edugame Kit |
+| **Wiki BLAZE** (Browsing Links A-to-Z Exploration) | Server Game | Race from one Wikipedia article to another by following links, using the Wikipedia file already on the device. See [docs/WIKI_BLAZE.md](docs/WIKI_BLAZE.md). | Attached to each [release](https://github.com/togetherings-org/edugame-hub/releases) here |
+| **[BeaconHunt](https://github.com/togetherings-org/beacon-hunt)** | Server Game | Guess where in the world a street photo was taken. | Its releases |
+| **Smoke Signals** (Sketches Morph Oddly, Kindling Excitement) | Server Game | A drawing and guessing game for a group: write something, the next player draws it, the next guesses the drawing, and so on. See [docs/SMOKE_SIGNALS.md](docs/SMOKE_SIGNALS.md). | Attached to each [release](https://github.com/togetherings-org/edugame-hub/releases) here |
+| **[Lessons In Typing](https://github.com/togetherings-org/lit)** (LIT) | Scored Game | Touch-typing lessons in several languages and keyboard layouts, scored by accuracy and speed. | Its releases, through Kolibri Studio |
+| **[Studies In Geography](https://github.com/togetherings-org/singe)** (SINGE) | Scored Game | Find regions, capitals and flags on maps. | Its releases, through Kolibri Studio |
+| **[Sparkle](https://github.com/togetherings-org/sparkle)** | Scored Game | Guess the hidden word from letter clues: a new word every day, plus practice words. | Its releases |
+| **[BoBo Na Mi](https://github.com/togetherings-org/bobo-na-mi)** | Saved Game | Push words to change the rules and solve puzzles. | Coming soon |
+| **[Number Hunt and Memory Match](https://github.com/togetherings-org/edugame-kit/tree/main/examples)** | Scored Games | Small example games. | Edugame Kit |
 
-**[Edugame Kit](https://github.com/togetherings/edugame-kit)** is how Saved and Scored Games are
+**[Edugame Kit](https://github.com/togetherings-org/edugame-kit)** is how Saved and Scored Games are
 made: one zip that works in Kolibri channels, the Edugame Hub scoreboards, Moodle and other
 learning systems, RACHEL, Sugarizer and Kiwix.
 
@@ -62,11 +62,11 @@ Edugame Hub needs Kolibri on Linux, such as Internet-in-a-Box on a Raspberry Pi.
 **With internet**, run this on the Kolibri server:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/togetherings/edugame-hub/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/togetherings-org/edugame-hub/main/install.sh | sudo bash
 ```
 
 **Without internet**, download `edugame-hub-kolibri-<version>.tar.gz` from the
-[latest release](https://github.com/togetherings/edugame-hub/releases/latest) on another
+[latest release](https://github.com/togetherings-org/edugame-hub/releases/latest) on another
 computer and copy it over. Then, on the server:
 
 ```bash
@@ -87,7 +87,7 @@ account, and come straight back to the games page afterwards.
 ### Without Kolibri
 
 Download `edugame-hub-standalone-<version>.tar.gz` from the
-[latest release](https://github.com/togetherings/edugame-hub/releases/latest), then:
+[latest release](https://github.com/togetherings-org/edugame-hub/releases/latest), then:
 
 ```bash
 tar xzf edugame-hub-standalone-*.tar.gz
@@ -121,7 +121,7 @@ sudo -u kolibri KOLIBRI_HOME=/library/kolibri kolibri manage edugame_hub_check
 
 ## Making games
 
-- **Saved and Scored Games:** start with [Edugame Kit](https://github.com/togetherings/edugame-kit).
+- **Saved and Scored Games:** start with [Edugame Kit](https://github.com/togetherings-org/edugame-kit).
   To show scoreboards for an existing HTML5 app that saves scores its own way in SCORM
   `cmi.suspend_data`, add an `edugame-hub.json` that says how to read them: see
   **[docs/CHANNEL_GAMES.md](docs/CHANNEL_GAMES.md)**.

@@ -11,7 +11,7 @@ Every game is a zip file with a ``edugame-hub.json`` at its root. The
   BeaconHunt): the server runs the rules, so they can't work offline or
   anywhere else. They use one of the plugin's services.
 
-Saved and Scored Games are made with Edugame Kit (github.com/togetherings/edugame-kit)
+Saved and Scored Games are made with Edugame Kit (github.com/togetherings-org/edugame-kit)
 and added to Kolibri through Kolibri Studio, in a channel. The games page shows
 Scored Games' scoreboards from the data they save (docs/CHANNEL_GAMES.md).
 Server Games, which can't go through Studio, are installed on the games page

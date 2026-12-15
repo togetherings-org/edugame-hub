@@ -18,7 +18,7 @@ To add one:
 2. Fill in the title, language and license, and publish the channel.
 3. On the Kolibri device, import the channel (or update it).
 
-The easiest way to make these games is [Edugame Kit](https://github.com/togetherings/edugame-kit):
+The easiest way to make these games is [Edugame Kit](https://github.com/togetherings-org/edugame-kit):
 its zips already have an `edugame-hub.json` and save scores the way Edugame Hub reads them.
 This page explains how that works, and how to make an existing HTML5 app a Scored Game.
 
