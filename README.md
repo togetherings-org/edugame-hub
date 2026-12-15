@@ -43,10 +43,13 @@ Kolibri.
 | **[BeaconHunt](https://github.com/togetherings-org/beacon-hunt)** | Server Game | Guess where in the world a street photo was taken. | Its releases |
 | **Smoke Signals** (Sketches Morph Oddly, Kindling Excitement) | Server Game | A drawing and guessing game for a group: write something, the next player draws it, the next guesses the drawing, and so on. See [docs/SMOKE_SIGNALS.md](docs/SMOKE_SIGNALS.md). | Attached to each [release](https://github.com/togetherings-org/edugame-hub/releases) here |
 | **[Lessons In Typing](https://github.com/togetherings-org/lit)** (LIT) | Scored Game | Touch-typing lessons in several languages and keyboard layouts, scored by accuracy and speed. | Its releases, through Kolibri Studio |
-| **[Studies In Geography](https://github.com/togetherings-org/singe)** (SINGE) | Scored Game | Find regions, capitals and flags on maps. | Its releases, through Kolibri Studio |
+| **[Singe Maps](https://github.com/togetherings-org/singe)** (Singe: Studies in Geography) | Scored Game | Find regions, capitals and flags on maps. | Its releases, through Kolibri Studio |
 | **[Sparkle](https://github.com/togetherings-org/sparkle)** | Scored Game | Guess the hidden word from letter clues: a new word every day, plus practice words. | Its releases |
-| **[BoBo Na Mi](https://github.com/togetherings-org/bobo-na-mi)** | Saved Game | Push words to change the rules and solve puzzles. | Coming soon |
+| **[Bobo na Mi](https://github.com/togetherings-org/bobo-na-mi)** | Saved Game | Push words to change the rules and solve puzzles. | Coming soon |
 | **[Number Hunt and Memory Match](https://github.com/togetherings-org/edugame-kit/tree/main/examples)** | Scored Games | Small example games. | Edugame Kit |
+
+Wiki BLAZE and Smoke Signals each say what they do so that everyone can play them, and what they don't do yet, in
+`games/wiki-blaze/ACCESSIBILITY.md` and `games/smoke-signals/ACCESSIBILITY.md`.
 
 **[Edugame Kit](https://github.com/togetherings-org/edugame-kit)** is how Saved and Scored Games are
 made: one zip that works in Kolibri channels, the Edugame Hub scoreboards, Moodle and other
