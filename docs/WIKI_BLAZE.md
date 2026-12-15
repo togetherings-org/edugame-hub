@@ -8,7 +8,7 @@ Kiwix).
 ## Setting it up (administrators)
 
 1. **Install the game.** On the games page, open **Setup**, choose `org.togetherings.wiki-blaze-<version>.zip`
-   (attached to each [release](https://github.com/togetherings/edugame-hub/releases)) and click
+   (attached to each [release](https://github.com/togetherings-org/edugame-hub/releases)) and click
    **Install**.
 2. **Choose the Wikipedia file.** Still on Setup, under *Wikipedia file for Wiki BLAZE*, pick the
    `.zim` file. Files in `/library/zims/content` (where IIAB keeps them) are listed; choose

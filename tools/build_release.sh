@@ -45,7 +45,7 @@ Edugame Hub $VERSION for Kolibri - offline installer
    .zip file. (Or copy the .zip files into Kolibri's games folder, shown at
    the end of the install.)
 
-https://github.com/togetherings/edugame-hub
+https://github.com/togetherings-org/edugame-hub
 EOF
 tar -czf "dist/edugame-hub-kolibri-$VERSION.tar.gz" -C dist "edugame-hub-kolibri-$VERSION"
 
@@ -74,7 +74,7 @@ Edugame Hub $VERSION on its own (without Kolibri)
    games on the Setup page: the .zip files in games/ here, or any game made
    with Edugame Kit.
 
-https://github.com/togetherings/edugame-hub
+https://github.com/togetherings-org/edugame-hub
 EOF
 tar -czf "dist/edugame-hub-standalone-$VERSION.tar.gz" -C dist "edugame-hub-standalone-$VERSION"
 rm -rf "$BUNDLE" "$SOLO"

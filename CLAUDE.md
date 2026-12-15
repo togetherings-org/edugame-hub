@@ -23,7 +23,7 @@
   Releases are published by a person in GitHub's Releases page (tag `vX.Y.Z`); the Release
   workflow then builds and attaches the files. Claude sessions can't create tags or releases.
 - Three kinds of game (manifest `type`): Saved, Scored and Server Games. Saved and Scored Games are
-  made with edugame-kit (github.com/togetherings/edugame-kit) and reach Kolibri through Kolibri Studio
+  made with edugame-kit (github.com/togetherings-org/edugame-kit) and reach Kolibri through Kolibri Studio
   (channels); Server Games use a service here and are installed on the games page. In Kolibri, docs
   should send Saved and Scored Games through Studio, not the Setup page; the standalone server installs
   every kind on the Setup page.
@@ -38,5 +38,5 @@
   plugin (Wiki BLAZE, Smoke Signals); it gets its own repository when it has its own tools,
   content or licensing (BeaconHunt).
 - Writing style for anything users see: plain words, sentence case, active voice.
-- BeaconHunt (github.com/togetherings/beacon-hunt) uses the photo-guess service; the photo-pack
+- BeaconHunt (github.com/togetherings-org/beacon-hunt) uses the photo-guess service; the photo-pack
   format in docs/PHOTO_PACKS.md is shared with its pack tool, so change both together.

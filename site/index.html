@@ -30,14 +30,14 @@ footer{margin:3rem 0 2rem;color:var(--muted);font-size:.92rem;border-top:1px sol
   <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="7" width="28" height="18" rx="9" fill="#3b3fc4"/>
   <path d="M9 13.5h3v-3h2.5v3h3V16h-3v3H12v-3H9z" fill="#fff"/><circle cx="22" cy="13.5" r="1.9" fill="#f0b400"/><circle cx="25" cy="17.5" r="1.9" fill="#fff"/></svg>
   <b>Edugame Hub</b>
-  <nav><a href="#install">Install</a><a href="#make">Make games</a><a href="https://github.com/togetherings/edugame-hub">Code</a></nav>
+  <nav><a href="#install">Install</a><a href="#make">Make games</a><a href="https://github.com/togetherings-org/edugame-hub">Code</a></nav>
 </div></header>
 <main class="wrap">
   <h1>Learning games, with scoreboards and challenges, that work offline</h1>
   <p class="lead">Edugame Hub adds a games page, scoreboards, challenges, and multiplayer games to
   <a href="https://learningequality.org/kolibri/">Kolibri</a>. It also runs on its own, on any computer with Python.
   Anyone can make games for it.</p>
-  <p><a class="button" href="https://github.com/togetherings/edugame-hub/releases/latest">Download the latest release</a></p>
+  <p><a class="button" href="https://github.com/togetherings-org/edugame-hub/releases/latest">Download the latest release</a></p>
 
   <div class="cards">
     <div class="card"><h3>Three kinds of game</h3><p><b>Saved Games</b> keep each player's progress. <b>Scored Games</b> also
@@ -52,25 +52,25 @@ footer{margin:3rem 0 2rem;color:var(--muted);font-size:.92rem;border-top:1px sol
   <h2 id="install">Install</h2>
   <div class="cards">
     <div class="card"><h3>In Kolibri</h3><p>On the Kolibri server:</p>
-<pre>curl -fsSL https://raw.githubusercontent.com/togetherings/edugame-hub/main/install.sh | sudo bash</pre>
+<pre>curl -fsSL https://raw.githubusercontent.com/togetherings-org/edugame-hub/main/install.sh | sudo bash</pre>
       <p>Without internet, use <code>edugame-hub-kolibri-&lt;version&gt;.tar.gz</code> from the release. Then open
       <b>Games</b> in Kolibri's menu.</p></div>
     <div class="card"><h3>On its own</h3><p>Unpack <code>edugame-hub-standalone-&lt;version&gt;.tar.gz</code> from the release, then:</p>
 <pre>./install.sh
 ~/edugame-hub/venv/bin/edugame-hub serve --data ~/edugame-hub/data</pre>
       <p>Players choose a nickname; one administrator password looks after the rest.
-      <a href="https://github.com/togetherings/edugame-hub/blob/main/docs/STANDALONE.md">More about running it on its own</a>.</p></div>
+      <a href="https://github.com/togetherings-org/edugame-hub/blob/main/docs/STANDALONE.md">More about running it on its own</a>.</p></div>
   </div>
 
   <h2 id="make">Make games</h2>
-  <p>Saved and Scored Games are easiest to make with <a href="https://togetherings.github.io/edugame-kit/">Edugame Kit</a>:
-  start from <a href="https://github.com/togetherings/edugame-template">Edugame Template</a>, and the kit builds one zip that
+  <p>Saved and Scored Games are easiest to make with <a href="https://faya.togetherings.org/edugame-kit/">Edugame Kit</a>:
+  start from <a href="https://github.com/togetherings-org/edugame-template">Edugame Template</a>, and the kit builds one zip that
   works in Edugame Hub, Kolibri channels, Moodle, and more. Server Games use the hub's SDK and one of its services:
-  see the <a href="https://github.com/togetherings/edugame-hub/blob/main/docs/GAME_FORMAT.md">game format</a> and
-  <a href="https://github.com/togetherings/edugame-hub/blob/main/docs/SCORING.md">scoring</a>.</p>
-  <p>Looking for games to play? See <a href="https://togetherings.github.io/">all our games and tools</a>.</p>
+  see the <a href="https://github.com/togetherings-org/edugame-hub/blob/main/docs/GAME_FORMAT.md">game format</a> and
+  <a href="https://github.com/togetherings-org/edugame-hub/blob/main/docs/SCORING.md">scoring</a>.</p>
+  <p>Looking for games to play? See <a href="https://faya.togetherings.org/">all our games and tools</a>.</p>
 
-  <footer>Edugame Hub is made by <a href="https://github.com/togetherings">Togetherings</a>, the makers of Faya Games.
+  <footer>Edugame Hub is made by <a href="https://github.com/togetherings-org">Togetherings</a>, the makers of Faya Games.
   It's an independent project, not made by or connected with Learning Equality, the makers of Kolibri.
   MIT licence.</footer>
 </main>

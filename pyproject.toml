@@ -26,8 +26,8 @@ dependencies = []
 wikipedia = ["libzim>=3.1"]
 
 [project.urls]
-Homepage = "https://github.com/togetherings/edugame-hub"
-Issues = "https://github.com/togetherings/edugame-hub/issues"
+Homepage = "https://github.com/togetherings-org/edugame-hub"
+Issues = "https://github.com/togetherings-org/edugame-hub/issues"
 
 [project.scripts]
 edugame-hub-pack = "edugame_hub.pack:main"

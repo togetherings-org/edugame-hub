@@ -20,7 +20,7 @@ choose another on the Setup page). One pack per region, for example
     LICENSE.txt    the photos' license
     CREDITS.txt    who took each photo
 
-Packs are made with BeaconHunt's pack tool (github.com/togetherings/beacon-hunt).
+Packs are made with BeaconHunt's pack tool (github.com/togetherings-org/beacon-hunt).
 The places (with their locations) never reach the browser: the server picks
 them and sends only the photos, with any GPS data inside the files removed.
 """

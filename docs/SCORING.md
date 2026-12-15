@@ -3,7 +3,7 @@
 Every Scored Game and Server Game has a `scoring` section in its `edugame-hub.json`. It says what
 the scores are, how they're ranked, and which scoreboards there are. The same section is used on
 the games page (free play and challenges) and for Scored Games in Kolibri channels. Games made
-with [Edugame Kit](https://github.com/togetherings/edugame-kit) get it from their `edugame.json`.
+with [Edugame Kit](https://github.com/togetherings-org/edugame-kit) get it from their `edugame.json`.
 
 ## One score
 

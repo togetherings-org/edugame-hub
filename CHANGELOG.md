@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+
+- The repositories moved to the `togetherings-org` organization: the installer (`install.sh`), the release
+  notes, the Pages site, the docs and the package's links now use `github.com/togetherings-org/...`, and site links
+  `https://faya.togetherings.org/...`.
+
 ## 0.3.0
 
 **Kolibri Games is now Edugame Hub.** Nothing has been released to users under the old name, so
