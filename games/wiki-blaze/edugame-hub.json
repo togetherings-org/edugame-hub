@@ -54,5 +54,6 @@
   "authors": [
     "Togetherings"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "catalogue": {"category": "game", "kolibri": {"categories": ["reading_comprehension"], "activities": ["explore", "read"]}, "themes": ["our-world"], "players": "solo", "try_next": ["beacon-hunt"], "subtitle": {"en": "Wikipedia link race", "fr": "Course de liens sur Wikipédia"}}
 }
