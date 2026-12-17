@@ -3500,6 +3500,7 @@ Direct_participation_program
 Direct_public_offering
 Direct-to-consumer
 Director_(business)
+Disintermediation
 Disruptive_innovation
 Distribution_(marketing)
 Dividend
@@ -6170,6 +6171,7 @@ Oil_painting
 Painting
 Photography
 Printmaking
+Old_master_print
 Stained_glass
 Visual_arts
 Watercolor_painting
@@ -6183,6 +6185,7 @@ Buddhist_art
 Constructivism_(art)
 Cubism
 Expressionism
+Neo-expressionism
 Impressionism
 Italian_Renaissance
 Neoclassicism
@@ -6400,6 +6403,7 @@ Eurovision_Song_Contest
 Gregorian_chant
 Live_Aid
 Music_of_Africa
+Music_of_Sudan
 Music_of_India
 Music_of_the_Trecento
 Rapping
@@ -6712,9 +6716,11 @@ Clown
 Contact_juggling
 Contortion
 Corde_lisse
+Cradle_(circus_act)
 Cyr_wheel
 Danish_Pole
 Devil_Sticks
+Diabolo
 Static_trapeze
 Fire_performance
 Color_guard_(flag_spinning)
@@ -6886,6 +6892,7 @@ Tatting
 Lucet
 Macramé
 Chinese_knotting
+Double_knot
 Sennit
 Brading
 Needle_Point
@@ -7091,6 +7098,7 @@ Funk
 Hip_hop_music
 Latin_music
 Pop_music
+Indo_pop
 Punk_rock
 Soul_music
 Polka
@@ -7267,16 +7275,17 @@ Lourve
 National_museum_of_china
 Tate_modern
 Vatican_museums
-Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa
+Museo_Nacional_Centro_de_Arte_Reina_Sofía
 Russian
 Metropolitan_Museum_of_Art
 21st_Century_Museum_of_Contemporary_Art,_Kanazawa
 Hermitage_Museum
-Mus%C3%A9e_National_d%27Art_Moderne
+Musée_National_d'Art_Moderne
 Tretyakov_Gallery
 Musée_d_Orsay
 Museo_del_Prado
 Museum_of_New_Zealand_Te_Papa_Tongarewa
+Museum_of_African_Heritage
 Centro_Cultural_Banco_do_Brasil
 National_Museum_of_Korea
 National_Gallery_Singapore
@@ -7298,7 +7307,7 @@ Tokyo_Metropolitan_Art_Museum
 National_Museum_of_Modern_and_Contemporary_Art
 Kunsthistorisches_Museum
 ARoS_Aarhus_Kunstmuseum
-Mus%C3%A9e_du_Quai_Branly_%E2%80%93_Jacques_Chirac
+Musée_du_Quai_Branly_–_Jacques_Chirac
 Grand_Palais
 National_Portrait_Gallery
 Moscow_Kremlin_Museums
@@ -7549,6 +7558,7 @@ Kano_school
 Shijo_school
 Arabic_miniature
 Mughal_painting
+Indian_art
 ottoman_miniature
 Persian_miniature
 Pattachitra
@@ -7584,7 +7594,7 @@ plan_(drawing)
 structural_drawing
 Mechanical_systems_drawing
 Perspective_control
-Trompe-l%27%C5%93il
+Trompe-l'œil
 Airbrush_Technique
 aerial_perspective
 Acrylic_painting_techniques
@@ -7648,7 +7658,7 @@ Mural
 Nerikomi
 Paint_by_number
 Pholage
-Plique-%C3%A0-jour
+Plique-à-jour
 pointille
 Repoussé_and_chasing
 Pointillism
@@ -7889,7 +7899,7 @@ Great_Spotted_Woodpecker
 Great_Tit
 Great_white_shark
 Greater_cane_rat
-Gr%C3%A9vy%27s_zebra
+Grévy's_zebra
 Grey_reef_shark
 Grey_seal
 Gull
@@ -8711,6 +8721,7 @@ Decolonisation_of_Africa
 HIV_AIDS_in_Africa
 Intergovernmental_Panel_on_Climate_Change
 Niger_Congo_languages
+Nilo-Saharan_languages
 Religion_in_Africa
 Spearfishing
 Sustainable_Development_Goals
@@ -9051,7 +9062,7 @@ Volcanic_pipe
 Volcano
 Agricultural_land‎
 Bodies_of_water‎
-Earth%27s_crustal_evolution
+Earth's_crustal_evolution
 Evaporation
 Geosphere
 Magma_ocean
@@ -9421,10 +9432,10 @@ Economy_of_South_Sudan
 Economy_of_the_Comoros
 Tragedy_of_the_commons
 Fortune_Global_500
-%27Neile_Alina_%27Mantoa_Fanana
-%27Mamoshebi_Kabi
+'Neile_Alina_'Mantoa_Fanana
+'Mamoshebi_Kabi
 Mathabiso_Lepono
-%27Mantšebo
+'Mantšebo
 Sport_management
 Sports_journalism
 Journalism
