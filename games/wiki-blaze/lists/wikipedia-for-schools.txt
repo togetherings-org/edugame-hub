@@ -1,9 +1,10 @@
 # Wikipedia for Schools article list (English), curated by SolarSpell (list dated 29 April 2026).
+# Tidied in December 2026: one title per line with _ for spaces, no duplicates, no #section parts,
+# and without three lines that weren't titles (0, 1, and ERROR). Also the article list for building
+# a Wikipedia for Schools ZIM with mwoffliner (docs/WIKI_BLAZE.md).
 # Wiki BLAZE's default list: learners can only visit these articles, and random
 # start and goal pairs are picked from them. One title per line, as in Wikipedia
 # addresses (spaces may be written as _). Lines starting with # are ignored.
-0
-1
 Abacus
 Absolute_value
 Abstract_algebra
@@ -545,7 +546,6 @@ Super_Smash_Bros._Ultimate
 Super_Mario_World
 Frogger
 Grand_Theft_Auto:_Vice_City
-ERROR
 Brain_Age
 Super_Mario_Bros._3
 Brute-force_attack
@@ -720,7 +720,7 @@ FP
 Franz_Lisp
 FreeBASIC
 Runes
-F_Sharp_(programming_language)#
+F_Sharp_(programming_language)
 Gams_(disambiguation)
 Gap
 G-code
@@ -1016,7 +1016,7 @@ Red
 Redcode
 Refal
 Rexx
-Color_appearance_model#RLAB
+Color_appearance_model
 Roop
 RPG
 RPL
@@ -2439,7 +2439,6 @@ Chișinău
 Podgorica
 Pristina
 Riga
-San Marino
 Skopje
 Sofia
 Tallinn
@@ -2549,7 +2548,7 @@ Geographical_feature
 Glossary_of_geography_terms
 Glossary_of_landforms
 History_of_Earth
-Indian Ocean
+Indian_Ocean
 Isthmus
 Land
 Landform
@@ -2615,7 +2614,7 @@ Tegucigalpa
 Apia
 Nukuʻalofa
 Palikir
-Port Vila
+Port_Vila
 Suva
 Adelaide
 Gold_Coast,_Queensland
@@ -3123,7 +3122,7 @@ Value-added_reseller
 Loyalty_business_model
 Monopolistic_competition
 Multi-level_marketing
-Network_effects business_model
+Network_effects_business_model
 Online_auction_business_model
 media_cooperative
 Premium_business_model
@@ -3134,12 +3133,12 @@ Servitization_of_products_business_model
 Subscription_business_model
 Network_Orchestrators_Companies
 Virtual_business_model
-Master_of Business Administration
-Bachelor's degree
-Associate degree
-Master's degree
-Academic degree
-Business education
+Master_of_Business_Administration
+Bachelor's_degree
+Associate_degree
+Master's_degree
+Academic_degree
+Business_education
 Master_of_Bioscience_Enterprise
 Master_of_Business_Communication
 Master_of_Business_and_Management
@@ -6165,184 +6164,178 @@ Windows_Phone_Store
 Yahoo!_Games
 Zune_software
 List_of_programming_languages
-Arts and crafts
+Arts_and_crafts
 Calligraphy
 Drawing
 Kitsch
 Mosaic
-Oil painting
+Oil_painting
 Painting
 Photography
 Printmaking
-Stained glass
-Visual arts
-Watercolor painting
-Western painting
+Stained_glass
+Visual_arts
+Watercolor_painting
+Western_painting
 Aesthetics
 Art
-Fine art
-Abstract art
-Art Nouveau
-Buddhist art
-Constructivism (art)
+Fine_art
+Abstract_art
+Art_Nouveau
+Buddhist_art
+Constructivism_(art)
 Cubism
 Expressionism
 Impressionism
-Italian Renaissance
+Italian_Renaissance
 Neoclassicism
-Renaissance art
-Angkor Wat
-Basilica of San Francesco d'Assisi
+Renaissance_art
+Angkor_Wat
+Basilica_of_San_Francesco_d'Assisi
 Colosseum
-Chartres Cathedral
-Giza Necropolis
-Great Wall of China
+Chartres_Cathedral
+Giza_Necropolis
 House
-Leaning Tower of Pisa
-National Gallery
-Millennium Dome
-Sydney Opera House
-Tree house
-Windsor Castle
-Buckingham Palace
-Grand Central Station (Chicago)
-London Bridge
-St Paul's Cathedral
-Taj Mahal
-World Trade Center
+Leaning_Tower_of_Pisa
+National_Gallery
+Millennium_Dome
+Sydney_Opera_House
+Tree_house
+Windsor_Castle
+Buckingham_Palace
+London_Bridge
+St_Paul's_Cathedral
+World_Trade_Center
 Architecture
 Deconstructivism
-Great Pyramid of Giza
 Mosque
-Onion dome
-Tower of London
-Westminster Abbey
+Onion_dome
+Tower_of_London
+Westminster_Abbey
 Canal
-Hoover Dam
+Hoover_Dam
 Textile
-History of painting
-Andy Warhol
-Anthony van Dyck
-Auguste Rodin
+Andy_Warhol
+Anthony_van_Dyck
+Auguste_Rodin
 Banksy
 Canaletto
 Caravaggio
-Claude Monet
-David Hockney
-Diego Velázquez
-Édouard Manet
-Francisco Goya
-Frida Kahlo
-Georgia O'Keeffe
-Henri Matisse
-Henry Moore
+Claude_Monet
+David_Hockney
+Diego_Velázquez
+Édouard_Manet
+Francisco_Goya
+Frida_Kahlo
+Georgia_O'Keeffe
+Henri_Matisse
+Henry_Moore
 Hiroshige
 Hokusai
-J. M. W. Turner
-Jackson Pollock
-John Constable
-John Vanbrugh
-L. S. Lowry
-Leonardo da Vinci
-Lucy, Lady Duff-Gordon
-Mark Rothko
-Mary Cassatt
-Matthew Brettingham
+J._M._W._Turner
+Jackson_Pollock
+John_Constable
+John_Vanbrugh
+L._S._Lowry
+Leonardo_da_Vinci
+Lucy,_Lady_Duff-Gordon
+Mark_Rothko
+Mary_Cassatt
+Matthew_Brettingham
 Michelangelo
-Niccolò dell'Abbate
-Pablo Picasso
-Paul Cézanne
-Paul Kane
-Peter Paul Rubens
-Pierre-Auguste Renoir
+Niccolò_dell'Abbate
+Pablo_Picasso
+Paul_Cézanne
+Paul_Kane
+Peter_Paul_Rubens
+Pierre-Auguste_Renoir
 Raphael
 Rembrandt
-Roman Vishniac
-Salvador Dalí
-Thomas Gainsborough
-Vincent van Gogh
-William Hogarth
+Roman_Vishniac
+Salvador_Dalí
+Thomas_Gainsborough
+Vincent_van_Gogh
+William_Hogarth
 Doodle
-Four Times of the Day
-Guernica (painting)
-Mona Lisa
-Sistine Chapel ceiling
-The Birth of Venus (Botticelli)
-The Last Supper (Leonardo da Vinci)
-The Scream
-The Starry Night
-Water Lilies
-White Mountain art
-The Louvre
+Four_Times_of_the_Day
+Guernica_(painting)
+Mona_Lisa
+Sistine_Chapel_ceiling
+The_Birth_of_Venus_(Botticelli)
+The_Last_Supper_(Leonardo_da_Vinci)
+The_Scream
+The_Starry_Night
+Water_Lilies
+White_Mountain_art
+The_Louvre
 Louvre
-National Museum of China
-The Metropolitan Museum of Art
-Vatican Museums
-National Air and Space Museum
-Tate Modern
-British Museum
-Natural History Museum, London
-American Museum of Natural History
-National Museum of Natural History
-National Gallery of Art
-China Science and Technology Museum
-State Hermitage Museum
-Zhejiang Museum
-National Museum of American History
-Victoria and Albert Museum
-Reina Sofía
-National Palace Museum
-Nanjing Museum
-Abbey Theatre
-Augusta, Lady Gregory
+National_Museum_of_China
+The_Metropolitan_Museum_of_Art
+Vatican_Museums
+National_Air_and_Space_Museum
+Tate_Modern
+British_Museum
+Natural_History_Museum,_London
+American_Museum_of_Natural_History
+National_Museum_of_Natural_History
+National_Gallery_of_Art
+China_Science_and_Technology_Museum
+State_Hermitage_Museum
+Zhejiang_Museum
+National_Museum_of_American_History
+Victoria_and_Albert_Museum
+Reina_Sofía
+National_Palace_Museum
+Nanjing_Museum
+Abbey_Theatre
+Augusta,_Lady_Gregory
 Drama
-Irish theatre
-Restoration comedy
-Royal National Theatre
-Stage (theatre)
-The Frogs
-The Relapse
-Theatre Royal, Drury Lane
+Irish_theatre
+Restoration_comedy
+Royal_National_Theatre
+Stage_(theatre)
+The_Frogs
+The_Relapse
 Actor
-Colley Cibber
-Globe Theatre
-Lighting designer
-Richard III (play)
-Saint Joan (play)
-T. S. Eliot
-The Importance of Being Earnest
-The Seagull
-Theatre in the round
-Arcadia (play)
-Costume design
-Henrik Ibsen
+Colley_Cibber
+Globe_Theatre
+Lighting_designer
+Richard_III_(play)
+Saint_Joan_(play)
+T._S._Eliot
+The_Importance_of_Being_Earnest
+The_Seagull
+Theatre_in_the_round
+Arcadia_(play)
+Costume_design
+Henrik_Ibsen
 Macbeth
-Romeo and Juliet
-Samuel Beckett
-The Country Wife
-The Merchant of Venice
+Romeo_and_Juliet
+Samuel_Beckett
+The_Country_Wife
+The_Merchant_of_Venice
 Theatre
 Accordion
-Brass instrument
+Brass_instrument
 Concertina
-Diatonic button accordion
+Diatonic_button_accordion
 Flute
 Harmonica
 Kazoo
 Orchestra
 Piccolo
 Suikinkutsu
-Tin whistle
+Tin_whistle
 Tuba
 Violin
 Banjo
 Cello
 Cornet
-Double bass
+Double_bass
 Guitar
-Horn (instrument)
-Musical instrument
-Organ (music)
+Horn_(instrument)
+Musical_instrument
+Organ_(music)
 Recorder
 Synthesizer
 Trombone
@@ -6350,9 +6343,9 @@ Ukulele
 Bassoon
 Clarinet
 Cymbal
-Drum kit
+Drum_kit
 Guqin
-Jew's harp
+Jew's_harp
 Oboe
 Piano
 Saxophone
@@ -6361,168 +6354,168 @@ Theremin
 Trumpet
 Viola
 Aida
-Born in the U.S.A.
+Born_in_the_U.S.A.
 Godspell
-I Want to Hold Your Hand
-Jesus Christ Superstar
-Mass in B minor
-National Anthem of Russia
-Requiem (Mozart)
-St Matthew Passion
-The Four Seasons (Vivaldi)
-The Planets
-Where Did Our Love Go
-And did those feet in ancient time
-Brandenburg concertos
-Hey Jude
-Imagine (song)
-Joseph and the Amazing Technicolor Dreamcoat
-Messiah (Handel)
-Nine Million Bicycles
-Requiem (Verdi)
-Symphony No. 6 (Beethoven)
-The Lark Ascending
-The Rite of Spring
-Bohemian Rhapsody
-Der Ring des Nibelungen
-Himno Nacional Mexicano
-Jailhouse Rock (song)
-Land of Hope and Glory
+I_Want_to_Hold_Your_Hand
+Jesus_Christ_Superstar
+Mass_in_B_minor
+National_Anthem_of_Russia
+Requiem_(Mozart)
+St_Matthew_Passion
+The_Four_Seasons_(Vivaldi)
+The_Planets
+Where_Did_Our_Love_Go
+And_did_those_feet_in_ancient_time
+Brandenburg_concertos
+Hey_Jude
+Imagine_(song)
+Joseph_and_the_Amazing_Technicolor_Dreamcoat
+Messiah_(Handel)
+Nine_Million_Bicycles
+Requiem_(Verdi)
+Symphony_No._6_(Beethoven)
+The_Lark_Ascending
+The_Rite_of_Spring
+Bohemian_Rhapsody
+Der_Ring_des_Nibelungen
+Himno_Nacional_Mexicano
+Jailhouse_Rock_(song)
+Land_of_Hope_and_Glory
 Mixtape
-Peter and the Wolf
-Sgt. Pepper's Lonely Hearts Club Band
-Symphony No. 9 (Beethoven)
-The Magic Flute
-The Young Person's Guide to the Orchestra
-Alternative rock
-Country music
-Glastonbury Festival
-Live 8
+Peter_and_the_Wolf
+Sgt._Pepper's_Lonely_Hearts_Club_Band
+Symphony_No._9_(Beethoven)
+The_Magic_Flute
+The_Young_Person's_Guide_to_the_Orchestra
+Alternative_rock
+Country_music
+Glastonbury_Festival
+Live_8
 Music
-Music of Dominica
-Music of Pakistan
+Music_of_Dominica
+Music_of_Pakistan
 Ragtime
-Renaissance music
+Renaissance_music
 Soukous
 Trobairitz
-American popular music
-Eurovision Song Contest
-Gregorian chant
-Live Aid
-Music of Africa
-Music of India
-Music of the Trecento
+American_popular_music
+Eurovision_Song_Contest
+Gregorian_chant
+Live_Aid
+Music_of_Africa
+Music_of_India
+Music_of_the_Trecento
 Rapping
-Rhythm and blues
-The Proms
+Rhythm_and_blues
+The_Proms
 Atonality
-Folk music
+Folk_music
 Jazz
-Medieval music
-Music of Antigua and Barbuda
-Music of Italy
-Radio 1's Big Weekend
+Medieval_music
+Music_of_Antigua_and_Barbuda
+Music_of_Italy
+Radio_1's_Big_Weekend
 Reggae
-Salsa music
-Tone cluster
-Jazz fusion
-Heavy metal music
+Salsa_music
+Tone_cluster
+Jazz_fusion
+Heavy_metal_music
 Opera
-Antonio Vivaldi
-Billie Holiday
-Bradley Joseph
-Cat Stevens
-Duran Duran
-Elvis Presley
-Franz Schubert
-Giuseppe Verdi
-Henry Wood
-Iron Maiden
-John Lennon
-Kylie Minogue
-Led Zeppelin
-Luciano Pavarotti
-Marvin Gaye
-Neil Young
-Oasis (band)
-Plácido Domingo
+Antonio_Vivaldi
+Billie_Holiday
+Bradley_Joseph
+Cat_Stevens
+Duran_Duran
+Elvis_Presley
+Franz_Schubert
+Giuseppe_Verdi
+Henry_Wood
+Iron_Maiden
+John_Lennon
+Kylie_Minogue
+Led_Zeppelin
+Luciano_Pavarotti
+Marvin_Gaye
+Neil_Young
+Oasis_(band)
+Plácido_Domingo
 Radiohead
-Richard Strauss
-Rokia Traoré
-The Beatles
-The Supremes
+Richard_Strauss
+Rokia_Traoré
+The_Beatles
+The_Supremes
 U2
-Antonín Dvořák
+Antonín_Dvořák
 ABBA
 AC/DC
-The Beach Boys
-Black Sabbath
-Creedence Clearwater Revival
-Daft Punk
-Giorgio Moroder
-Brian Eno
-Hall & Oates
-David Bowie
+The_Beach_Boys
+Black_Sabbath
+Creedence_Clearwater_Revival
+Daft_Punk
+Giorgio_Moroder
+Brian_Eno
+Hall_&_Oates
+David_Bowie
 Dio
-Fleetwood Mac
-Jimi Hendrix
-Peter Gabriel
-Talking Heads
-Carolina Eyck
-Claude Debussy
-Colin Stetson
-Erik Satie
-Hans Zimmer
-Johann Johannson
-Yo-Yo Ma
-Tosin Abasi
+Fleetwood_Mac
+Jimi_Hendrix
+Peter_Gabriel
+Talking_Heads
+Carolina_Eyck
+Claude_Debussy
+Colin_Stetson
+Erik_Satie
+Hans_Zimmer
+Johann_Johannson
+Yo-Yo_Ma
+Tosin_Abasi
 Gojira
-Bob Dylan
-Bruce Springsteen
-Celine Dion
-Edward Elgar
-Eric Clapton
-Frédéric Chopin
-Gustav Holst
-Herbert von Karajan
-Johann Sebastian Bach
-Joseph Haydn
-Lady Gaga
-Louis Armstrong
-Ludwig van Beethoven
-Michael Jackson
-Niccolò Paganini
-Paul McCartney
-Pyotr Ilyich Tchaikovsky
-Ralph Vaughan Williams
-Richard Wagner
-Simon Rattle
-The Rolling Stones
-The Who
-Wolfgang Amadeus Mozart
-Benjamin Britten
-Bob Marley
-Buddy Holly
-Christina Aguilera
-Ella Fitzgerald
-Felix Mendelssohn
-George Frideric Handel
-Henry Purcell
-Igor Stravinsky
-Johannes Ockeghem
-José Carreras
-Ladysmith Black Mambazo
-Louis Jordan
-Madonna (entertainer)
-Miles Davis
-Nikolai Rimsky-Korsakov
-Pink Floyd
-Queen (band)
-Rebecca Clarke (composer)
-Robert Schumann
-Frank Sinatra
-Spice Girls
-The Smiths
+Bob_Dylan
+Bruce_Springsteen
+Celine_Dion
+Edward_Elgar
+Eric_Clapton
+Frédéric_Chopin
+Gustav_Holst
+Herbert_von_Karajan
+Johann_Sebastian_Bach
+Joseph_Haydn
+Lady_Gaga
+Louis_Armstrong
+Ludwig_van_Beethoven
+Michael_Jackson
+Niccolò_Paganini
+Paul_McCartney
+Pyotr_Ilyich_Tchaikovsky
+Ralph_Vaughan_Williams
+Richard_Wagner
+Simon_Rattle
+The_Rolling_Stones
+The_Who
+Wolfgang_Amadeus_Mozart
+Benjamin_Britten
+Bob_Marley
+Buddy_Holly
+Christina_Aguilera
+Ella_Fitzgerald
+Felix_Mendelssohn
+George_Frideric_Handel
+Henry_Purcell
+Igor_Stravinsky
+Johannes_Ockeghem
+José_Carreras
+Ladysmith_Black_Mambazo
+Louis_Jordan
+Madonna_(entertainer)
+Miles_Davis
+Nikolai_Rimsky-Korsakov
+Pink_Floyd
+Queen_(band)
+Rebecca_Clarke_(composer)
+Robert_Schumann
+Frank_Sinatra
+Spice_Girls
+The_Smiths
 Tinariwen
 Colour
 Canvas
@@ -6792,7 +6785,6 @@ Community_theatre
 Playback_theatre
 Dinner_theatre
 Fringe_Theatre
-Royal_National_Theatre
 Performing_arts_education
 Antitheatricality
 Applied_Drama
@@ -6837,7 +6829,7 @@ Rhyme
 Communication_design
 Industrial_design
 Information_architecture
-Engraving#Artwork_design
+Engraving
 Theosophy_and_visual_arts
 Abstraction_art
 Action_art
@@ -6855,7 +6847,7 @@ Narrative_poetry
 Geometric_abstraction
 Hard-edge_painting
 Colour_field
-History_of Painting
+History_of_Painting
 Jewish_art
 African_art_in_Western_collections
 Indonesian_art
@@ -6864,7 +6856,6 @@ Representation_(arts)
 Semiotics
 Spatialism
 Surrealism
-Western_painting
 Art_blog
 Landscape_painting
 Subtractive_drawing
@@ -7095,169 +7086,169 @@ Superstroke
 Urban_Art
 Video_game_art
 Vjing
-Indie Rock
-Electronic music
-Electronic dance music
-Popular Music
+Indie_Rock
+Electronic_music
+Electronic_dance_music
+Popular_Music
 Funk
-Hip hop music
-Latin music
-Pop music
-Punk rock
-Soul music
+Hip_hop_music
+Latin_music
+Pop_music
+Punk_rock
+Soul_music
 Polka
-Religious music
-contemporary folk music
-Art music
-Ambient music
-Dub music
+Religious_music
+contemporary_folk_music
+Art_music
+Ambient_music
+Dub_music
 New-age_music
-New wave music
-Noise music
-Psychedelic music
-Contemporary R&B
-Boogie (genre)
+New_wave_music
+Noise_music
+Psychedelic_music
+Contemporary_R&B
+Boogie_(genre)
 Dance-punk
 Post-punk
 Disco
-Baltimore club
+Baltimore_club
 Breakbeat
 Florida_breaks
-Funk carioca
-Ghetto house
+Funk_carioca
+Ghetto_house
 Ghettotech
 Glitch
 Grime
-Latin freestyle
-Nu metal
+Latin_freestyle
+Nu_metal
 Reggaeton
 Wonky
-Latin jazz
-Latin pop
-Latin R&B
-Latin rock
+Latin_jazz
+Latin_pop
+Latin_R&B
+Latin_rock
 Urbano_music
-Regional Mexican
-Tropical music
-Baroque pop
-Country pop
+Regional_Mexican
+Tropical_music
+Baroque_pop
+Country_pop
 Folk-pop
-Indie pop
-Noise pop
-Pop punk
+Indie_pop
+Noise_pop
+Pop_punk
 Pop-rap
-Pop rock
-Psychedelic pop
+Pop_rock
+Psychedelic_pop
 Synth-pop
 Worldbeat
 Artpop
 Brill_Building_(genre)
-Bubblegum music
+Bubblegum_music
 Dance-pop
 Electropop
-Experimental pop
-Hypnagogic pop
-Operatic pop
-Orchestral pop
-Progressive pop
+Experimental_pop
+Hypnagogic_pop
+Operatic_pop
+Orchestral_pop
+Progressive_pop
 Sophisti-pop
-Space age pop
-Sunshine pop
-Teen pop
+Space_age_pop
+Sunshine_pop
+Teen_pop
 Neurofunk
-Liquid funk
+Liquid_funk
 Krautrock
-New jack swing
-Industrial music
-Speed metal
-Thrash metal
-Glam punk
+New_jack_swing
+Industrial_music
+Speed_metal
+Thrash_metal
+Glam_punk
 Anarcho-punk
-Art punk
-Hardcore punk
-Horror punk
+Art_punk
+Hardcore_punk
+Horror_punk
 Post-hardcore
 Queercore
-Skate punk
-Street punk
-2 Tone
+Skate_punk
+Street_punk
+2_Tone
 Anti-folk
 Cowpunk
 Deathrock
-Garage punk
+Garage_punk
 Grunge
 Psychobilly
-Punk blues
-Punk jazz
-Ska punk
-Punk rap
-Cinematic soul
-Latin soul
-Motown sound
-Neo soul
+Punk_blues
+Punk_jazz
+Ska_punk
+Punk_rap
+Cinematic_soul
+Latin_soul
+Motown_sound
+Neo_soul
 Retro-soul
-Hip hop soul
-Nu jazz
-Psychedelic soul
-Soul blues
-Soul jazz
-Smooth soul
-Buddhist music
-Christian music
+Hip_hop_soul
+Nu_jazz
+Psychedelic_soul
+Soul_blues
+Soul_jazz
+Smooth_soul
+Buddhist_music
+Christian_music
 Hymnody_of_continental_Europe
-Islamic music
-Hindu music
-Jewish music
-Neopagan music
-Sikh music
+Islamic_music
+Hindu_music
+Jewish_music
+Neopagan_music
+Sikh_music
 Sinawi
-Taoist music
-Progressive folk
-American primitive guitar
-Folk baroque
-Folk blues
-Folk metal
-Folk punk
-Folk rock
+Taoist_music
+Progressive_folk
+American_primitive_guitar
+Folk_baroque
+Folk_blues
+Folk_metal
+Folk_punk
+Folk_rock
 Folktronica
-Indie folk
+Indie_folk
 Neofolk
-Psychedelic folk
-Avant-garde jazz
+Psychedelic_folk
+Avant-garde_jazz
 Bebop
-Big band
-Chamber jazz
-Cool jazz
-Free jazz
-Gypsy jazz
-Hard bop
-Mainstream jazz
-Modal jazz
+Big_band
+Chamber_jazz
+Cool_jazz
+Free_jazz
+Gypsy_jazz
+Hard_bop
+Mainstream_jazz
+Modal_jazz
 M-Base
 Neo-bop
 Post-bop
 Swing
-Third stream
-Traditional jazz
-Acid jazz
+Third_stream
+Traditional_jazz
+Acid_jazz
 Afrobeat
 Bluegrass
 Dansband
-Free funk
+Free_funk
 Humppa
-Indo jazz
-Jam band
-Jazz rap
+Indo_jazz
+Jam_band
+Jazz_rap
 Kwela
 Mambo
-Manila sound
-Nu soul
+Manila_sound
+Nu_soul
 Shibuya-kei
-Ska jazz
-Jump blues
+Ska_jazz
+Jump_blues
 Ska
-Smooth jazz
-Swing revival
+Smooth_jazz
+Swing_revival
 BMPT_(art_group)
 Chicago_Imagists
 Plop_art
@@ -7279,30 +7270,25 @@ Lourve
 National_museum_of_china
 Tate_modern
 Vatican_museums
-British_Museum
 Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa
 Russian
-National_Gallery
 Metropolitan_Museum_of_Art
 21st_Century_Museum_of_Contemporary_Art,_Kanazawa
 Hermitage_Museum
 Mus%C3%A9e_National_d%27Art_Moderne
 Tretyakov_Gallery
-Victoria_and_Albert_Museum
 Musée_d_Orsay
 Museo_del_Prado
 Museum_of_New_Zealand_Te_Papa_Tongarewa
 Centro_Cultural_Banco_do_Brasil
 National_Museum_of_Korea
 National_Gallery_Singapore
-National_Gallery_of_Art
 Tokyo_National_Museum
 Somerset_House
 Museum_of_Modern_Art
 Rijksmuseum
 Uffizi
 Royal_Castle,_Warsaw
-National_Palace_Museum
 National_Gallery_of_Victoria
 Shanghai_Museum
 National_Museum_of_Western_Art
@@ -7369,66 +7355,66 @@ Kelvingrove_Art_Gallery_and_Museum
 Sculpture_park
 Pitch
 Melody
-Scale (music)
+Scale_(music)
 Harmonic
-Romantic music
+Romantic_music
 Timbre
 Harmony
 Mode
 Chord
-Dynamics (music)
+Dynamics_(music)
 Articulation
 Texture
-Consonance and Dissonance
+Consonance_and_Dissonance
 Expression
-Musical form
+Musical_form
 Notation
-Music Theory
-Musical note
-Adolphe Adam
-Daniel Auber
-Hector Berlioz
-Francois-Adrien Boieldieu
-Sophia Dussek
-Ferdinand Hérold
-Mikhail Glinka
-Fanny Mendelssohn
-John Field
-Ignaz Moscheles
-Otto Nicolai
-Gioachino Rossini
-Ferdinand Ries
-Vincenzo Bellini
-Franz Berwald
-Luigi Cherubini
-Carl Czerny
-Gaetano Donizetti
-Johann Nepomuk Hummel
-Carl Loewe
-Anton Reicha
-Clara Schumann
-Louis Spohr
-Gaspare Spontini
-Ambroise Thomas
-Carl Maria von Weber
-Franz Liszt
-African popular music
-African heavy metal
-African hip hop
+Music_Theory
+Musical_note
+Adolphe_Adam
+Daniel_Auber
+Hector_Berlioz
+Francois-Adrien_Boieldieu
+Sophia_Dussek
+Ferdinand_Hérold
+Mikhail_Glinka
+Fanny_Mendelssohn
+John_Field
+Ignaz_Moscheles
+Otto_Nicolai
+Gioachino_Rossini
+Ferdinand_Ries
+Vincenzo_Bellini
+Franz_Berwald
+Luigi_Cherubini
+Carl_Czerny
+Gaetano_Donizetti
+Johann_Nepomuk_Hummel
+Carl_Loewe
+Anton_Reicha
+Clara_Schumann
+Louis_Spohr
+Gaspare_Spontini
+Ambroise_Thomas
+Carl_Maria_von_Weber
+Franz_Liszt
+African_popular_music
+African_heavy_metal
+African_hip_hop
 Afro-soul
-Afro house
+Afro_house
 Amapiano
 Apala
 Azonto
 Batuque
 Benga
 Bikutsi
-Bongo flava
-Cape jazz
+Bongo_flava
+Cape_jazz
 Chimurenga
 Coladeira
 Coupé-décalé
-Fuji music
+Fuji_music
 Funaná
 Genge
 Gengeton
@@ -7454,40 +7440,40 @@ Museve
 Ndombolo
 Ogene
 Palm-wine
-Boris _Pandža
+Boris__Pandža
 Raï
 Sakara
 Salegy
 Sega
 Semba
-Shangaan electro
+Shangaan_electro
 Sungura
 Taarab
 Zouglou
-Music of Indonesia
-Kecapi suling
-Tembang sunda
+Music_of_Indonesia
+Kecapi_suling
+Tembang_sunda
 Kecak
 Dangdut
 Campursari
 Kroncong
-Langgam jawa
+Langgam_jawa
 Celempungan
-Gambang kromong
+Gambang_kromong
 Tanjidor
 Gambus
 Jaipongan
-Pop Sunda
-Qasidah modern
+Pop_Sunda
+Qasidah_modern
 Gamelan
 Talempong
 Kulintang
 Angklung
 Suling
 Saluang
-Kacapi suling
+Kacapi_suling
 Kendang
-Gendang beleq
+Gendang_beleq
 Sasando
 Knitting_machine
 Spool_knitting
@@ -7562,7 +7548,7 @@ Wu_School
 Yamato-e
 Rinpa_school
 Emakimono
-Kano school
+Kano_school
 Shijo_school
 Arabic_miniature
 Mughal_painting
@@ -8753,7 +8739,6 @@ Gulf_of_Mexico
 Hudson_Bay
 Hydropower
 Ice_sheet
-Indian_Ocean
 Issyk_Kul
 Lake_Chad
 Lake_Powell
@@ -9082,8 +9067,6 @@ Space_climate
 Structure_of_the_Earth
 Thermophysics
 Water,_Land_and_Ecosystems
-James Cook
-Robert Falcon Scott
 Angular_momentum
 Energy
 Time
@@ -9562,7 +9545,7 @@ Falefa
 Malietoa
 Tupua_Tamasese
 Mataʻafa
-Tuimalealiʻifano_Vaʻaletoʻa_Sualauvi II
+Tuimalealiʻifano_Vaʻaletoʻa_Sualauvi_II
 Territory_of_Western_Samoa
 Haile_Selassie
 Abiy_Ahmed
@@ -10368,25 +10351,14 @@ Scilly_naval_disaster_of_1707
 Costa_Concordia
 Julius_Caesar
 Baths_of_Caracalla
-Brass_instrument
 Didgeridoo
 Vibrato
 Wah-wah_(music)
-Organ_(music)
-Musical_instrument
-Double_bass
-Tin_whistle
-Horn_(instrument)
 Shofar
 Hyrax
 Browsing_(herbivory)
 Drakensberg_rockjumper
 Recorder_(musical_instrument)
-Drum_kit
-Rhythm_and_blues
-Salsa_music
-Music_of_India
-Music_of_Africa
 Polyrhythm
 Xylophone
 Tango
