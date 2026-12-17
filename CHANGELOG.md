@@ -6,8 +6,8 @@
   notes, the Pages site, the docs and the package's links now use `github.com/togetherings-org/...`, and site links
   `https://faya.togetherings.org/...`.
 - Wiki BLAZE's Wikipedia for Schools list is tidied: one title per line with `_` for spaces, no
-  duplicates or `#section` parts, and without three lines that weren't titles (`0`, `1`, and `ERROR`).
-  It now has 10,431 articles. docs/WIKI_BLAZE.md says how to make a Wikipedia for Schools ZIM from it
+  duplicates or `#section` parts, and without lines that weren't articles (`0`, `1`, `ERROR`, three category
+  pages, and `Template:Periodic_table`). It now has 10,427 articles. docs/WIKI_BLAZE.md says how to make a Wikipedia for Schools ZIM from it
   with mwoffliner.
 - Wiki BLAZE and Smoke Signals each have an ACCESSIBILITY.md (what they do so that everyone can play, and their known gaps) and a `catalogue` section in their `edugame-hub.json` (both games, with Kolibri's categories and a subtitle) for the website.
 

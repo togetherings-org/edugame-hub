@@ -1,7 +1,7 @@
 # Wikipedia for Schools article list (English), curated by SolarSpell (list dated 29 April 2026).
 # Tidied in December 2026: one title per line with _ for spaces, no duplicates, no #section parts,
-# and without three lines that weren't titles (0, 1, and ERROR). Also the article list for building
-# a Wikipedia for Schools ZIM with mwoffliner (docs/WIKI_BLAZE.md).
+# and without lines that weren't articles (0, 1, ERROR, and three category pages and a template). Also
+# the article list for building a Wikipedia for Schools ZIM with mwoffliner (docs/WIKI_BLAZE.md).
 # Wiki BLAZE's default list: learners can only visit these articles, and random
 # start and goal pairs are picked from them. One title per line, as in Wikipedia
 # addresses (spaces may be written as _). Lines starting with # are ignored.
@@ -5193,7 +5193,6 @@ Oriented_strand_board
 Particle_board
 Plywood
 Wood-plastic_composite
-Category:Woodworking_tools
 Adze
 Burnisher
 Fence_(woodworking)
@@ -5306,7 +5305,6 @@ Quarter_sawing
 Rift_sawing
 Frame_and_panel
 Frameless_construction
-Category:Woodworking
 Prehistoric_technology
 Prehistory
 Timeline_of_prehistory
@@ -5499,7 +5497,6 @@ Weaving
 History_of_wine
 Areni-1_winery
 History_of_the_wine_press
-Category:Prehistoric_art
 Art_of_the_Upper_Paleolithic
 Art_of_the_Middle_Paleolithic
 List_of_Stone_Age_art
@@ -8576,7 +8573,6 @@ Strontium
 Sulfur
 Technetium
 Tellurium
-Template:Periodic_table
 Terbium
 Thallium
 Thorium
