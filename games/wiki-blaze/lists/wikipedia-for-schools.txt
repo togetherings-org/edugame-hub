@@ -1,9 +1,11 @@
 # Wikipedia for Schools article list (English), curated by SolarSpell (list dated 29 April 2026).
+# Tidied in December 2026: one title per line with _ for spaces, no duplicates, no #section parts,
+# and without lines that weren't articles (0, 1, ERROR, and three category pages and a template). Each
+# title is the article's own title (not a redirect), once per article, and articles Wikipedia deleted are out. Also
+# the article list for building a Wikipedia for Schools ZIM with mwoffliner (docs/WIKI_BLAZE.md).
 # Wiki BLAZE's default list: learners can only visit these articles, and random
 # start and goal pairs are picked from them. One title per line, as in Wikipedia
 # addresses (spaces may be written as _). Lines starting with # are ignored.
-0
-1
 Abacus
 Absolute_value
 Abstract_algebra
@@ -29,7 +31,7 @@ Ars_Conjectandi
 Associative_property
 Astronomical_system_of_units
 Augustus_De_Morgan
-Avoirdupois_system
+Avoirdupois
 Bayesian_inference
 Bernhard_Riemann
 Binary_number
@@ -48,7 +50,7 @@ Wilhelm_Cauer
 Center_of_mass
 Centimetre–gram–second_system_of_units
 Chaos_theory
-Chi-square_distribution
+Chi-squared_distribution
 Circle
 Classical_mechanics
 Combinatorics
@@ -62,7 +64,7 @@ Conic_section
 Control_theory
 Conventional_electrical_unit
 Conway's_Game_of_Life
-Correlation_and_dependence
+Correlation
 Cross_product
 Cryptography
 Cube
@@ -111,7 +113,7 @@ Exponentiation
 Factorial
 Factorization
 Fermat's_Last_Theorem
-Fibonacci_number
+Fibonacci_sequence
 First-order_logic
 Fluid_mechanics
 Formula
@@ -137,7 +139,7 @@ Gravitational_metric_system
 Greatest_common_divisor
 Group_(mathematics)
 Group_theory
-Hartree_atomic_units
+Atomic_units
 Hexadecimal
 Hexagon
 Histogram
@@ -174,7 +176,7 @@ Klein_bottle
 Knot_theory
 Latitude
 Least_squares
-Lebesgue_integration
+Lebesgue_integral
 Leonhard_Euler
 Limit_(mathematics)
 Limit_of_a_function
@@ -183,7 +185,7 @@ Linear_algebra
 Linear_equation
 Linear_regression
 Logarithm
-Lorentz–Heaviside_units
+Heaviside–Lorentz_units
 Magic_square
 Mandelbrot_set
 Manifold
@@ -196,12 +198,12 @@ Mathematician
 Mathematics
 Matrix_(mathematics)
 Matrix_multiplication
-Mean
+Average
 Measurement
 Median
 Metre–tonne–second_system_of_units
 Metric_system
-MKS_system_of_units
+MKS_units
 Mode_(statistics)
 Momentum
 Monte_Carlo_method
@@ -235,7 +237,7 @@ Pi
 Pierre_de_Fermat
 Pierre-Simon_Laplace
 Planck_units
-Plane_(geometry)
+Euclidean_plane
 Platonic_solid
 Poisson_distribution
 Polar_coordinate_system
@@ -299,7 +301,7 @@ Triangle
 Trigonometric_functions
 Trigonometry
 Troy_weight
-Stanislaw_Ulam
+Stanisław_Ulam
 United_States_customary_units
 Variance
 Vector_calculus
@@ -309,7 +311,7 @@ Velocity
 Venn_diagram
 Volume
 Wave
-William_Thomson,_1st_Baron_Kelvin
+Lord_Kelvin
 YBC_7289
 Acute_and_obtuse_triangles
 Additive_inverse
@@ -399,7 +401,7 @@ Slope
 Solid_geometry
 Special_right_triangle
 Stem-and-leaf_display
-Substitution_(algebra)
+Substitution_(logic)
 Sum_of_angles_of_a_triangle
 Summation
 Tangential_polygon
@@ -439,19 +441,18 @@ Fundamental_theorem_of_algebra
 Cubic_equation
 History_of_statistics
 Sampling_distribution
-Correlation
 Outlier
 Statistical_graphics
 Moving_average
 Linear_least_squares
 Statistical_inference
-Sine
+Sine_and_cosine
 Hypotenuse
 Law_of_sines
 Law_of_cosines
 Unit_circle
 Inverse_trigonometric_functions
-Trigonometric_tables
+Trigonometric_table
 Triangulation
 Periodic_function
 Law_of_tangents
@@ -465,7 +466,7 @@ Acorn_Computers
 IBM
 Nintendo
 Sony
-Yahoo!
+Yahoo
 Apple_Inc.
 Intel
 Google
@@ -482,7 +483,7 @@ Panasonic
 HP
 LG_Electronics
 Lenovo
-Telecommunication
+Telecommunications
 Watch
 Compact_disc
 Floppy_disk
@@ -502,7 +503,7 @@ BlackBerry
 Central_processing_unit
 DVD
 History_of_computing_hardware
-Macintosh
+Mac_(computer)
 IPod
 PlayStation
 Video_game_console
@@ -511,7 +512,7 @@ Minecraft
 Grand_Theft_Auto_V
 Tetris_(Electronic_Arts)
 Wii_Sports
-PlayerUnknown's_Battlegrounds
+PUBG:_Battlegrounds
 Super_Mario_Bros.
 List_of_Tetris_variants
 Pac-Man
@@ -545,7 +546,6 @@ Super_Smash_Bros._Ultimate
 Super_Mario_World
 Frogger
 Grand_Theft_Auto:_Vice_City
-ERROR
 Brain_Age
 Super_Mario_Bros._3
 Brute-force_attack
@@ -567,7 +567,7 @@ Microsoft_Windows
 Unix
 Windows_8
 Internet_Explorer
-Safari_(software)
+Safari_(web_browser)
 Windows_2000
 Windows_Vista
 X_Window_System
@@ -671,11 +671,11 @@ Dog
 Draco
 Dylan
 DYNAMO_(programming_language)
-Data_analysis_expressions
+Data_Analysis_Expressions
 E
 Ease
 Easy_listening
-Easytrieve
+Computer_Associates
 EC
 ECMAScript
 Edinburgh_IMP
@@ -720,7 +720,7 @@ FP
 Franz_Lisp
 FreeBASIC
 Runes
-F_Sharp_(programming_language)#
+F_Sharp_(programming_language)
 Gams_(disambiguation)
 Gap
 G-code
@@ -751,7 +751,7 @@ Haskell
 Haxe
 Hermes
 High_Level_Assembly
-High-Level_Shading_Language
+High-Level_Shader_Language
 Hollywood
 TempleOS
 Hop
@@ -761,9 +761,9 @@ Hume
 HyperTalk
 Io
 Icon
-IBM_Basic_Assembly_Language_and_successors
+IBM_Basic_assembly_language_and_successors
 Script_(Unix)
-IBM_Informix-4GL
+Informix-4GL
 IBM_RPG
 IDL
 Idris
@@ -772,12 +772,12 @@ J++
 Jade_(disambiguation)
 JAL
 Janus_(concurrent_constraint_programming_language)
-Janus_(time-reversible_computing_programming_language)
+Janus_(reversible_computing_programming_language)
 JASS
 Java
 JavaFX_Script
 Jess_(programming_language)
-Join_Java
+Join-pattern
 JOSS
 Joule
 JOVIAL
@@ -798,7 +798,7 @@ Kotlin
 KRC
 KRL
 KUKA_Robot_Language
-Krypton_(programming_language)
+KL-ONE
 KornShell
 Kodu_Game_Lab
 KV
@@ -831,7 +831,7 @@ LPC
 LSE
 LSL
 LiveCode
-LiveScript
+Live_script
 Lua
 Lucid
 Lustre
@@ -845,13 +845,13 @@ Magma
 Máni
 Maple
 MAPPER
-Fourth-generation_programming_language
+Programming_language_generations
 Mary
 MATLAB
 Microsoft_Macro_Assembler
 MATH-MATIC
 Maude_system
-Max_(software)
+Max_(programming_language)
 Autodesk_3ds_Max
 Maya_(religion)
 MDL
@@ -892,23 +892,21 @@ Net.Data
 NetLogo
 NetRexx
 NewLISP
-NEWP
+Burroughs_Large_Systems
 Newspeak
 NewtonScript
 Nial
 Nim
 NixOS
 NPL
-Not_eXactly_C
-Not_Quite_C
+Lego_Mindstorms_NXT
 NSIS
 Nu
-NWScript
-Lego_Mindstorms_NXT
+Neverwinter_Nights_(2002_video_game)
 O:XML
 Oak
 Oberon
-OBJ2
+OBJ_(programming_language)
 Object_Lisp
 Logo_(programming_language)
 Object_REXX
@@ -960,7 +958,7 @@ Programming_Language_for_Business
 PL/C
 PL/I
 PL/M
-PL/P
+PRIMOS
 PL/SQL
 PL360
 PLANC
@@ -972,14 +970,14 @@ Plus
 POP-11
 POP-2
 PostScript
-Portable_Network_Graphics
+PNG
 POV-Ray
 Powerhouse
 PowerBuilder
 PowerShell
 PPL
 Process
-Processing.js
+Processing
 Prograph
 PROIV
 Project_Verona
@@ -1007,16 +1005,15 @@ Racket
 Raku
 RAPID
 Rapira
-Ratfiv
 Ratfor
-Rc
+RC
 Reason
 Rebol
 Red
 Redcode
 Refal
 Rexx
-Color_appearance_model#RLAB
+Color_appearance_model
 Roop
 RPG
 RPL
@@ -1093,9 +1090,9 @@ SystemVerilog
 T
 TACL
 Ada_(programming_language)
-TADS
+Text_Adventure_Development_System
 TAL
-Tcl
+TCL
 Tea
 TECO
 TELCOMP
@@ -1127,7 +1124,7 @@ Vala
 Verilog
 VHDL
 Vim_(text_editor)
-Viperidae
+Viper
 Visual_DialogScript
 Visual_FoxPro
 Visual_J++
@@ -1141,13 +1138,12 @@ Whiley
 List_of_programming_languages_by_type
 Wolfram_Language
 Wyvern
-Microsoft_Dynamics_AX
+Microsoft_Dynamics_365
 X10
 XBase
-XBase++
-XBL
+XUL
 XMOS
-XHarbour
+Harbour_(programming_language)
 XL
 Xojo
 XOTcl
@@ -1156,19 +1152,19 @@ XPL
 XPL0
 XQuery
 XSB
-C-Sharp
+C-sharp
 XSLT
 Xtend
 YAML
 Yorick
-Yahoo!_Query_Language
+Yahoo_Query_Language
 Yui
 Z_notation
 Zebra_Programming_Language
 Zeno
 Lisp_Machine_Lisp
 Zig
-ZOPL
+Geac_Computer_Corporation
 Alternating_current
 Button
 Corrosion
@@ -1186,7 +1182,7 @@ Materials_science
 Nuclear_power
 Screw
 Space_exploration
-Automated_teller_machine
+ATM
 Electrical_engineering
 Engineering
 Jet_engine
@@ -1208,10 +1204,10 @@ Internet
 Podcast
 Wikimedia_Foundation
 YouTube
-History_of_the_Internet
+History_of_the_internet
 Phishing
 Skype
-Twitter
+X_(social_network)
 Wikipedia
 World_Wide_Web
 GNU
@@ -1231,11 +1227,11 @@ Disney+
 Hulu
 Peafowl
 YouTube_Premium
-Hotstar
+Disney+_Hotstar
 Paramount+
-IWantTFC
+IWant
 ESPN+
-Apple_TV+
+Apple_TV_(streaming_service)
 HBO_Max
 HBO_Now
 Crunchyroll
@@ -1266,7 +1262,7 @@ Colossus_of_Rhodes
 Fort_de_Chartres
 Hadrian's_Wall
 IG_Farben_Building
-Norman_Foster,_Baron_Foster_of_Thames_Bank
+Norman_Foster
 Palazzo_Pitti
 Petronas_Towers
 Rococo
@@ -1287,7 +1283,7 @@ Sunol_Water_Temple
 Tay_Bridge
 Xanadu_Houses
 Forth_Bridge
-London_sewerage_system
+London_sewer_system
 Contact_lens
 Glasses
 Optical_fiber
@@ -1299,7 +1295,7 @@ Optical_telescope
 Airbus
 Aircraft_carrier
 Boeing_777
-Hot-air_balloon
+Hot_air_balloon
 Propeller
 Titanic
 Airship
@@ -1317,7 +1313,7 @@ Rail_transport
 Railway_post_office
 Train
 Northern_Pacific_Railway
-Gas_turbine_locomotive
+Gas-turbine_locomotive
 Refrigerator_car
 Bicycle
 Motorcycle
@@ -1347,7 +1343,7 @@ McDonnell_Douglas_F-4_Phantom_II
 Red_Arrows
 SS_Torrey_Canyon
 De_Havilland_Comet
-Amoco_Cadiz
+Amoco_Cadiz_oil_spill
 Boeing_747
 Concorde
 English_ship_Ark_Royal_(1587)
@@ -1373,7 +1369,7 @@ Gas_metal_arc_welding
 London_Underground
 Telephone_exchange
 Three_Gorges_Dam
-Chicago_and_North_Western_Transportation_Company
+Chicago_and_North_Western_Railway
 EMD_F7
 General_Pershing_Zephyr
 Jordanhill_railway_station
@@ -1383,16 +1379,16 @@ Scott_Special
 Stourbridge_Lion
 Virginian_Railway
 Control_car
-FM_Consolidated_line
+FM_Consolidation_Line
 Grand_Central_Station_(Chicago)
 Liverpool_and_Manchester_Railway
 M-10001
-Rainhill_Trials
+Rainhill_trials
 Snaefell_Mountain_Railway
 TGV
 Trans-Siberian_Railway
 Winston_Tunnel
-Canadian_(train)
+The_Canadian
 Ffestiniog_Railway
 Indian_Railways
 Maglev
@@ -1434,7 +1430,7 @@ List_of_minor_planets:_26001–27000
 Beeching_cuts
 28,000_Friends
 Santa_Fe_CF7
-Milan,_Italy
+Milan
 DSB_(railway_company)
 U.S._Route_66
 United_States_Numbered_Highway_System
@@ -1443,10 +1439,10 @@ Civilization_(video_game)
 Lone_Wolf_(gamebooks)
 SimCity_(1989_video_game)
 StarCraft
-Stereo_display
+3D_display
 Volumetric_display
 3D_optical_data_storage
-6G_(network)
+6G
 Aerogel
 Agricultural_robot
 Airborne_wind_turbine
@@ -1468,7 +1464,7 @@ Bionic_contact_lens
 Bioplastic
 Blockchain
 Distributed_ledger
-Implant_(medicine)
+Implant
 Prosthesis
 Brain–computer_interface
 Brain-reading
@@ -1487,7 +1483,7 @@ De-extinction
 Digital_scent_technology
 DNA_vaccine
 Domed_city
-Dynamic_armour
+Electric_armour
 E-textiles
 Supercapacitor
 Electroencephalography
@@ -1495,7 +1491,7 @@ Electronic_nose
 Energy_harvesting
 Enzybiotics
 Exascale_computing
-Flexible_circuit_board
+Flexible_electronics
 Flywheel_energy_storage
 4D_printing
 Whole_genome_sequencing
@@ -1537,7 +1533,7 @@ Mobile_collaboration
 Educational_technology
 Molecular_electronics
 Molecular_nanotechnology
-Molten_salt_reactor
+Molten-salt_reactor
 Multi-function_structure
 Iris_recognition
 Nanoelectromechanical_systems
@@ -1549,10 +1545,10 @@ Nanosensor
 Nanowire_battery
 Optical_rectenna
 Neuroinformatics
-Neuromorphic_engineering
+Neuromorphic_computing
 Neuroprosthetics
 Ocean_thermal_energy_conversion
-Omni_Processor
+Omni_processor
 Oncolytic_virus
 Optical_computing
 Optical_disc
@@ -1561,7 +1557,7 @@ Personalized_medicine
 Phage_therapy
 Plantibody
 Plasma_propulsion_engine
-Powered_exoskeleton
+Exoskeleton_(human)
 Programmable_matter
 Pulse_detonation_engine
 Quantum_cryptography
@@ -1569,9 +1565,9 @@ Quantum_dot
 Quantum_radar
 Radio-frequency_identification
 Regenerative_medicine
-Reusable_launch_system
-RNA_vaccine
-Robot-assisted_surgery
+Reusable_launch_vehicle
+MRNA_vaccine
+Robotic_surgery
 Screenless_video
 Self-reconfiguring_modular_robot
 Semantic_Web
@@ -1658,7 +1654,7 @@ Gorée
 Hafun
 Harare
 Hargeisa
-Hogsback,_Eastern_Cape
+Hogsback,_South_Africa
 Huambo
 Jinja,_Uganda
 Johannesburg
@@ -1787,7 +1783,7 @@ Zulu_people
 Aberdare_Range
 Africa
 African_Great_Lakes
-Mount_Atlas
+The_Pleiades_(volcano_group)
 Awash_River
 Banco_National_Park
 Bioko
@@ -1948,7 +1944,7 @@ Sakurajima
 Tigris
 Yangtze
 Yellow_River
-Yenisey
+Yenisei
 Abadan,_Iran
 Abu_Dhabi
 Almaty
@@ -1956,7 +1952,7 @@ Amman
 Angkor
 Baghdad
 Baku
-Bangalore
+Bengaluru
 Bangkok
 Beijing
 Beirut
@@ -2019,7 +2015,7 @@ China
 Christmas_Island
 Cyprus
 Diego_Garcia
-East_Timor
+Timor-Leste
 Gaza_Strip
 Georgia_(country)
 Hong_Kong
@@ -2046,7 +2042,7 @@ North_Korea
 Northern_Cyprus
 Oman
 Pakistan
-Palestinian_territories
+Palestine
 Philippines
 Qatar
 Russia
@@ -2085,7 +2081,6 @@ London
 Luxembourg_City
 Madrid
 Marseille
-Milan
 Minsk
 Munich
 Oslo
@@ -2098,7 +2093,7 @@ Stockholm
 Tirana
 Vienna
 Warsaw
-Åland_Islands
+Åland
 Albania
 Andorra
 Austria
@@ -2232,7 +2227,7 @@ Guatemala
 Haiti
 Honduras
 Jamaica
-List_of_Canadian_provinces_and_territories_by_area
+Provinces_and_territories_of_Canada
 List_of_sovereign_states_and_dependent_territories_in_North_America
 Martinique
 Mexico
@@ -2367,13 +2362,13 @@ Robert_Falcon_Scott
 Demographics_of_Rwanda
 Demographics_of_South_Sudan
 Demographics_of_the_Comoros
-List_of_ethnic_groups_of_Africa
+List_of_contemporary_ethnic_groups_of_Africa
 Inga_dams
 Orange_River
 Asmara
 Brazzaville
 Bujumbura
-Djibouti_(city)
+Djibouti_City
 Dodoma
 Jamestown,_Saint_Helena
 Juba
@@ -2433,19 +2428,18 @@ Geography_of_Europe
 Geography_of_the_European_Union
 List_of_rivers_of_Europe
 Andorra_la_Vella
-Berne
+Bern
 Bratislava
 Chișinău
 Podgorica
 Pristina
 Riga
-San Marino
 Skopje
 Sofia
 Tallinn
 Valletta
 Vilnius
-zagreb
+Zagreb
 List_of_sovereign_states_and_dependent_territories_in_Europe
 Continental_shelf
 Peninsula
@@ -2514,7 +2508,7 @@ Prime_meridian
 Spatial_analysis
 Surveying
 Topography
-Bearing_(angle)
+Bearing_(navigation)
 Field_research
 Body_of_water
 Drainage_system_(geomorphology)
@@ -2522,7 +2516,7 @@ Swamp
 Erosion
 Soil
 Biogeography
-Climatology
+Climate_science
 Coastal_geography
 Environmental_resource_management
 Geomorphology
@@ -2549,7 +2543,7 @@ Geographical_feature
 Glossary_of_geography_terms
 Glossary_of_landforms
 History_of_Earth
-Indian Ocean
+Indian_Ocean
 Isthmus
 Land
 Landform
@@ -2601,7 +2595,7 @@ Guatemala_City
 Hamilton,_Bermuda
 Havana
 Nassau,_Bahamas
-Oranjestad,_Aruba
+Oranjestad
 Panama_City
 Port_of_Spain
 Roseau
@@ -2615,7 +2609,7 @@ Tegucigalpa
 Apia
 Nukuʻalofa
 Palikir
-Port Vila
+Port_Vila
 Suva
 Adelaide
 Gold_Coast,_Queensland
@@ -2639,14 +2633,14 @@ Geography_of_the_Federated_States_of_Micronesia
 Geography_of_Tonga
 Geography_of_Vanuatu
 Great_Artesian_Basin
-High_island
+Volcanic_island
 List_of_Oceanian_countries_by_population
 List_of_rivers_of_Australia
 Malay_Archipelago
 Melanesia
 Micronesia
 Outback
-Pacific_Plate
+Pacific_plate
 Polynesia
 Albert_Stanley,_1st_Baron_Ashfield
 Alfred_Russel_Wallace
@@ -2700,9 +2694,8 @@ Boreal_ecosystem
 Freshwater_ecosystem
 Groundwater-dependent_ecosystems
 Lake_ecosystem
-Large_marine_ecosystem
 Marine_ecosystem
-Montane_ecosystems
+Montane_ecosystem
 River_ecosystem
 Terrestrial_ecosystem
 Urban_ecosystem
@@ -2737,7 +2730,7 @@ Serengeti_National_Park
 National_park
 Natural_monument
 List_of_World_Heritage_Sites_in_Africa
-List_of_World_Heritage_Sites_in_the_Arab_states
+List_of_World_Heritage_Sites_in_the_Arab_States
 List_of_World_Heritage_Sites_in_the_Caribbean
 Geographic_information_science
 Aeromagnetic_survey
@@ -2760,7 +2753,7 @@ Atmosphere_of_Earth
 Pedosphere
 Flora
 Biosphere
-Physiographic_regions_of_the_world
+Physiographic_region
 Ecology
 Environmental_science
 Weathering
@@ -2797,12 +2790,12 @@ Czech_koruna
 Israeli_new_shekel
 Chilean_peso
 Philippine_peso
-UAE_dirham
+United_Arab_Emirates_dirham
 Colombian_peso
 Saudi_riyal
 Malaysian_ringgit
 Romanian_leu
-Milton_Friedman‎
+Milton_Friedman
 Anne_van_Aaken
 Alberto_Abadie
 Guy_Abeille
@@ -2843,7 +2836,7 @@ Olivier_Blanchard
 Rodolphe_Blavy
 Marshall_E._Blume
 Richard_Blundell
-Stephen_Bond
+Steve_Bond_(economist)
 Laurence_Boone
 Markus_Brunnermeier
 Nils_Brunsson
@@ -2924,17 +2917,16 @@ Alan_Hamlin
 Glenn_W._Harrison
 Andre_Haughton
 Fumio_Hayashi
-Maria_Luisa_Hayem
+María_Luisa_Hayem
 Éva_Hegedüs
 Cameron_Hepburn
-Benjamin_E._Hermalin
+Benjamin_Hermalin
 Rudolf_Hickel
 John_Hoddinott_(economist)
 Richard_Holden_(economist)
 Bengt_Holmström
 Jesús_Huerta_de_Soto
 Ayşe_İmrohoroğlu
-Anders_Indset
 Takatoshi_Ito
 Katsuhito_Iwai
 Jang_Chyi-lu
@@ -3075,7 +3067,7 @@ Benn_Steil
 Rüdiger_Sterzenbach
 Kjetil_Storesletten
 Andreas_Suchanek
-Lawrence_Summers
+Larry_Summers
 Kotaro_Suzumura
 Alex_Tabarrok
 Guido_Tabellini
@@ -3090,7 +3082,7 @@ Shigeto_Tsuru
 Roza_Uchkempirova
 Lilian_Uchtenhagen
 Harald_Uhlig
-Ihor_Umansky
+Ihor_Umanskyi
 Natacha_Valla
 Alexander_Van_der_Bellen
 John_Van_Reenen_(economist)
@@ -3101,10 +3093,10 @@ Catherine_Waddams
 Barry_R._Weingast
 Iván_Werning
 Martin_H._Wiggers
-Michael_Dean_Woodford
+Michael_Woodford
 Xie_Fuzhan
 Hiroshi_Yoshikawa
-Vitrenko_Yuriy_Yuriyovytch
+Yuriy_Vitrenko
 Yves_Crozet
 Jürg_Zeltner
 Junsen_Zhang
@@ -3114,32 +3106,31 @@ Stan_Zin
 Gylfi_Zoega
 Alina_Zotea
 Dirk_Zupancic
-Bricks_and_clicks_business_model
+Omnichannel_retail_strategy
 Inclusive_business_model
 Franchise
-Freemium_business_model
+Freemium
 Pay_what_you_can
 Value-added_reseller
 Loyalty_business_model
 Monopolistic_competition
 Multi-level_marketing
-Network_effects business_model
-Online_auction_business_model
-media_cooperative
-Premium_business_model
-open_source
+Network_effect
+Online_auction
+Media_cooperative
+Luxury_goods
 Pyramid_scheme
-Razor_and_blades_model
-Servitization_of_products_business_model
+Razor-and-blades_model
+Service_economy
 Subscription_business_model
-Network_Orchestrators_Companies
+Network_orchestrator
 Virtual_business_model
-Master_of Business Administration
-Bachelor's degree
-Associate degree
-Master's degree
-Academic degree
-Business education
+Master_of_Business_Administration
+Bachelor's_degree
+Associate_degree
+Master's_degree
+Academic_degree
+Business_education
 Master_of_Bioscience_Enterprise
 Master_of_Business_Communication
 Master_of_Business_and_Management
@@ -3148,21 +3139,20 @@ Master_of_Health_Administration
 Master_of_International_Business
 Master_of_Management
 Master_of_Marketing_Research
-Master_of_Project_Management
+Master_of_Science_in_Project_Management
 Master_of_Public_Administration
-Master_of_Real_Estate
-Master_of_Science_in_Business_Administration
+Graduate_real_estate_education_in_the_United_States
 Master_of_Science_in_Management
-Professional_Science_Master's_Degree_
-Green_MBA
+Professional_Science_Master's_Degree
+Sustainable_MBA
 Doctor_of_Business_Administration
 Doctor_of_Commerce
 Doctor_of_Health_Administration
 Doctor_of_Management
 Doctor_of_Public_Administration
-PhD_in_Management
+PhD_in_management
 Fellowship_in_Manufacturing_Management
-Engineering_Doctorate
+Doctor_of_Engineering
 Abandonment_rate
 ABC_analysis
 Abnormal_return
@@ -3195,7 +3185,7 @@ American_used_vehicle_exporting
 Analyst_relations
 Analytics
 Annoyance_factor
-Ansoff_Matrix
+Ansoff_matrix
 Arab_Bank_for_Economic_Development_in_Africa
 Arbitrage
 Archives_management
@@ -3210,7 +3200,7 @@ Attach_rate
 Auction
 Autarky
 Authorized_service_provider
-business_process_automation
+Business_process_automation
 Automated_Export_System
 Available-to-promise
 Average_accounting_return
@@ -3219,7 +3209,7 @@ Average_propensity_to_consume
 Average_propensity_to_save
 Back_office
 Back-to-back_loan
-Backsourcing
+Outsourcing
 Bagholder
 Baklava_bond
 Balance_of_trade
@@ -3228,7 +3218,7 @@ Balanced_scorecard
 Bank_for_International_Settlements
 Banking_BPO_services
 Bankruptcy
-Basic_Earnings_Per_Share
+Earnings_per_share
 Bear_raid
 Beggar_thy_neighbour
 Behavioral_analytics
@@ -3246,7 +3236,6 @@ Bilateral_investment_treaty
 Bill_of_IT
 Binding_corporate_rules
 Black_Sea_Trade_and_Development_Bank
-Black_Sea_trade_and_economy
 Black–Scholes_model
 Blue_chip_(stock_market)
 Blue_Dot_Network
@@ -3257,12 +3246,11 @@ Book_building
 Bookrunner
 Booze_cruise
 Border_effect
-Boston_matrix
+Growth–share_matrix
 Bottleneck_(production)
 Bought_deal
 Boutique_manufacturing
 Box_spread
-Box_spread_(options)
 Brady_Bonds
 Bretton_Woods_system
 Brick_and_mortar
@@ -3278,7 +3266,6 @@ Bull_trap
 Bull–bear_line
 Bunker_adjustment_factor
 Burn_rate
-Business_activity_monitoring
 Business_agility
 Business_alliance
 Business_analysis
@@ -3286,12 +3273,12 @@ Business_analyst
 Business_analytics
 Business_architecture
 Business_ecosystem
-Business_engineering
+Business_process
 Business_English
 Business_executive
-Business_information
+Business_intelligence
 Business_license
-Business_metadata
+Metadata
 Business_model
 Business_Model_of_Intercultural_Analysis
 Business_necessity
@@ -3301,9 +3288,7 @@ Business_operating_system_(management)
 Outline_of_business_management
 Business_park
 Business_partner
-Business_process
-Business_process_automation
-Business_process_overhead
+Operating_expense
 Business_process_re-engineering
 Business_relations
 Business_relationship_management
@@ -3316,7 +3301,7 @@ Busy_work
 Buy_side
 Buyout
 Cabotage
-CAF_-_Development_Bank_of_Latin_America
+CAF_–_Development_Bank_of_Latin_America_and_the_Caribbean
 Calmar_ratio
 CAN_SLIM
 Cannibalization_(marketing)
@@ -3333,11 +3318,11 @@ Captive_supply
 Captive_unit
 Career_development
 Caribbean_Development_Bank
-Carlos_A._Vegh
+Carlos_A._Végh
 Carmen_Reinhart
 CASA_ratio
-Cash_advance
-Cash_break_even_ratio
+Credit_card
+Cash_on_cash_return
 Cash_conversion_cycle
 Cash_cow
 Cash_flow_statement
@@ -3346,8 +3331,7 @@ Cash-flow_return_on_investment
 Cashless_society
 Category_design
 Central_American_Bank_for_Economic_Integration
-Central_Business_Register_(Denmark)
-Central_Business_Register_(Greenland)
+Central_Business_Register
 Central_limit_order_book
 Centralisation
 Certificate_of_origin
@@ -3380,7 +3364,7 @@ Colocation_(business)
 Combined_Nomenclature
 Commercial_bank
 Commercial_bribery
-Commission_of_Experts_on_Reforms_of_the_International_Monetary_and_Financial_System
+Stiglitz_Report
 Commodity
 Commodity_value
 Common_ordinary_equity
@@ -3393,7 +3377,7 @@ Competitor_analysis
 Concern_(business)
 Concession_(contract)
 Confirming_house
-Congagement
+China–United_States_relations
 Consularization
 Contingent_payment_sales
 Continuing_education_unit
@@ -3421,7 +3405,7 @@ Corruption
 Cost_accrual_ratio
 Cost_estimation_models
 Cost_of_capital
-Cost_structure
+Cost_leadership
 Cost-plus_contract
 Counting_house
 Country_attractiveness
@@ -3452,19 +3436,18 @@ Custodial_participant
 Custom_house
 Customer_attrition
 Customer_base
-Customer_delight
+Customer_satisfaction
 Customer_involvement_management
 Customer_knowledge
 Customer_relationship_management
 Customer_retention
-Customer_satisfaction
 Customer_switching
 Customer_value_proposition
-Customization_(international_marketing)
+Global_marketing
 Cyclically_adjusted_price-to-earnings_ratio
 Daigou
 Daily_Stocks
-Dashboard_(business)
+Dashboard_(computing)
 Datenna
 Days_in_inventory
 Days_payable_outstanding
@@ -3476,7 +3459,6 @@ Debt-to-capital_ratio
 Debt-to-equity_ratio
 Debt-to-GDP_ratio
 Debt-to-income_ratio
-Debtor_collection_period
 Debtor_days
 Debtor-in-possession_financing
 Dedollarisation
@@ -3493,7 +3475,7 @@ Design_manufacture_service
 Desktop_outsourcing
 Desorptive_capacity
 Development_finance_institution
-Digital_Invoice_Customs_Exchange_(DICE)
+Digital_invoice_customs_exchange
 Dim_sum_bond
 Diplomatic_correspondence
 Direct_finance
@@ -3501,6 +3483,7 @@ Direct_participation_program
 Direct_public_offering
 Direct-to-consumer
 Director_(business)
+Disintermediation
 Disruptive_innovation
 Distribution_(marketing)
 Dividend
@@ -3514,7 +3497,7 @@ Dogs_of_the_Dow
 Domestic_liability_dollarization
 Double_taxation
 Drawdown_(economics)
-Drawdown_cover_ratio
+Project_finance_model
 Due_diligence
 DuPont_analysis
 Dutch_disease
@@ -3522,7 +3505,6 @@ Duty-free_shop
 E-commerce
 Earnings
 Earnings_call
-Earnings_per_share
 Earnings_yield
 East_African_Development_Bank
 EB-5_visa
@@ -3533,7 +3515,7 @@ Economic_nationalism
 Economics_of_coffee
 Economy_monetization
 Eddy_Wymeersch
-Effective_gross_income
+Gross_rent_multiplier
 Efficiency_ratio
 Electronic_common_technical_document
 Electronic_communication_network
@@ -3541,7 +3523,7 @@ Electronic_data_interchange
 Elemental_cost_planning
 Elevator_pitch
 Emerging_market
-Empire_state_building
+Empire_State_Building
 Employee_offboarding
 Employee_value_proposition
 Employment_contract
@@ -3553,7 +3535,7 @@ Enterprise_resource_planning
 Enterprise_social_networking
 Enterprise_social_software
 Enterprise_value-to-sales_ratio
-Enterprise_Zone
+Urban_enterprise_zone
 Entrepreneurial_network
 Entrepreneurial_orientation
 Entrepreneurship_ecosystem
@@ -3573,7 +3555,7 @@ European_Bank_for_Reconstruction_and_Development
 European_Central_Bank
 European_depositary_receipt
 European_Investment_Bank
-EV/Ebitda
+EV/EBITDA
 EV/GCI
 Event-driven_investing
 Exchange_(organized_market)
@@ -3591,8 +3573,8 @@ Export-oriented_employment
 Export-oriented_industrialization
 Face_value
 Fair_value
-FATF_blacklist
-FDi_Magazine
+Financial_Action_Task_Force_blacklist
+FDi_Intelligence
 FDI_stock
 Feed_ratio
 Fill_or_kill
@@ -3626,11 +3608,10 @@ Forfaiting
 Formosa_bond
 Forward_rate_agreement
 Fossil_fuel_exporters
-Free_economic_zone
-Free_market
-Free_riding_(stock_market)
-Free_trade
 Free-trade_zone
+Free_market
+Freeriding_(stocks)
+Free_trade
 French_auction
 Fundamental_analysis
 Futures_contract
@@ -3660,16 +3641,15 @@ Growth_investing
 Growth_stock
 Gstock
 Hansen–Jagannathan_bound
-Hazard_analysis_and_critical_control_points
+Hazard_Analysis_Critical_Control_Point
 Hedge_(finance)
 High-yield_stock
 Home_bias_in_trade_puzzle
 Hot_equity_periods
 Hot_money
-House_stock
 Hybrid_market
 Illicit_financial_flows
-IMF_Balance_of_Payments_Manual
+Balance_of_payments
 Immediate_or_cancel
 Immigrant_investor_programs
 Implied_open
@@ -3684,7 +3664,6 @@ Indian_Trading_League
 Indication_of_interest
 Indirect_finance
 Inet
-Infection_ratio
 Information_ratio
 Initial_public_offering
 Initial_public_offering_of_Facebook
@@ -3700,18 +3679,18 @@ International_asset_recovery
 International_Bank_for_Reconstruction_and_Development
 International_business
 International_business_company
-capital_structure
+Capital_structure
 International_Centre_for_Settlement_of_Investment_Disputes
 International_Development_Association
 International_Finance_Corporation
 International_Financial_Congress
-International_financial_institutions
+International_financial_institution
 International_financial_management
 International_Financial_Reporting_Standards
 International_Fisher_effect
 International_investment_agreement
 International_Investment_Bank
-International_monetary_systems
+International_monetary_system
 International_trade_and_state_security
 International_trade_law
 Internationalization_and_localization
@@ -3727,7 +3706,7 @@ Investment_policy
 Investment_Policy_Framework_for_Sustainable_Development
 Investment_promotion_agency
 Investor_relations
-Investor-state_dispute_settlement
+Investor–state_dispute_settlement
 Invisible_balance
 Inward_investment
 IPO_underpricing_algorithm
@@ -3752,8 +3731,8 @@ Licensed_production
 Like_for_like
 Liquidation
 List_of_abbreviations_for_market_segments
-List_of_countries_by_FDI_abroad
-List_of_countries_by_received_FDI
+List_of_countries_by_foreign_direct_investment_outflows
+List_of_countries_by_foreign_direct_investment_inflows
 List_of_financial_districts
 List_of_free_economic_zones
 List_of_free-trade_zones
@@ -3802,9 +3781,9 @@ Modalities_(trade_negotiations)
 Model_risk
 Monetary_policy
 Money_flow_index
-Honey_Bee
+Honey_bee
 Monopolistic_competition_in_international_trade
-Monthly_income_preferred_stock
+Preferred_stock
 Mosaic_theory_(investments)
 Mr._Market
 Multilateral_Agreement_on_Investment
@@ -3814,7 +3793,7 @@ Multilateral_trading_facility
 Multinational_corporation
 Nation_branding
 National_Development_and_Reform_Commission
-National_development_bank
+List_of_national_development_banks
 National_Security_and_Investment_Act_2021
 National_treatment
 Net_capital_outflow
@@ -3845,10 +3824,9 @@ Operating_margin
 Operating_ratio
 Opportunity_cost
 Option_(finance)
-Organization_for_International_Investment
+Global_Business_Alliance
 Organizational_behavior
 Organizational_culture
-Outsourcing
 Over-the-counter_(finance)
 Overseas_Investment_Office
 Overweight_(stock_market)
@@ -3871,7 +3849,6 @@ Porter's_five_forces_analysis
 Portfolio_(finance)
 Post–earnings-announcement_drift
 Pre-IPO
-Preferred_stock
 Prestige_Bulletin
 Price-to-cash_flow_ratio
 Price–earnings_ratio
@@ -3903,9 +3880,9 @@ Red_herring_prospectus
 Registered_share
 Regulatory_compliance
 Relative_valuation
-Reputational_risk
+Reputational_damage
 Reserve_requirement
-Residual_supplier
+Vendor
 Residual_value
 Restricted_stock
 Return_of_capital
@@ -3935,12 +3912,12 @@ Secondary_market_offering
 Secondary_shares
 Sector_rotation
 Securities_account
-Securities_Class_Action
+Securities_class_action
 Securities_fraud
 Securities_offering
 Security_(finance)
 Sell_side
-Selling_climax
+Stock_market_crash
 Settlement_risk
 Shadow_stock
 Share_(finance)
@@ -3954,7 +3931,7 @@ Sharpe_ratio
 Short_interest_ratio
 Size_premium
 Slippage_(finance)
-Small_and_medium-sized_enterprises
+Small_and_medium_enterprises
 Smaller_reporting_company
 SMI_Expanded
 Social_dumping
@@ -3964,7 +3941,6 @@ Sortino_ratio
 Sourcing_advisory
 Sovereign_wealth_fund
 Sovereign_Wealth_Fund_Institute
-Special_and_differential_treatment
 Special_economic_zone
 SPI_20
 Spinning_(IPO)
@@ -3985,7 +3961,7 @@ Stock_dilution
 Stock_exchange
 Stock_market
 Stock_market_bubble
-Stock_market_cycles
+Stock_market_cycle
 Stock_market_data_systems
 Stock_Market_Learning
 Stock_market_equivalence
@@ -4011,7 +3987,7 @@ Sustainable_return_on_investment
 Swap_(finance)
 SWOT_analysis
 Systemic_risk
-T2S
+TARGET2-Securities
 Tax_competition
 Technical_analysis
 Texas_ratio
@@ -4046,7 +4022,7 @@ Trade_in_services
 Trade_in_services_statistics
 Trade_in_the_East_African_Community
 Trade_mission
-Trade_office
+Office
 Trademark
 Trader_(finance)
 Trading_nation
@@ -4054,7 +4030,7 @@ Trend_following
 Treynor_ratio
 Turnaround_stock
 Typical_price
-Uberisation
+Gig_worker
 Undercapitalization
 Undervalued_stock
 Underweight_(stock_market)
@@ -4072,28 +4048,26 @@ Vision_statement
 Vogelfluglinie
 Volatility_risk
 West_African_Development_Bank
-World_Bank
+World_Bank_Group
 World_Integrated_Trade_Solution
 World_Trade_Organization
 Yankee_Bond
 Yield_gap
 Zanny_Minton_Beddoes
-Banking
+Bank
 Barter
 Big_business
 Business_acumen
 Business_broker
 Business_ethics
 Business_hours
-Business_intelligence
-Business_mediator
-Business_model_design
+Mediation
 Business_plan
 Business_process_modeling
 Business_reference_model
 Business_rule
-Business_schools
-Business_trip
+Business_school
+Business_travel
 Change_management_analyst
 Commercial_law
 Company
@@ -4103,17 +4077,15 @@ Core_competency
 Corporate_law
 Cost_overrun
 Debenture
-Ebusiness
+Electronic_business
 Economic_democracy
 Economics
-Electronic_business
-Electronic_commerce
-Government_ownership
+State_ownership
 Growth_platforms
-Human_Resources
+Human_resources
 Insurance
 Intellectual_property
-Interim_Management
+Interim_management
 International_trade
 Investment
 Investment_management
@@ -4124,15 +4096,14 @@ American_business_history
 History_of_business_architecture
 History_of_marketing
 History_of_retail
-Capital_intensive_industry
+Capital_intensity
 Factory
 History_of_coal_mining
 Industrial_civilization
 Petroleum_Revolution
-Equity_investment
+Stock_trader
 Franchising
 Marketing_ethics
-Integrity_management
 Organizational_ethics
 Business_and_Computing
 Business_studies
@@ -4141,7 +4112,6 @@ Industrial_Revolution_in_the_United_States
 Production_line
 Business_economics
 Business_mathematics
-Business_Statistics
 Thunderbird_School_of_Global_Management
 Forbes
 Fortune_(magazine)
@@ -4151,7 +4121,6 @@ Financial_Advisor_(magazine)
 Mediaweek_(American_magazine)
 Entrepreneur_(magazine)
 Harvard_Business_School
-Business_school
 List_of_Ivy_League_business_schools
 List_of_emerging_technologies
 Agricultural_drone
@@ -4163,45 +4132,37 @@ Bioshelter
 Seawater_greenhouse
 New_Harvest
 Meat
-Four-dimensional_printing
 Mall_of_the_World
 Amorphous_metal_transformer
 Organic_solar_cell
-Jacquard_weaving
-Dynamic_Armor
+Jacquard_machine
 Shaped_charge
 RF_and_microwave_filter
 Dry_ice
 Magnetic_levitation
 Accumulator_(energy)
-Electric_cars
+Electric_car
 Magnetorheological_damper
 Electrorheological_fluid
-Gravitomagnetism
+Gravitoelectromagnetism
 Camera
 Metamaterial_cloaking
 Cloaking_device
-Space_colonies
-Self_healing_material
-Carbon_nanotubes
+Self-healing_material
 Space_elevator
 Potential_applications_of_carbon_nanotubes
-Carbon_fiber
-Claytronics
-Quantum_dots
+Carbon_fiber_reinforced_polymer
 Quantum_dot_laser
 Quantum_dot_display
-Computer_interface
+Interface_(computing)
 Movie_theater
 Autostereoscopy
 Stereoscopy
 Light_field
 Nintendo_3DS
-Swept-volume_display
-Laser_video_display
 Gamut
 Comparison_of_display_technology
-Visual_disabilities
+Visual_impairment
 Head-mounted_display
 Head-up_display
 Adaptive_optics
@@ -4210,39 +4171,33 @@ Google_Glass
 Microsoft_HoloLens
 Smell-O-Vision
 ISmell
-Flexible_electronics
-Electronic_devices
-Smartphones
+Smartphone
 Solar_cell
 Nokia
 Flexible_organic_light-emitting_diode
 Analogue_electronics
 Programmable_logic_device
 Signal_processing
-Neural_networks
+Neural_network
 Reconfigurable_computing
-RFID
 Pattern_recognition
 Computer_data_storage
-MRAM
-Actuators
+Magnetoresistive_RAM
+Actuator
 Thermoelectric_generator
 Holographic_Versatile_Disc
 Metal–insulator_transition
 KiteGen
 Americium
-Sustainocene
 Renewable_energy
 Nanotechnology
-DESERTEC
+Desertec
 BrightSource_Energy
 Solar_Millennium
-Deep_Cryogenic_Treatment
-Blowout_preventers
-Electric_double-layer_capacitor
+Blowout_preventer
 Regenerative_braking
 Humavox
-Plasma_arc_waste_disposal
+Plasma_gasification
 ITER
 National_Ignition_Facility
 Wendelstein_7-X
@@ -4252,27 +4207,21 @@ Muon-catalyzed_fusion
 Off-the-grid
 Autonomous_building
 Bloom_Energy_Server
-Lithium-air_battery
-Electric_car
-Electric_grid
-Nantenna
+Electrical_grid
 Smart_meter
 SuperSmart_Grid
-Wireless_energy_transfer
 WiTricity
 Resonant_inductive_coupling
 Passive_house
 Deepfake
 StyleGAN
 DeepDream
-Immersive_virtual_reality
-Virtusphere
+VirtuSphere
 3rd_Space_Vest
 Haptic_suit
-Immersive_technology
 Simulated_reality
 Holodeck
-Mobile_phones
+Mobile_phone
 Artificial_intelligence
 Blue_Brain_Project
 Human_Brain_Project
@@ -4281,79 +4230,68 @@ Progress_in_artificial_intelligence
 Technological_singularity
 Applications_of_artificial_intelligence
 Windows_Mixed_Reality
-Mixed_reality
 Smartglasses
 Pokémon_Go
-Blockchain_(database)
 Bitcoin
 Digital_currency
 Cryptocurrency
 E-democracy
-Smart_cities
 Smart_city
 Open_data
 Intelligent_environment
 DNA_digital_data_storage
 T-RAM
 Z-RAM
-CBRAM
+Programmable_metallization_cell
 SONOS
-RRAM
+Resistive_random-access_memory
 Racetrack_memory
 Nano-RAM
 Phase-change_memory
 FJG_RAM
 Millipede_memory
 Skyrmion
-Programmable_metallization_cell
 3D_XPoint
 Ferroelectric_RAM
-Magnetoresistive_random-access_memory
 NvSRAM
-Heat-Assisted_Magnetic_Recording
+Heat-assisted_magnetic_recording
 Patterned_media
-Shingled_Magnetic_Recording
-TDMR
-Perpendicular_Magnetic_Recording
+Shingled_magnetic_recording
+Two-dimensional_magnetic_recording
+Perpendicular_recording
 Hard_disk_drive
-Blu-ray_Disc
+Blu-ray
 Optical_storage
-GPGPU
 Parallel_computing
-Exocortex
-Driverless_car
+Self-driving_car
 Automated_guided_vehicle
 Surveillance
 Human–computer_interaction
 Computer_vision
 Digital_image_processing
-E-learning
-Telework
-Quantum_computer
-Smartstores
-Self_checkout
+Remote_work
+Smartstore
+Self-checkout
 Food_packaging
 Question_answering
-Corporate_Semantic_Web
-Semantic_Web_Services
+Semantic_web_service
 Semantic_Web_Stack
 Web_3.0
 Cognitive_radio
 Wireless_mesh_network
-Software_defined_antenna
+Reconfigurable_antenna
 GNU_Radio
 List_of_software-defined_radios
 Universal_Software_Radio_Peripheral
 Oculus_Rift
 HTC_Vive
 PlayStation_VR
-Artificial_uterus
 Embryo_space_colonization
-Reprogenetics
+New_eugenics
 Reproductive_technology
 Brain_implant
 Insulin_pump
-Artificial_pacemaker
+Pacemaker
 Joint_replacement
 Cochlear_implant
 Retinal_implant
@@ -4363,12 +4301,11 @@ Alcor_Life_Extension_Foundation
 Cryonics_Institute
 Animal_husbandry
 Revival_of_the_woolly_mammoth
-DNA_vaccination
 COVID-19
 Species
 Gene_therapy
 Bioremediation
-Biopunk_movement
+Biopunk
 Genetically_modified_food
 Superhuman
 Human_enhancement
@@ -4376,21 +4313,16 @@ Transhumanism
 Gene_doping
 Designer_baby
 Genetic_pollution
-Organ_transplantation
+Transplantation_(medicine)
 Spaceflight
 Immortality
 Biological_immortality
-Nanosensors
 Talimogene_laherparepvec
-Reolysin
-JX-594
-H101_virus
-Full_genome_sequencing
+Pelareorep
+Pexastimogene_devacirepvec
+Oncolytic_adenovirus
 Personal_genomics
-Robotic_surgery
 Diffusion_(business)
-Senolytics
-Stem_cell_treatments
 Stem_cell
 BioBrick
 International_Genetically_Engineered_Machine
@@ -4409,10 +4341,9 @@ Hand_transplantation
 Visual_prosthesis
 Caseless_ammunition
 Lightweight_Small_Arms_Technologies
-Directed_energy_weapon
-Laser_Weapon_System
-Electrolaser
 Directed-energy_weapon
+AN/SEQ-3_Laser_Weapon_System
+Electrolaser
 Coilgun
 Railgun
 Electrothermal-chemical_technology
@@ -4424,7 +4355,7 @@ Avangard_(hypersonic_glide_vehicle)
 Kh-47M2_Kinzhal
 3M22_Zircon
 BrahMos-II
-Prompt_Global_Strike
+Conventional_Prompt_Strike
 DARPA_Falcon_Project
 DF-ZF
 Boeing_X-51_Waverider
@@ -4437,42 +4368,40 @@ Precision-guided_firearm
 EXACTO
 Smart_bullet
 Sonic_weapon
-Long_Range_Acoustic_Device
+Long-range_acoustic_device
 Stealth_technology
-Electronic_countermeasures
+Electronic_countermeasure
 Plasma_stealth
 Stealth_aircraft
-Radar-absorbent_material
+Radiation-absorbent_material
 Telescoped_ammunition
 Lethal_autonomous_weapon
-Spin_gravity
 Bigelow_Aerospace
 Blue_Origin
 SpaceX
-Expendable_launch_vehicle
+Expendable_launch_system
 Space_launch_market_competition
 New_Glenn
 SpaceX_Starship
-Model_(people)
+Model_(person)
 Rotimatic
 Terraforming
 Paralysis
-Warfare
+War
 Construction
 Firefighting
-Elderly
-Disabled
-Exoskeleton_(human)
+Old_age
+Disability
 ReWalk
 Human_Universal_Load_Carrier
-Armor
+Armour
 Iron_Man's_armor
 Future_Force_Warrior
-Autonomous_research_robot
+Denning_Mobile_Robot_Company
 Swarm_intelligence
-Autonomous_robotics
+Autonomous_robot
 Particle_swarm_optimization
-Multi-agent_systems
+Multi-agent_system
 Behavior-based_robotics
 Unmanned_(disambiguation)
 Mass_surveillance
@@ -4484,76 +4413,73 @@ Unmanned_aerial_vehicle
 AeroVironment
 AeroVironment_Global_Observer
 AeroVironment_Nano_Hummingbird
-Unmanned_combat_air_vehicle
+Unmanned_combat_aerial_vehicle
 Unmanned_ground_vehicle
-Unmanned_space_vehicle
+Uncrewed_spacecraft
 Unmanned_surface_vehicle
 Unmanned_underwater_vehicle
 Autonomous_underwater_vehicle
 Airless_tire
 Tweel
-Autonomous_Rail_Rapid_Transit
+Autonomous_Rapid_Transit
 Air_pollution
-Oil_consumption
+Petroleum
 Electric_vehicle
-Ionocraft
+Ion-propelled_aircraft
 Electrohydrodynamics
-X-53_Active_Aeroelastic_Wing
-Adaptive_Compliant_Wing
+Boeing_X-53_Active_Aeroelastic_Wing
+Adaptive_compliant_wing
 Fluidics
 Aircraft_flight_control_system
 BAE_Systems_Demon
-Flying_car_(aircraft)
+Flying_car
 Terrafugia_Transition
 Moller_M400_Skycar
 Urban_Aeronautics_X-Hawk
-AeroMobil
+AeroMobil_s.r.o._AeroMobil
 Fusion_rocket
-Interstellar_Travel
+Interstellar_travel
 Hoverbike
 Hovertrain
-Ground_effect_train
+Ground-effect_train
 Aérotrain
 Duke_University_Medical_Center_Patient_Rapid_Transit
-High_Altitude_Platforms
+High-altitude_platform_station
 Jet_pack
 Backpack_helicopter
-Maglev_train
 Vactrain
 Transrapid
-Shanghai_Maglev_Train
+Shanghai_maglev_train
 Linimo
-High_temperature_superconductivity
 Cryogenics
-Levicar
+Ford_Levacar_Mach_I
 Mass_driver
 Personal_rapid_transit
 Morgantown_Personal_Rapid_Transit
-ULTra
+Ultra_(personal_rapid_transit)
 Physical_Internet
 Scooter-sharing_system
-Bird_(company)
+Bird_(disambiguation)
 ET3_Global_Alliance
 Hyperloop
-Propellant_depot
+Orbital_propellant_depot
 Falcon_9
 Falcon_Heavy
-Self-driving_car
 Waymo
-Tesla_FSD
+Tesla_Autopilot
 Non-rocket_spacelaunch
 Orbital_ring
 Skyhook_(structure)
 Space_fountain
 Spaceplane
-Hypersonic_transport
-Reaction_Engines_A2
+Supersonic_transport
+LAPCAT
 Skylon_(spacecraft)
 Vehicular_communication_systems
 Artificial_Passenger
 Dedicated_short-range_communications
 Intelligent_transportation_system
-Anthropogeny
+Human_evolution
 Differential_technological_development
 Diffusion_of_innovations
 Ecological_modernization
@@ -4561,18 +4487,18 @@ Environmental_technology
 Frugal_innovation
 Green_development
 Industrial_ecology
-List_of_inventions
+Timeline_of_historic_inventions
 List_of_inventors
 Technology_readiness_level
 Bioethics
 Casuistry
 Computer_ethics
 Engineering_ethics
-Nanoethics
+Ethics_of_nanotechnologies
 Neuroethics
 Wayback_Machine
 Toolbox
-Tool_use_by_animals
+Tool_use_by_non-human_animals
 Stone_tool
 Paleolithic
 Industrial_Revolution
@@ -4580,7 +4506,7 @@ Automation
 Mallet
 Brace_(tool)
 Plane_(tool)
-Auger_(drill)
+Wood_auger
 Gimlet_(tool)
 Hammer
 Ruler
@@ -4588,11 +4514,10 @@ Knife
 Upholstery_regulator
 History_of_technology
 Anthropology
-Human_evolution
-Common_chimpanzee
-Hominin
+Chimpanzee
+Hominini
 Australopithecus_afarensis
-Carcasses_of_animals
+Carrion
 Hand_axe
 Food_chain
 Spear
@@ -4601,7 +4526,7 @@ Predation
 Mechanics
 Ancient_Greece
 Ancient_Rome
-Waterwheel
+Water_wheel
 Dark_Ages_(historiography)
 Windmill
 Machine_tool
@@ -4615,8 +4540,8 @@ Chisel
 Drill_bit
 Lever
 Mechanical_advantage
-Post_maul
-Compression_(physical)
+Sledgehammer
+Compression_(physics)
 Screwdriver
 Torque
 Anvil
@@ -4638,28 +4563,26 @@ Welder
 Soldering_iron
 Rivet_gun
 Nail_gun
-Glue_gun
+Hot-melt_adhesive
 Integrated_development_environment
 Spreadsheet
 Personal_protective_equipment
-Safety_glasses
 Earplug
-Biohazard
+Biological_hazard
 Simple_machine
 Force
 Renaissance
 Wheel_and_axle
 Pulley
 Inclined_plane
-Wedge_(mechanical_device)
-Screw_(simple_machine)
-Hand_saws
+Wedge
+Screw_mechanism
+Hand_saw
 Locking_pliers
 Rotary_tool
 Multi-tool
-Swiss_army_knife
+Swiss_Army_knife
 Lineman's_pliers
-Hand_saw
 Hand_tool
 Sawhorse
 Workbench
@@ -4670,13 +4593,13 @@ Block_plane
 Bradawl
 Breaker_bar
 Card_scraper
-Cat's_paw_(nail_puller)
+Cat's_paw_(tool)
 Caulk
 Clamp_(tool)
-Crowbar_(tool)
+Crowbar
 Fish_tape
 Glass_breaker
-Grease_gun_(tool)
+Grease_gun
 Hammer_tacker
 Hawk_(plasterer's_tool)
 Hex_key
@@ -4684,7 +4607,7 @@ Hole_punch
 Impact_driver
 Jack_(device)
 Lug_wrench
-Mitre_box
+Miter_box
 Monkey_wrench
 Nut_driver
 Paint_roller
@@ -4700,7 +4623,6 @@ Punch_(tool)
 Punch_down_tool
 Putty_knife
 Scratch_awl
-Sledgehammer
 Socket_wrench
 Spike_maul
 Staple_gun
@@ -4715,7 +4637,6 @@ Upholstery_hammer
 Broom
 Bucket
 Feather_duster
-Floor_buffer
 Floor_scrubber
 Hataki
 Mop
@@ -4723,12 +4644,12 @@ Mop_bucket_cart
 Needlegun_scaler
 Peg_wood
 Pipe_cleaner
-Pith_wood
+Pith
 Pressure_washing
-Abrasive_blasting
+Sandblasting
 Sponge_(tool)
 Squeegee
-Steam_mop
+Vapor_steam_cleaner
 Tawashi
 Vacuum_cleaner
 Cutting
@@ -4748,7 +4669,7 @@ Diagonal_pliers
 Diamond_blade
 Diamond_tool
 Drawknife
-Emery_cloth
+Sandpaper
 File_(tool)
 Fretsaw
 Froe
@@ -4769,11 +4690,10 @@ Nibbler
 Pipecutter
 Pizza_cutter
 Plasma_cutting
-Pocket_knife
+Pocketknife
 Rasp
 Razor
 Reamer
-Sandpaper
 Saw
 Scalpel
 Scissors
@@ -4800,7 +4720,7 @@ Tree_planting_bar
 Tree_shelter
 Tree_spade
 Tree_measurement
-3D_scanner
+3D_scanning
 Angle_gauge
 Biltmore_stick
 Chain_(unit)
@@ -4819,7 +4739,7 @@ Wildfire_suppression_equipment_and_personnel
 Aerial_firefighting
 DC-10_Air_Tanker
 Driptorch
-Fire_flapper_(tool)
+Fire_flapper
 Fire_rake
 Fire_retardant
 Helitack
@@ -4831,7 +4751,6 @@ Labrys
 Log_splitter
 Marking_axe
 Splitting_maul
-Bow_saw
 Bucksaw
 Chainsaw_safety_clothing
 Chainsaw_safety_features
@@ -4852,16 +4771,14 @@ Harvester_(forestry)
 Heli-logging
 Logging_truck
 Lombard_Steam_Log_Hauler
-Michigan_logging_wheels
-Peavey_(tool)
+Horse_logging
 Pickaroon
 Pike_pole
 Skid_cone
 Skidder
-Washington_Iron_Works_Skidder
+Washington_Winch,_East_Gippsland
 Steam_donkey
 Yarder
-Swing_yarder
 Denailer
 Firewood_processor
 Forest_railway
@@ -4873,8 +4790,7 @@ Log_house_moulder
 Log_pond
 Stump_grinder
 Chainsaw_mill
-Tree_tyer
-Tsakat
+Tree_baler
 Whoopie_sling
 Kiln
 Woodchipper
@@ -4886,7 +4802,7 @@ Dibber
 Garden_fork
 Grafter
 Grass_shears
-Grass_Stitcher
+Grass_stitcher
 Homi_(tool)
 Hori_hori
 Kirpi
@@ -4932,39 +4848,36 @@ Teaware
 Apple_corer
 Basting_(cooking)
 Beanpot
-Biscuit_press
-Blow_torch
-Boil_over_preventer
+Cookie_press
+Milk_watcher
 Bottle_opener
 Bowl
 Bread_knife
-Browning_tray
+Microwave_oven
 Butter_curler
 Cake_and_pie_server
-Cheese_cutter
 Cheese_knife
-Cheese_slicer
 Cheesecloth
 Chef's_knife
 Cherry_pitter
 Chinois
-Clay_pot
+Pottery
 Cleaver
 Colander
 Cookie_cutter
 Corkscrew
-Crab_cracker
+Nutcracker
 Cutting_board
-Dough_scraper
+Scraper_(kitchen)
 Edible_tableware
 Egg_piercer
-Egg_poacher
-Egg_separator
+Poached_egg
+Egg_separation
 Egg_slicer
 Egg_timer
 Fillet_knife
-Fish_slice_(kitchen_utensil)
-Flour_sifter
+Fish_slice
+Sieve
 Food_mill
 Funnel
 Garlic_press
@@ -4972,21 +4885,19 @@ Grapefruit_knife
 Honey_dipper
 Ladle_(spoon)
 Lame_(kitchen_tool)
-Lemon_reamer
+Citrus_reamer
 Lemon_squeezer
 Lobster_pick
 Mandoline
 Measuring_cup
 Measuring_spoon
 Meat_grinder
-Meat_tenderiser
+Meat_tenderizer
 Meat_thermometer
-Melon_baller
-Herb_chopper
+Melon_ball
 Microplane
 Milk_frother
 Mortar_and_pestle
-Nutcracker
 Nutmeg_grater
 Oven_glove
 Pastry_bag
@@ -4994,23 +4905,21 @@ Pastry_blender
 Pastry_brush
 Peel_(tool)
 Peeler
-Pepper_mill
+Burr_mill
 Pie_bird
 Potato_masher
 Potato_ricer
-Pot-holder
-Poultry_shears
+Potholder
 Roller_docker
 Rolling_pin
-Salt_shaker
+Salt_and_pepper_shakers
 Scoop_(utensil)
-Sieve
 Slotted_spoon
 Spatula
 Spider_(utensil)
-Sugar_thermometer
+Candy_thermometer
 Tamis
-Tin_opener
+Can_opener
 Tomato_knife
 Tongs
 Trussing_needle
@@ -5045,18 +4954,16 @@ Angle_grinder
 Belt_sander
 Concrete_saw
 Crusher
-Oxy-fuel_welding_and_cutting
-Die_grinder
+Oxy–fuel_welding_and_cutting
 Drill
 Electric_motor_brake
-Hot-melt_adhesive
 Hammer_drill
 Heat_gun
 Impact_wrench
 Jackhammer
-Jigsaw_(power_tool)
+Jigsaw_(tool)
 Jointer
-Multi-tool_(power_tool)
+Oscillating_multi-tool
 Power_trowel
 Radial_arm_saw
 Random_orbital_sander
@@ -5094,29 +5001,28 @@ Khatam
 Kohlrosing
 Log_building
 Marquetry
-Millwork_(building_material)
-Parquetry
+Millwork
+Parquet
 Pyrography
 Relief_carving
 Root_carving
 Sawdust
 Segmented_turning
-Shingle_weaving
+Shingle_weaver
 Shipbuilding
 Spindle_turning
 Timber_framing
-Treen_(object)
+Treen
 Whittling
 Wood_carving
 Woodturning
-Wood_flour
 List_of_woods
 Softwood
-Cedar_wood
+List_of_plants_known_as_cedar
 Calocedrus
 Cedrus
 Cypress
-Douglas-fir
+Douglas_fir
 Fir
 Juniper
 Larch
@@ -5140,9 +5046,9 @@ Bilinga_(wood)
 Birch
 Dalbergia_melanoxylon
 Acacia_melanoxylon
-Boxwood
+Buxus
 Guibourtia
-Cinnamomum_camphora
+Camphora_officinarum
 Cedrela
 Prunus
 Chestnut
@@ -5167,7 +5073,7 @@ Mahogany
 Swietenia_macrophylla
 Khaya
 Shorea
-Padauk
+Pterocarpus
 Pear
 Plum
 Populus
@@ -5182,7 +5088,7 @@ Teak
 Podocarpus_totara
 Entandrophragma
 Juglans
-Wenge
+Millettia_laurentii
 Willow
 Zebrawood
 Engineered_wood
@@ -5193,8 +5099,7 @@ Medium-density_fibreboard
 Oriented_strand_board
 Particle_board
 Plywood
-Wood-plastic_composite
-Category:Woodworking_tools
+Wood–plastic_composite
 Adze
 Burnisher
 Fence_(woodworking)
@@ -5210,7 +5115,7 @@ List_of_timber_framing_tools
 Veneer_hammer
 Vise
 Warrington_hammer
-Winding_sticks
+Winding_stick
 Wood_scribe
 Workbench_(woodworking)
 Band_clamp
@@ -5219,14 +5124,13 @@ F-clamp
 Flooring_clamp
 Gripe_(tool)
 Holdfast_(tool)
-Mitre_clamp
+Miter_clamp
 Pipe_clamp
 Backsaw
 Compass_saw
 Frame_saw
-Jigsaw_(tool)
 Keyhole_saw
-Rip_saw
+Ripsaw
 Veneer_saw
 Bedrock_plane
 Chamfer_plane
@@ -5245,15 +5149,15 @@ Scrub_plane
 Shoulder_plane
 Smoothing_plane
 Spokeshave
-Woodworking_joints
+Joinery
 Birdsmouth_joint
-Biscuit_joint
+Biscuit_joiner
 Box_joint
 Bridle_joint
 Butt_joint
 Butterfly_joint
 Coping_(joinery)
-Crown_of_Thorns_(woodworking)
+Tramp_art
 Dado_(joinery)
 Dovetail_joint
 Finger_joint
@@ -5262,7 +5166,7 @@ Halved_joint
 Hammer-headed_tenon
 Knee_(construction)
 Lap_joint
-Mason's_mitre
+Mason's_miter
 Miter_joint
 Mortise_and_tenon
 Rabbet
@@ -5294,7 +5198,7 @@ American_Association_of_Woodturners
 Architectural_Woodwork_Institute
 British_Woodworking_Federation
 Building_and_Wood_Workers'_International
-Caricature_Carvers_of_America
+Caricature_carving
 International_Federation_of_Building_and_Wood_Workers
 National_Wood_Carvers_Association
 Society_of_Wood_Engravers
@@ -5307,7 +5211,6 @@ Quarter_sawing
 Rift_sawing
 Frame_and_panel
 Frameless_construction
-Category:Woodworking
 Prehistoric_technology
 Prehistory
 Timeline_of_prehistory
@@ -5320,7 +5223,7 @@ Glossary_of_archaeology
 Lithic_technology
 History_of_agriculture
 Neolithic_Revolution
-Neolithic_founder_crops
+Founder_crops
 New_World_crops
 Ard_(plough)
 Celt_(tool)
@@ -5339,10 +5242,9 @@ Grinding_slab
 Ground_stone
 Hearth
 Aşıklı_Höyük
-Qesem_cave
+Qesem_Cave
 Mano_(stone)
 Metate
-Pottery
 Quern-stone
 Prehistoric_storage_pits
 Hunting_hypothesis
@@ -5365,7 +5267,7 @@ Cumberland_point
 Eden_point
 Folsom_point
 Lamoka_projectile_point
-Manis_Mastodon_Site
+Manis_Mastodon_site
 Plano_point
 Transverse_arrowhead
 Game_drive_system
@@ -5397,7 +5299,7 @@ Striking_platform
 Tool_stone
 Yubetsu_technique
 Bannerstone
-Blade_(archaeology)
+Lithic_blade
 Prismatic_blade
 Bone_tool
 Bow_drill
@@ -5407,7 +5309,7 @@ Oar
 Pesse_canoe
 Chopper_(archaeology)
 Chopping_tool
-Cleaver_(tool)
+Cleaver_(Stone_Age_tool)
 Denticulate_tool
 Fire_plough
 Fire-saw
@@ -5464,15 +5366,15 @@ Fulacht_fiadh
 Causewayed_enclosure
 Tor_enclosure
 Neolithic_circular_enclosures_in_Central_Europe
-Goseck_circle
+Goseck_Circle
 Cursus
 Henge
 Thornborough_Henges
-List_of_oldest_known_surviving_buildings
+List_of_oldest_extant_buildings
 Megalithic_architectural_elements
 Midden
 Timber_circle
-Timber_trackway
+Historic_roads_and_trails
 Sweet_Track
 Prehistoric_art
 Basket_weaving
@@ -5500,7 +5402,6 @@ Weaving
 History_of_wine
 Areni-1_winery
 History_of_the_wine_press
-Category:Prehistoric_art
 Art_of_the_Upper_Paleolithic
 Art_of_the_Middle_Paleolithic
 List_of_Stone_Age_art
@@ -5513,7 +5414,7 @@ History_of_painting
 Pigment
 Cup_and_ring_mark
 Geoglyph
-Golden_hat
+Gold_hat
 Guardian_stones
 Megalithic_art
 Petroform
@@ -5536,7 +5437,7 @@ Round_barrow
 Mound_Builders
 List_of_burial_mounds_in_the_United_States
 Chamber_tomb
-Cotswold-Severn_Group
+Cotswold–Severn_Group
 Cist
 Dartmoor_kistvaens
 Clava_cairn
@@ -5546,14 +5447,11 @@ Dolmen
 Great_dolmen
 Pyre
 Gallery_grave
-Transepted_gallery_grave
-Wedge-shaped_gallery_grave
 Grave_goods
 Jar_burial
 Long_barrow
 Unchambered_long_barrow
 Grønsalen
-Megalithic_tomb
 Mummy
 Passage_grave
 Rectangular_dolmen
@@ -5573,11 +5471,11 @@ Evolutionary_musicology
 Music_archaeology
 Prehistoric_music
 Alligator_drum
-Paleolithic_flutes
+Paleolithic_flute
 Divje_Babe_flute
 Gudi_(instrument)
-Prehistoric_numerals
-Evolutionary_origin_of_religions
+Tally_marks
+Evolutionary_origin_of_religion
 Prehistoric_religion
 Entheogenic_drugs_and_the_archaeological_record
 Prehistoric_warfare
@@ -5591,80 +5489,65 @@ Sound_card
 Computer_speakers
 Motherboard
 Software
-Instruction_(computing)
+Instruction_set_architecture
 Computing
 Digital_electronics
 Computer_hardware
 Von_Neumann_architecture
 First_Draft_of_a_Report_on_the_EDVAC
-Digital_computer
 Arithmetic_logic_unit
 Processor_register
 Control_unit
 Instruction_register
 Program_counter
 Computer_memory
-Instruction_(computer_science)
 Mass_storage
-Input_and_output
+Input/output
 Stored-program_computer
 Bus_(computing)
-Von_Neumann_bottleneck
 Random-access_memory
 Expansion_card
 Power_supply_unit_(computer)
 Optical_disc_drive
-Mouse_(computing)
 Modem
 Touchpad
 Pointing_stick
 Tablet_computer
-Touch_screen
+Touchscreen
 Case_modding
 Switched-mode_power_supply
 Power_MOSFET
 MOSFET
-CPU
-RAM
-CD
-Hard_disk
-Expansion_slot
 Microprocessor
 Semiconductor_device_fabrication
-CPU_cooling
+Computer_cooling
 Graphics_processing_unit
-Clock_speed
+Clock_rate
 Chipset
 Northbridge_(computing)
 Southbridge_(computing)
 Super_I/O
 Serial_port
-Hardware_monitoring
-Fan_control
-Dynamic_RAM
-Synchronous_DRAM
-MOS_memory
+System_monitor
+Computer_fan_control
+Dynamic_random-access_memory
+Synchronous_dynamic_random-access_memory
+Semiconductor_memory
 Memory_cell_(computing)
-MOS_capacitor
-Dual_in-line_memory_module
+DIMM
 Read-only_memory
 BIOS
-Bootstrapping_(computing)
+Bootstrapping
 Booting
 Nonvolatile_BIOS_memory
 Floating-gate_MOSFET
 Firmware
-Unified_Extensible_Firmware_Interface
+UEFI
 CMOS
 Electric_battery
-CMOS_memory
-Watch_battery
-Video_card
-Video_games
+Button_cell
 Computer_graphics
-Video_memory
-SDRAM
-MOS_integrated_circuit
+Video_random-access_memory
 Voltage_regulator_module
 Voltage
 Digital_media
@@ -5674,41 +5557,31 @@ Disk_array_controller
 Memory_card
 USB_flash_drive
 CD-ROM
-DVD-ROM
-BD-ROM
-Optical_disk_drive
-Universal_Serial_Bus
+USB
 Peripheral
 Input_device
 Output_device
-Input_devices
-Keyboard_(computing)
 Webcam
 Microphone
 Joystick
 Image_scanner
-Computer_speaker
 Braille_embosser
-Mainframe_Computer
+Mainframe_computer
 IBM_System_z9
 Minicomputer
-Process_control
+Industrial_process_control
 Laboratory_automation
 Supercomputer
 Fugaku_(supercomputer)
-LINPACK_benchmark
+LINPACK_benchmarks
 Summit_(supercomputer)
-Mobile_phone
 Cloud_computing
 Embedded_system
 Internet_of_things
-Systems_on_chip
+System_on_a_chip
 Upgrade
-Hard_drive
-SSD
 USB_3.0
-GPU
-Computer_recycling
+Electronic_waste_recycling
 Hazard
 United_States_Environmental_Protection_Agency
 Natural_environment
@@ -5720,7 +5593,7 @@ Tin
 Silicon
 Iron
 Aluminium
-Plastics
+Plastic
 Copper
 Gold
 Tantalum
@@ -5728,7 +5601,7 @@ Silver
 Platinum
 Palladium
 Lead
-E-waste
+Electronic_waste
 Polychlorinated_dibenzodioxins
 Polychlorinated_biphenyl
 Cadmium
@@ -5737,18 +5610,15 @@ Radionuclide
 Mercury_(element)
 Lead_glass
 Cathode_ray_tube
-Toxic_heavy_metal
+Metal_toxicity
 European_Union
-Environmental_Protection_Agency
-E-cycling
-Electronic_waste
 Dell
 Computer_Aid_International
 Computer_architecture
 Electronic_hardware
 Glossary_of_computer_hardware_terms
 List_of_computer_hardware_manufacturers
-Open-source_computing_hardware
+List_of_open-source_hardware_projects
 Open-source_hardware
 Transistor
 Pointing_device
@@ -5756,7 +5626,6 @@ Graphics_tablet
 Game_controller
 Light_pen
 Optical_mouse
-Touchscreen
 Trackball
 Refreshable_braille_display
 Sound_chip
@@ -5765,28 +5634,25 @@ Electronic_visual_display
 Plotter
 Removable_media
 Disk_pack
-Blu-ray
-Solid-state_hybrid_drive
+Hybrid_drive
 Network_interface_controller
 Fax_modem
 Computer_port_(hardware)
 Ethernet
-IEEE_1394
+FireWire
 Parallel_port
 PS/2_port
-USB
 Thunderbolt_(interface)
 DisplayPort
 HDMI
 Digital_Visual_Interface
 VGA_connector
-Serial_ATA
+SATA
 Phone_connector_(audio)
 Computer_science
 ACM_Computing_Classification_System
 Printed_circuit_board
-Very_Large_Scale_Integration
-System_on_a_chip
+Very-large-scale_integration
 Green_computing
 Electronic_design_automation
 Hardware_acceleration
@@ -5794,7 +5660,7 @@ Real-time_computing
 Dependability
 Computer_network
 Network_architecture
-Network_protocol
+Communication_protocol
 Networking_hardware
 Network_scheduler
 Network_performance
@@ -5808,7 +5674,7 @@ Programming_language_theory
 Programming_tool
 Programming_paradigm
 Programming_language
-Compiler_construction
+Compiler
 Domain-specific_language
 Modeling_language
 Software_framework
@@ -5816,7 +5682,7 @@ Software_configuration_management
 Library_(computing)
 Software_repository
 Software_development
-Control_variable_(programming)
+Control_flow
 Software_development_process
 Requirements_analysis
 Software_design
@@ -5831,8 +5697,7 @@ Formal_language
 Automata_theory
 Computational_complexity_theory
 Logic_in_computer_science
-Semantics_(computer_science)
-Algorithm_design
+Semantics_(programming_languages)
 Analysis_of_algorithms
 Algorithmic_efficiency
 Randomized_algorithm
@@ -5866,7 +5731,6 @@ Social_computing
 Ubiquitous_computing
 Visualization_(graphics)
 Computer_accessibility
-Concurrency_(computer_science)
 Concurrent_computing
 Distributed_computing
 Multithreading_(computer_architecture)
@@ -5885,7 +5749,7 @@ Multi-task_learning
 Cross-validation_(statistics)
 Computer_animation
 Rendering_(computer_graphics)
-Photo_manipulation
+Photograph_manipulation
 Image_compression
 Solid_modeling
 Enterprise_software
@@ -5904,35 +5768,29 @@ Word_processor
 Document_management_system
 Application_software
 Desktop_computer
-Personal_computer_hardware
-Data_(computing)
+Digital_data
 Software_engineering
-Computer_system
 Computer_program
 Software_documentation
-Low_level_language
-Executable_code
-Instruction_set_architecture
+Low-level_programming_language
+Executable
 System_call
-Input/output
 User_(computing)
 Instruction_cycle
-Branch_instruction
+Branch_(computer_science)
 Interrupt
-Smartphone
 Server_(computing)
 Multi-core_processor
 High-level_programming_language
 Natural_language
-Compiler
 History_of_software
 Ada_Lovelace
-Analytical_Engine
+Analytical_engine
 Bernoulli_number
-John_Wilder_Tukey
+John_Tukey
 JSTOR
-OED
-Rand_Corporation
+Oxford_English_Dictionary
+RAND_Corporation
 Software_categories
 Blender_Game_Engine
 Free_software
@@ -5946,7 +5804,6 @@ Online_food_ordering
 Online_grocer
 Online_pharmacy
 Online_advertising
-Online_auction
 Comparison_shopping_website
 Auction_software
 Social_commerce
@@ -5961,18 +5818,17 @@ Help_desk
 Online_chat
 E-procurement
 Purchase-to-pay
-List_of_software
+Outline_of_software
 System_software
 Supervisory_program
-Boot_loader
+Bootloader
 Shell_(computing)
-Window_system
+Windowing_system
 Device_driver
-Software_utility
+Utility_software
 Control_Panel_(Windows)
-Malicious_software
+Malware
 Practical_joke
-Desktop_applications
 Web_browser
 Microsoft_Office
 Mobile_app
@@ -5980,7 +5836,6 @@ Ubuntu_Touch
 JavaScript
 Web_page
 Adobe_Flash
-Server_software
 Web_application
 Web_server
 Java_(programming_language)
@@ -5989,7 +5844,6 @@ Node.js
 Plug-in_(computing)
 Embedded_software
 Embedded_operating_system
-Software_developer
 Debugging
 Technical_support
 Debugger
@@ -5997,13 +5851,10 @@ Linker_(computing)
 Text_editor
 Software_architecture
 Analog_computer
-Platform_(computing)
 Graphical_user_interface
 End-user_development
 Execution_(computing)
-Computer_storage
 Computation
-Control_flow
 Software_testing
 Commercial_software
 Software_bug
@@ -6014,73 +5865,69 @@ Unit_testing
 Regression_testing
 NASA
 Software_license
-Free_software_license
+Free-software_license
 Proprietary_software
 Freeware
-Freemium
 Shareware
 Software_patent
 Software_patent_debate
-Aspect-Oriented_Programming
+Aspect-oriented_programming
 Computer_programming
 Microsoft_Word
-Microsoft_Notepad
+Windows_Notepad
 Eclipse_(software)
 IntelliJ_IDEA
-Microsoft_Visual_Studio
-Application_programming_interface
+Visual_Studio
+API
 GTK
 Swing_(Java)
 Spring_Framework
-Enterprise_application
 Windows_Forms
 Windows_Communication_Foundation
 Web_service
 .NET_Framework
 Data_structure
 Hash_table
-Array_data_type
+Array_(data_type)
 Binary_tree
 Quicksort
 Programmer
-Software_engineer
-Security_hacker
+Hacker
 Software_industry
 Bill_Gates
 Free_Software_Foundation
 Mozilla_Foundation
-W3C
-IETF
+World_Wide_Web_Consortium
+Internet_Engineering_Task_Force
 XML
 HTTP
 HTML
 Tata_Consultancy_Services
 Infosys
 Wipro
-HCL_Technologies
+HCLTech
 Novell
-SAP_AG
-NortonLifeLock
-Adobe_Systems
+SAP
+Gen_Digital
+Adobe_Inc.
 Corel
 Software_release_life_cycle
 Independent_software_vendor
-Outline_of_software
 Software_asset_management
 Content_delivery_network
 App_store
 Cloud_gaming
 Digital_distribution_of_video_games
-Over-the-air_programming
+Over-the-air_update
 Package_manager
 Software_distribution
-Amazon_Digital_Game_Store
+Amazon_Digital_Software_&_Video_Games
 Battle.net
 Big_Fish_Games
 Chrome_Web_Store
 Digital_River
 Direct2Drive
-Discord_(software)
+Discord
 DMM.com
 Epic_Games_Store
 GameHouse
@@ -6092,13 +5939,13 @@ Green_Man_Gaming
 Humble_Bundle
 IndieGala
 Itch.io
-Mac_App_Store
+App_Store_(Apple)
 Inside_Mac_Games
 MacUpdate
 Metaboli
-Microsoft_Store_(digital)
+Microsoft_Store
 MSN_Games
-Origin_(service)
+EA_App
 Playism
 Pogo.com
 Pokki
@@ -6115,7 +5962,6 @@ Xbox_Live_Arcade
 Xbox_Games_Store
 List_of_mobile_app_distribution_platforms
 Amazon_Appstore
-App_Store_(iOS/iPadOS)
 Appland
 Aptoide
 BlackBerry_World
@@ -6128,221 +5974,213 @@ Huawei_AppGallery
 MiKandi
 Opera_Mobile_Store
 PureOS
-Samsung_Galaxy_Store
-SlideME
-Snap_(package_manager)
-Arcade_system_board
+Galaxy_Store
+Snap_(software)
+Arcade_video_game
 ALL.Net
 E-Amusement
 NESiCAxLive
 Allmyapps
 Club_Nokia
 Desura
-DotEmu
+Dotemu
 GameAgent
 GameShadow
 GameTap
 Games_for_Windows_–_Live
-Games_for_Windows_Marketplace
 Handango
 Impulse_(software)
 Intel_AppUp
 Kazaa
 N-Gage_(service)
 Download!
-Nokia_Store
+Ovi_(Nokia)
 OnLive
 PlayNow_Arena
 Stardock_Central
 Triton_(content_delivery)
 Ubuntu_Software_Center
-Ubuntu_App_Store
 Vodafone_live!
 Wii_Shop_Channel
 Windows_Marketplace
 Windows_Marketplace_for_Mobile
 Windows_Phone_Store
-Yahoo!_Games
+Yahoo_Games
 Zune_software
 List_of_programming_languages
-Arts and crafts
+Handicraft
 Calligraphy
 Drawing
 Kitsch
 Mosaic
-Oil painting
+Oil_painting
 Painting
 Photography
 Printmaking
-Stained glass
-Visual arts
-Watercolor painting
-Western painting
+Old_master_print
+Stained_glass
+Visual_arts
+Watercolor_painting
+Western_painting
 Aesthetics
 Art
-Fine art
-Abstract art
-Art Nouveau
-Buddhist art
-Constructivism (art)
+Fine_art
+Abstract_art
+Art_Nouveau
+Buddhist_art
+Constructivism_(art)
 Cubism
 Expressionism
+Neo-expressionism
 Impressionism
-Italian Renaissance
+Italian_Renaissance
 Neoclassicism
-Renaissance art
-Angkor Wat
-Basilica of San Francesco d'Assisi
+Renaissance_art
+Angkor_Wat
+Basilica_of_Saint_Francis_of_Assisi
 Colosseum
-Chartres Cathedral
-Giza Necropolis
-Great Wall of China
+Chartres_Cathedral
+Giza_pyramid_complex
 House
-Leaning Tower of Pisa
-National Gallery
-Millennium Dome
-Sydney Opera House
-Tree house
-Windsor Castle
-Buckingham Palace
-Grand Central Station (Chicago)
-London Bridge
-St Paul's Cathedral
-Taj Mahal
-World Trade Center
+Leaning_Tower_of_Pisa
+National_Gallery
+Millennium_Dome
+Sydney_Opera_House
+Tree_house
+Windsor_Castle
+Buckingham_Palace
+London_Bridge
+St_Paul's_Cathedral
+World_Trade_Center
 Architecture
 Deconstructivism
-Great Pyramid of Giza
 Mosque
-Onion dome
-Tower of London
-Westminster Abbey
+Onion_dome
+Tower_of_London
+Westminster_Abbey
 Canal
-Hoover Dam
+Hoover_Dam
 Textile
-History of painting
-Andy Warhol
-Anthony van Dyck
-Auguste Rodin
+Andy_Warhol
+Anthony_van_Dyck
+Auguste_Rodin
 Banksy
 Canaletto
 Caravaggio
-Claude Monet
-David Hockney
-Diego Velázquez
-Édouard Manet
-Francisco Goya
-Frida Kahlo
-Georgia O'Keeffe
-Henri Matisse
-Henry Moore
+Claude_Monet
+David_Hockney
+Diego_Velázquez
+Édouard_Manet
+Francisco_Goya
+Frida_Kahlo
+Georgia_O'Keeffe
+Henri_Matisse
+Henry_Moore
 Hiroshige
 Hokusai
-J. M. W. Turner
-Jackson Pollock
-John Constable
-John Vanbrugh
-L. S. Lowry
-Leonardo da Vinci
-Lucy, Lady Duff-Gordon
-Mark Rothko
-Mary Cassatt
-Matthew Brettingham
+J._M._W._Turner
+Jackson_Pollock
+John_Constable
+John_Vanbrugh
+L._S._Lowry
+Leonardo_da_Vinci
+Lucy,_Lady_Duff-Gordon
+Mark_Rothko
+Mary_Cassatt
+Matthew_Brettingham
 Michelangelo
-Niccolò dell'Abbate
-Pablo Picasso
-Paul Cézanne
-Paul Kane
-Peter Paul Rubens
-Pierre-Auguste Renoir
+Niccolò_dell'Abbate
+Pablo_Picasso
+Paul_Cézanne
+Paul_Kane
+Peter_Paul_Rubens
+Pierre-Auguste_Renoir
 Raphael
 Rembrandt
-Roman Vishniac
-Salvador Dalí
-Thomas Gainsborough
-Vincent van Gogh
-William Hogarth
+Roman_Vishniac
+Salvador_Dalí
+Thomas_Gainsborough
+Vincent_van_Gogh
+William_Hogarth
 Doodle
-Four Times of the Day
-Guernica (painting)
-Mona Lisa
-Sistine Chapel ceiling
-The Birth of Venus (Botticelli)
-The Last Supper (Leonardo da Vinci)
-The Scream
-The Starry Night
-Water Lilies
-White Mountain art
-The Louvre
+Four_Times_of_the_Day
+Guernica_(Picasso)
+Mona_Lisa
+Sistine_Chapel_ceiling
+The_Birth_of_Venus
+The_Last_Supper_(Leonardo)
+The_Scream
+The_Starry_Night
+Water_Lilies_(Monet_series)
+White_Mountain_art
 Louvre
-National Museum of China
-The Metropolitan Museum of Art
-Vatican Museums
-National Air and Space Museum
-Tate Modern
-British Museum
-Natural History Museum, London
-American Museum of Natural History
-National Museum of Natural History
-National Gallery of Art
-China Science and Technology Museum
-State Hermitage Museum
-Zhejiang Museum
-National Museum of American History
-Victoria and Albert Museum
-Reina Sofía
-National Palace Museum
-Nanjing Museum
-Abbey Theatre
-Augusta, Lady Gregory
+National_Museum_of_China
+Metropolitan_Museum_of_Art
+Vatican_Museums
+National_Air_and_Space_Museum
+Tate_Modern
+British_Museum
+Natural_History_Museum,_London
+American_Museum_of_Natural_History
+National_Museum_of_Natural_History
+National_Gallery_of_Art
+China_Science_and_Technology_Museum
+Hermitage_Museum
+Zhejiang_Provincial_Museum
+National_Museum_of_American_History
+Victoria_and_Albert_Museum
+Reina_Sofia
+National_Palace_Museum
+Nanjing_Museum
+Abbey_Theatre
+Lady_Gregory
 Drama
-Irish theatre
-Restoration comedy
-Royal National Theatre
-Stage (theatre)
-The Frogs
-The Relapse
-Theatre Royal, Drury Lane
+Irish_theatre
+Restoration_comedy
+Royal_National_Theatre
+Stage_(theatre)
+The_Frogs
+The_Relapse
 Actor
-Colley Cibber
-Globe Theatre
-Lighting designer
-Richard III (play)
-Saint Joan (play)
-T. S. Eliot
-The Importance of Being Earnest
-The Seagull
-Theatre in the round
-Arcadia (play)
-Costume design
-Henrik Ibsen
+Colley_Cibber
+Globe_Theatre
+Lighting_design
+Richard_III_(play)
+Saint_Joan_(play)
+T._S._Eliot
+The_Importance_of_Being_Earnest
+The_Seagull
+Theatre-in-the-round
+Arcadia_(play)
+Costume_design
+Henrik_Ibsen
 Macbeth
-Romeo and Juliet
-Samuel Beckett
-The Country Wife
-The Merchant of Venice
+Romeo_and_Juliet
+Samuel_Beckett
+The_Country_Wife
+The_Merchant_of_Venice
 Theatre
 Accordion
-Brass instrument
+Brass_instrument
 Concertina
-Diatonic button accordion
+Diatonic_button_accordion
 Flute
 Harmonica
 Kazoo
 Orchestra
 Piccolo
 Suikinkutsu
-Tin whistle
+Tin_whistle
 Tuba
 Violin
 Banjo
 Cello
 Cornet
-Double bass
+Double_bass
 Guitar
-Horn (instrument)
-Musical instrument
-Organ (music)
+Horn_(instrument)
+Musical_instrument
+Organ_(music)
 Recorder
 Synthesizer
 Trombone
@@ -6350,9 +6188,9 @@ Ukulele
 Bassoon
 Clarinet
 Cymbal
-Drum kit
+Drum_kit
 Guqin
-Jew's harp
+Jew's_harp
 Oboe
 Piano
 Saxophone
@@ -6361,170 +6199,171 @@ Theremin
 Trumpet
 Viola
 Aida
-Born in the U.S.A.
+Born_in_the_U.S.A.
 Godspell
-I Want to Hold Your Hand
-Jesus Christ Superstar
-Mass in B minor
-National Anthem of Russia
-Requiem (Mozart)
-St Matthew Passion
-The Four Seasons (Vivaldi)
-The Planets
-Where Did Our Love Go
-And did those feet in ancient time
-Brandenburg concertos
-Hey Jude
-Imagine (song)
-Joseph and the Amazing Technicolor Dreamcoat
-Messiah (Handel)
-Nine Million Bicycles
-Requiem (Verdi)
-Symphony No. 6 (Beethoven)
-The Lark Ascending
-The Rite of Spring
-Bohemian Rhapsody
-Der Ring des Nibelungen
-Himno Nacional Mexicano
-Jailhouse Rock (song)
-Land of Hope and Glory
+I_Want_to_Hold_Your_Hand
+Jesus_Christ_Superstar
+Mass_in_B_minor
+National_anthem_of_Russia
+Requiem_(Mozart)
+St_Matthew_Passion
+The_Four_Seasons_(Vivaldi)
+The_Planets
+Where_Did_Our_Love_Go
+And_did_those_feet_in_ancient_time
+Brandenburg_Concertos
+Hey_Jude
+Imagine_(song)
+Joseph_and_the_Amazing_Technicolor_Dreamcoat
+Messiah_(Handel)
+Nine_Million_Bicycles
+Requiem_(Verdi)
+Symphony_No._6_(Beethoven)
+The_Lark_Ascending
+The_Rite_of_Spring
+Bohemian_Rhapsody
+Der_Ring_des_Nibelungen
+Himno_Nacional_Mexicano
+Jailhouse_Rock_(song)
+Land_of_Hope_and_Glory
 Mixtape
-Peter and the Wolf
-Sgt. Pepper's Lonely Hearts Club Band
-Symphony No. 9 (Beethoven)
-The Magic Flute
-The Young Person's Guide to the Orchestra
-Alternative rock
-Country music
-Glastonbury Festival
-Live 8
+Peter_and_the_Wolf
+Sgt._Pepper's_Lonely_Hearts_Club_Band
+Symphony_No._9_(Beethoven)
+The_Magic_Flute
+The_Young_Person's_Guide_to_the_Orchestra
+Alternative_rock
+Country_music
+Glastonbury_Festival
+Live_8
 Music
-Music of Dominica
-Music of Pakistan
+Music_of_Dominica
+Music_of_Pakistan
 Ragtime
-Renaissance music
+Renaissance_music
 Soukous
 Trobairitz
-American popular music
-Eurovision Song Contest
-Gregorian chant
-Live Aid
-Music of Africa
-Music of India
-Music of the Trecento
+American_popular_music
+Eurovision_Song_Contest
+Gregorian_chant
+Live_Aid
+Music_of_Africa
+Music_of_Sudan
+Music_of_India
+Music_of_the_Trecento
 Rapping
-Rhythm and blues
-The Proms
+Rhythm_and_blues
+BBC_Proms
 Atonality
-Folk music
+Folk_music
 Jazz
-Medieval music
-Music of Antigua and Barbuda
-Music of Italy
-Radio 1's Big Weekend
+Medieval_music
+Music_of_Antigua_and_Barbuda
+Music_of_Italy
+BBC_Radio_1's_Big_Weekend
 Reggae
-Salsa music
-Tone cluster
-Jazz fusion
-Heavy metal music
+Salsa_music
+Tone_cluster
+Jazz_fusion
+Heavy_metal_music
 Opera
-Antonio Vivaldi
-Billie Holiday
-Bradley Joseph
-Cat Stevens
-Duran Duran
-Elvis Presley
-Franz Schubert
-Giuseppe Verdi
-Henry Wood
-Iron Maiden
-John Lennon
-Kylie Minogue
-Led Zeppelin
-Luciano Pavarotti
-Marvin Gaye
-Neil Young
-Oasis (band)
-Plácido Domingo
+Antonio_Vivaldi
+Billie_Holiday
+Bradley_Joseph
+Cat_Stevens
+Duran_Duran
+Elvis_Presley
+Franz_Schubert
+Giuseppe_Verdi
+Henry_Wood
+Iron_Maiden
+John_Lennon
+Kylie_Minogue
+Led_Zeppelin
+Luciano_Pavarotti
+Marvin_Gaye
+Neil_Young
+Oasis_(band)
+Plácido_Domingo
 Radiohead
-Richard Strauss
-Rokia Traoré
-The Beatles
-The Supremes
+Richard_Strauss
+Rokia_Traoré
+The_Beatles
+The_Supremes
 U2
-Antonín Dvořák
+Antonín_Dvořák
 ABBA
 AC/DC
-The Beach Boys
-Black Sabbath
-Creedence Clearwater Revival
-Daft Punk
-Giorgio Moroder
-Brian Eno
-Hall & Oates
-David Bowie
+The_Beach_Boys
+Black_Sabbath
+Creedence_Clearwater_Revival
+Daft_Punk
+Giorgio_Moroder
+Brian_Eno
+Hall_&_Oates
+David_Bowie
 Dio
-Fleetwood Mac
-Jimi Hendrix
-Peter Gabriel
-Talking Heads
-Carolina Eyck
-Claude Debussy
-Colin Stetson
-Erik Satie
-Hans Zimmer
-Johann Johannson
-Yo-Yo Ma
-Tosin Abasi
+Fleetwood_Mac
+Jimi_Hendrix
+Peter_Gabriel
+Talking_Heads
+Carolina_Eyck
+Claude_Debussy
+Colin_Stetson
+Erik_Satie
+Hans_Zimmer
+Jóhann_Jóhannsson
+Yo-Yo_Ma
+Tosin_Abasi
 Gojira
-Bob Dylan
-Bruce Springsteen
-Celine Dion
-Edward Elgar
-Eric Clapton
-Frédéric Chopin
-Gustav Holst
-Herbert von Karajan
-Johann Sebastian Bach
-Joseph Haydn
-Lady Gaga
-Louis Armstrong
-Ludwig van Beethoven
-Michael Jackson
-Niccolò Paganini
-Paul McCartney
-Pyotr Ilyich Tchaikovsky
-Ralph Vaughan Williams
-Richard Wagner
-Simon Rattle
-The Rolling Stones
-The Who
-Wolfgang Amadeus Mozart
-Benjamin Britten
-Bob Marley
-Buddy Holly
-Christina Aguilera
-Ella Fitzgerald
-Felix Mendelssohn
-George Frideric Handel
-Henry Purcell
-Igor Stravinsky
-Johannes Ockeghem
-José Carreras
-Ladysmith Black Mambazo
-Louis Jordan
-Madonna (entertainer)
-Miles Davis
-Nikolai Rimsky-Korsakov
-Pink Floyd
-Queen (band)
-Rebecca Clarke (composer)
-Robert Schumann
-Frank Sinatra
-Spice Girls
-The Smiths
+Bob_Dylan
+Bruce_Springsteen
+Celine_Dion
+Edward_Elgar
+Eric_Clapton
+Frédéric_Chopin
+Gustav_Holst
+Herbert_von_Karajan
+Johann_Sebastian_Bach
+Joseph_Haydn
+Lady_Gaga
+Louis_Armstrong
+Ludwig_van_Beethoven
+Michael_Jackson
+Niccolò_Paganini
+Paul_McCartney
+Pyotr_Ilyich_Tchaikovsky
+Ralph_Vaughan_Williams
+Richard_Wagner
+Simon_Rattle
+The_Rolling_Stones
+The_Who
+Wolfgang_Amadeus_Mozart
+Benjamin_Britten
+Bob_Marley
+Buddy_Holly
+Christina_Aguilera
+Ella_Fitzgerald
+Felix_Mendelssohn
+George_Frideric_Handel
+Henry_Purcell
+Igor_Stravinsky
+Johannes_Ockeghem
+José_Carreras
+Ladysmith_Black_Mambazo
+Louis_Jordan
+Madonna
+Miles_Davis
+Nikolai_Rimsky-Korsakov
+Pink_Floyd
+Queen_(band)
+Rebecca_Clarke_(composer)
+Robert_Schumann
+Frank_Sinatra
+Spice_Girls
+The_Smiths
 Tinariwen
-Colour
+Color
 Canvas
 Panel_painting
 Chalk
@@ -6533,7 +6372,7 @@ Conté
 Crayon
 Gouache
 Graphite
-ink
+Ink
 Painted_glass
 Pastel
 Pixel
@@ -6551,58 +6390,57 @@ Scratchboard
 Rock
 Vellum
 Graphic_art_software
-Graphic_Arts
-Graphic_Design
-Computer_Generated_Imagery
+Graphic_arts
+Graphic_design
 Camera_lens
 Aperture
 Virtual_image
 Depth_of_field
-Focal_Length
+Focal_length
 Collimated_beam
 Rangefinder_camera
-Digital_Camera
+Digital_camera
 Digital_movie_camera
 Digital_cinematography
 Film
 Film_stock
 Photographic_processing
 Image
-Film_Editing
+Film_editing
 Footage
-Video_tapes
+Videotape
 Video_tape_recorder
 Digital_printing
 Caribbean_art
 Art_world
-Ceramic_Art
+Ceramic_art
 Clay
 Plastic_arts
 Molding
-Decorative_Arts
+Decorative_arts
 Furniture
-Islamic_Art
+Islamic_art
 Tapestry
 Artifact
 Studio_pottery
 Work_of_Art
-Interior_Design
-Film_Making
+Interior_design
+Filmmaking
 Screenwriting
 Pre-production
-Post_Production
+Post-production
 Film_crew
 Principal_photography
-Story_board
-Flip_Book
+Storyboard
+Flip_book
 Illustration
-Posters
+Poster
 Typography
-Flyers
+Flyer
 Emoji
-Visual_arts_by_indigenous_peoples_of_the_Americas
-Chinese_Art
-African_Art
+Visual_arts_of_the_Indigenous_peoples_of_the_Americas
+Chinese_art
+African_art
 Art_of_Europe
 Portuguese_art
 Japanese_art
@@ -6617,14 +6455,14 @@ Peruvian_art
 Venezuelan_art
 Pre-Columbian_art
 National_Museum_of_Art,_La_Paz
-Paraguayan_indigenous_art
+Paraguayan_Indigenous_art
 National_Museum_of_Visual_Arts_(Uruguay)
 Guyana_National_Museum
 Surinaams_Museum
 Art_of_the_Kingdom_of_Benin
 Art_of_Burkina_Faso
 Arts_and_culture_in_Santiago,_Cape_Verde
-Art_festivals
+Arts_festival
 National_Museum_of_Ghana
 Papua_New_Guinean_art
 Bijago_art
@@ -6644,13 +6482,13 @@ Scottish_art
 Welsh_art
 Irish_art
 Ulster_Museum
-Ulster_Folk_and_Transport_Museum
+Ulster_Folk_and_Transport_Museums
 Ulster_American_Folk_Park
 Azerbaijani_art
-Language_arts
+English_studies
 Symbolic_language
 Artistic_language
-Art_and_Language
+Art_&_Language
 Theatre_of_ancient_Greece
 Ancient_Greek_comedy
 Comedy
@@ -6659,19 +6497,18 @@ Comedian_(artwork)
 Stock_character
 Character_(arts)
 Choreography
-Classical_Ballet
+Classical_ballet
 Contemporary_dance
 Modern_dance
 Concert_dance
 Social_dance
-Ceremonial_dance
 Sacred_dance
 Bharatanatyam
-Competitive_Dance
-War_Dance
+Competitive_dance
+War_dance
 Lighting
 Stagecraft
-magic
+Magic
 Magic_(illusion)
 Comic_book
 Panel_(comics)
@@ -6681,13 +6518,13 @@ Cartoonist
 Political_cartoon
 European_comics
 American_comic_book
-Action_comics
+Action_Comics
 DC_Comics
 Marvel_Comics
-Mime
+Mime_artist
 Spoken_word
-Poetry_Slam
-Word_play
+Poetry_slam
+Wordplay
 List_of_narrative_techniques
 Literary_fiction
 Rhetoric
@@ -6700,9 +6537,9 @@ Puppetry
 Finger_puppet
 Sock_puppet
 Hand_puppet
-Glove_puppet
+Glove_puppetry
 Street_performance
-Living_Statue
+Living_statue
 Puppeteer
 Digital_puppetry
 List_of_circus_skills
@@ -6710,21 +6547,23 @@ Acrobalance
 Acrobatics
 Acro_dance
 Aerial_hoop
-Aerial_Silk
+Aerial_silk
 Aerial_straps
 Animal_training
 Artistic_cycling
-Cloud_Swing
-Baton_Twirling
-Chinese_Pole
+Cloud_swing
+Baton_twirling
+Chinese_pole
 Cigar_box_juggling
 Clown
 Contact_juggling
 Contortion
 Corde_lisse
+Cradle_(circus_act)
 Cyr_wheel
-Danish_Pole
-Devil_Sticks
+Danish_pole
+Devil_sticks
+Diabolo
 Static_trapeze
 Fire_performance
 Color_guard_(flag_spinning)
@@ -6735,64 +6574,63 @@ Globe_of_death
 Hair_hang
 Hand_to_hand_acrobatics
 Hand_walking
-Hat_Manipulation
+Hat_manipulation
 Hooping
-Human_Cannonball
+Human_cannonball
 Human_pyramid
 Juggling
-Jump_Rope
-Knife_Throwing
-Lion_Taming
+Skipping_rope
+Knife_throwing
+Lion_taming
 Object_manipulation
 Perch_(equilibristic)
-Physical_Comedy
-Plate_Spinning
+Physical_comedy
+Plate_spinning
 Stilts
 Teeterboard
 Tightrope_walking
 Trampolining
 Trick_riding
 Trick_roping
-Tumbling
+Tumble
 Unicycle
 Ventriloquism
 Equestrian_vaulting
 Wheel_of_Death_(Space_Wheel)
 Whistling
-Art_media
-Conceptual_Art
+List_of_art_media
+Conceptual_art
 Post-conceptual_art
-Anti_art
+Anti-art
 Stuckism
 Classificatory_disputes_about_art
 Conceptual_architecture
 Experiments_in_Art_and_Technology
-Found_Object
-Gutai_Group
+Found_object
+Gutai_Art_Association
 Happening
 Fluxus
 Information_art
-Installation_Art
+Installation_art
 Intermedia
-Land_Art
+Land_art
 Moscow_Conceptualists
 Neo-conceptual_art
 Olfactory_art
-Internet_Art
-Post_modern_art
-Relational_Art
+Internet_art
+Postmodern_art
+Relational_art
 Generative_art
 Street_installation
 Something_Else_Press
-System_art
-Video_Art
+Systems_art
+Video_art
 Broadway_Theatre
-Street_Theatre
+Street_theatre
 Community_theatre
-Playback_theatre
-Dinner_theatre
-Fringe_Theatre
-Royal_National_Theatre
+Playback_Theatre
+Dinner_theater
+Fringe_theatre
 Performing_arts_education
 Antitheatricality
 Applied_Drama
@@ -6801,27 +6639,27 @@ Christian_drama
 Closet_drama
 Comedy_drama
 Historical_drama
-Crime_Film
+Crime_film
 Domestic_drama
 Drama_school
-Drama_Theory
+Drama_theory
 Drama_annotation
 Dramaturgy
 Flash_drama
 Folk_play
-heroic_drama
-hyperdrama
-Legal_Drama
+Heroic_drama
+Hyperdrama
+Legal_drama
 Medical_drama
 Monodrama
 Melodrama
 Mystery_play
-One_act_play
+One-act_play
 Political_drama
 Soap_opera
-Two_hander
+Two-hander
 Verse_drama_and_dramatic_verse
-Well_made_play
+Well-made_play
 Yakshagana
 Marching_arts
 Digital_poetry
@@ -6837,25 +6675,24 @@ Rhyme
 Communication_design
 Industrial_design
 Information_architecture
-Engraving#Artwork_design
+Engraving
 Theosophy_and_visual_arts
-Abstraction_art
+Abstraction_(art)
 Action_art
 Non-narrative_film
 Abstract_comics
 Abstract_photography
-Experimental_Film
+Experimental_film
 Musique
 Asemic_writing
-Concrete_Art
-De_stijl
+Concrete_art
+De_Stijl
 Epic_poetry
 Rhapsode
 Narrative_poetry
 Geometric_abstraction
 Hard-edge_painting
-Colour_field
-History_of Painting
+Color_field
 Jewish_art
 African_art_in_Western_collections
 Indonesian_art
@@ -6864,32 +6701,30 @@ Representation_(arts)
 Semiotics
 Spatialism
 Surrealism
-Western_painting
 Art_blog
 Landscape_painting
 Subtractive_drawing
 Technical_drawing
 Page_layout
-ISO
+International_Organization_for_Standardization
 Azulejo
 Cameo_glass
 Earthenware
 Porcelain
-Bone_China
-Stone_ware
-Glass_Art
+Bone_china
+Stoneware
+Glass_art
 Glass_etching
-Glass_beadmaking
-Stained_Glass
+Glass_bead_making
 Came_glasswork
 Bubblegram
 Lace
 Rug_making
-Tie_dye
+Tie-dye
 Needlework
 Needle_lace
 Quilting
-Applique
+Appliqué
 Embroidery
 Crochet
 Knitting
@@ -6898,21 +6733,22 @@ Tatting
 Lucet
 Macramé
 Chinese_knotting
+Double_knot
 Sennit
 Brading
-Needle_Point
+List_of_The_Penguins_of_Madagascar_episodes
 Bead_weaving
 Felt
 Bowler_hat
-Fuzzy_Felt
+Fuzzy-Felt
 Backstitch
 Overcast_stitch
-Cross_stitch
+Cross-stitch
 Buttonhole_stitch
 Chain_stitch
 Knotted_stitch
-ikebana
-Wabi_Sabi
+Ikebana
+Wabi-sabi
 Floral_design
 Language_of_flowers
 Flower_frog
@@ -6921,7 +6757,7 @@ Boutonnière
 Corsage
 Festoon
 Garland
-wreath
+Wreath
 Vegetable_bouquet
 Leather_carving
 Leather_crafting
@@ -6951,13 +6787,11 @@ Iris_folding
 Paper_embossing
 Bookbinding
 Quilling
-Papier_mâché
+Papier-mâché
 Paper_model
 Parchment_craft
 Scrapbooking
-Wood_working
 Upholstery
-Wood_turning
 Green_woodworking
 Stonemasonry
 Knapping
@@ -6971,49 +6805,47 @@ Artisan
 Rural_crafts
 Acrylic_paint
 Charcoal_(art)
-collage
-Decollage
+Collage
+Décollage
 Environmental_art
 Graffiti
 Mathematics_and_art
-mixed_media
-portrait_painting
-process_art
+Mixed_media
+Portrait_painting
+Process_art
 Sound_art
 Vexillography
-visual_impairment_in_art
+Visual_impairment_in_art
 Visual_poetry
 Haptic_poetry
 Sound_poetry
-video_poetry
+Video_poetry
 Lyrical_abstraction
-Abstract_expression
-Colour_field_painting
-Post_painterly_abstraction
-Shaped_Canvas
+Abstract_expressionism
+Post-painterly_abstraction
+Shaped_canvas
 Tachisme
-Cobra_art_movement
+COBRA_(art_movement)
 Formalism
 Orphism
-pop_art
+Pop_art
 Stop_motion
 Plasticine
-Clay_animation
+Claymation
 Traditional_animation
 Model_animation
-3D_animation
 Documentary_film
 Art_film
 Film_genre
 Wildlife_photography
 Landscape_photography
 Portrait_photography
-paparazzi
-photo_journalism
+Paparazzi
+Photojournalism
 Food_photography
 High_dynamic_range
 Still_life_photography
-photographic_lighting
+Photographic_lighting
 Framing
 Forensic_photography
 Concert_photography
@@ -7021,8 +6853,7 @@ Concert_photography
 Glamour_photography
 Fashion_photography
 Magazine
-design
-engraving
+Design
 Drypoint
 Laser_engraving
 Letter_cutting
@@ -7031,7 +6862,7 @@ Hatching
 Stippling
 Architectural_sculpture
 Monumental_sculpture
-contemporary_art
+Contemporary_art
 Factor_Prize_for_Southern_Art
 American_Figurative_Expressionism
 Regionalism
@@ -7041,26 +6872,26 @@ Generación_de_la_Ruptura
 Lenticular
 Balinese_art
 New_York_Figurative_Expressionism
-serial_art
+Serial_art
 Situationist_International
-Soviet_Nonconformist_Art
+Soviet_nonconformist_art
 Red_shirt_(photography)
 Vienna_School_of_Fantastic_Realism
 Washington_Color_School
 Abstract_Imagists
-Feminist_art
+Feminist_art_movement
 Froissage
 Lowbrow
 Mail_art
 Kinetic_art
 Minimalism
-Arte_povera
+Arte_Povera
 Papunya_Tula
-postminimalism
-robotic_art
+Postminimalism
+Robotic_art
 Funk_art
 Pattern_and_Decoration
-Warli
+Warli_people
 Wildstyle
 Haitian_art
 Contemporary_Indigenous_Australian_art
@@ -7070,8 +6901,8 @@ Cyberarts
 Cynical_realism
 Hyperreality
 Indigenism
-massurrealism
-maximalism
+Massurrealism
+Maximalism
 New_Leipzig,_North_Dakota
 New_media_art
 New_European_Painting
@@ -7090,178 +6921,178 @@ Metamodernism
 Pseudorealism
 Remodernism
 Renewable_energy_sculpture
-superflat
+Superflat
 Superstroke
-Urban_Art
+Urban_art
 Video_game_art
-Vjing
-Indie Rock
-Electronic music
-Electronic dance music
-Popular Music
+VJing
+Indie_rock
+Electronic_music
+Electronic_dance_music
+Popular_music
 Funk
-Hip hop music
-Latin music
-Pop music
-Punk rock
-Soul music
+Hip-hop
+Latin_music
+Pop_music
+Indo_pop
+Punk_rock
+Soul_music
 Polka
-Religious music
-contemporary folk music
-Art music
-Ambient music
-Dub music
+Religious_music
+Contemporary_folk_music
+Art_music
+Ambient_music
+Dub_music
 New-age_music
-New wave music
-Noise music
-Psychedelic music
-Contemporary R&B
-Boogie (genre)
+New_wave_music
+Noise_music
+Psychedelic_music
+Contemporary_R&B
+Boogie_(genre)
 Dance-punk
 Post-punk
 Disco
-Baltimore club
+Baltimore_club
 Breakbeat
 Florida_breaks
-Funk carioca
-Ghetto house
+Funk_carioca
+Ghetto_house
 Ghettotech
 Glitch
 Grime
-Latin freestyle
-Nu metal
+Freestyle_music
+Nu_metal
 Reggaeton
 Wonky
-Latin jazz
-Latin pop
-Latin R&B
-Latin rock
+Latin_jazz
+Latin_pop
+Latin_R&B
+Latin_rock
 Urbano_music
-Regional Mexican
-Tropical music
-Baroque pop
-Country pop
+Regional_Mexican_music
+Tropical_music
+Baroque_pop
+Country_pop
 Folk-pop
-Indie pop
-Noise pop
-Pop punk
-Pop-rap
-Pop rock
-Psychedelic pop
+Indie_pop
+Noise_pop
+Pop-punk
+Pop_rap
+Pop_rock
+Psychedelic_pop
 Synth-pop
 Worldbeat
 Artpop
 Brill_Building_(genre)
-Bubblegum music
+Bubblegum_music
 Dance-pop
 Electropop
-Experimental pop
-Hypnagogic pop
-Operatic pop
-Orchestral pop
-Progressive pop
+Experimental_pop
+Hypnagogic_pop
+Operatic_pop
+Orchestral_pop
+Progressive_pop
 Sophisti-pop
-Space age pop
-Sunshine pop
-Teen pop
+Space_age_pop
+Sunshine_pop
+Teen_pop
 Neurofunk
-Liquid funk
+Liquid_drum_and_bass
 Krautrock
-New jack swing
-Industrial music
-Speed metal
-Thrash metal
-Glam punk
+New_jack_swing
+Industrial_music
+Speed_metal
+Thrash_metal
+Glam_punk
 Anarcho-punk
-Art punk
-Hardcore punk
-Horror punk
+Art_punk
+Hardcore_punk
+Horror_punk
 Post-hardcore
 Queercore
-Skate punk
-Street punk
-2 Tone
+Skate_punk
+Street_punk
+Two-tone
 Anti-folk
 Cowpunk
 Deathrock
-Garage punk
+Garage_rock
 Grunge
 Psychobilly
-Punk blues
-Punk jazz
-Ska punk
-Punk rap
-Cinematic soul
-Latin soul
-Motown sound
-Neo soul
+Punk_blues
+Punk_jazz
+Ska_punk
+Punk_rap
+Cinematic_soul
+Latin_soul
+Motown
+Neo_soul
 Retro-soul
-Hip hop soul
-Nu jazz
-Psychedelic soul
-Soul blues
-Soul jazz
-Smooth soul
-Buddhist music
-Christian music
+Hip-hop_soul
+Nu_jazz
+Psychedelic_soul
+Soul_blues
+Soul_jazz
+Smooth_soul
+Buddhist_music
+Christian_music
 Hymnody_of_continental_Europe
-Islamic music
-Hindu music
-Jewish music
-Neopagan music
-Sikh music
+Islamic_music
+Hindu_spiritual_music
+Jewish_music
+Modern_pagan_music
+Sikh_music
 Sinawi
-Taoist music
-Progressive folk
-American primitive guitar
-Folk baroque
-Folk blues
-Folk metal
-Folk punk
-Folk rock
+Taoist_music
+Progressive_folk
+American_primitive_guitar
+Folk_baroque
+Country_blues
+Folk_metal
+Folk_punk
+Folk_rock
 Folktronica
-Indie folk
+Indie_folk
 Neofolk
-Psychedelic folk
-Avant-garde jazz
+Psychedelic_folk
+Avant-garde_jazz
 Bebop
-Big band
-Chamber jazz
-Cool jazz
-Free jazz
-Gypsy jazz
-Hard bop
-Mainstream jazz
-Modal jazz
+Big_band
+Chamber_jazz
+Cool_jazz
+Free_jazz
+Gypsy_jazz
+Hard_bop
+Mainstream_jazz
+Modal_jazz
 M-Base
 Neo-bop
 Post-bop
 Swing
-Third stream
-Traditional jazz
-Acid jazz
+Third_stream
+Trad_jazz
+Acid_jazz
 Afrobeat
 Bluegrass
 Dansband
-Free funk
+Free_funk
 Humppa
-Indo jazz
-Jam band
-Jazz rap
+Indo_jazz
+Jam_band
+Jazz_rap
 Kwela
 Mambo
-Manila sound
-Nu soul
+Manila_sound
 Shibuya-kei
-Ska jazz
-Jump blues
+Ska_jazz
+Jump_blues
 Ska
-Smooth jazz
-Swing revival
+Smooth_jazz
+Swing_revival
 BMPT_(art_group)
 Chicago_Imagists
 Plop_art
-Environmental_Sculpture
+Environmental_sculpture
 Sustainable_art
 Ecological_art
 Culinary_arts
@@ -7270,39 +7101,29 @@ Cook
 Chef
 Cuisine
 Food_studies
-Fooding
+Le_Fooding
 Gastronomy
 Gourmet_Museum_and_Library
 Hospitality_industry
 Restaurant
-Lourve
-National_museum_of_china
-Tate_modern
-Vatican_museums
-British_Museum
-Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa
+Museo_Nacional_Centro_de_Arte_Reina_Sofía
 Russian
-National_Gallery
-Metropolitan_Museum_of_Art
 21st_Century_Museum_of_Contemporary_Art,_Kanazawa
-Hermitage_Museum
-Mus%C3%A9e_National_d%27Art_Moderne
+Musée_National_d'Art_Moderne
 Tretyakov_Gallery
-Victoria_and_Albert_Museum
-Musée_d_Orsay
+Musée_d'Orsay
 Museo_del_Prado
-Museum_of_New_Zealand_Te_Papa_Tongarewa
+Te_Papa
+Museum_of_African_Heritage
 Centro_Cultural_Banco_do_Brasil
 National_Museum_of_Korea
 National_Gallery_Singapore
-National_Gallery_of_Art
 Tokyo_National_Museum
 Somerset_House
 Museum_of_Modern_Art
 Rijksmuseum
 Uffizi
 Royal_Castle,_Warsaw
-National_Palace_Museum
 National_Gallery_of_Victoria
 Shanghai_Museum
 National_Museum_of_Western_Art
@@ -7315,13 +7136,13 @@ Tokyo_Metropolitan_Art_Museum
 National_Museum_of_Modern_and_Contemporary_Art
 Kunsthistorisches_Museum
 ARoS_Aarhus_Kunstmuseum
-Mus%C3%A9e_du_Quai_Branly_%E2%80%93_Jacques_Chirac
+Musée_du_Quai_Branly_–_Jacques_Chirac
 Grand_Palais
 National_Portrait_Gallery
 Moscow_Kremlin_Museums
-Mireuksaji_Museum
+Iksan_National_Museum
 Tel_Aviv_Museum_of_Art
-the_National_Art_Center,_Tokyo
+The_National_Art_Center,_Tokyo
 Louisiana_Museum_of_Modern_Art
 Museum_of_Fine_Arts,_Houston
 Tate_Britain
@@ -7345,12 +7166,12 @@ Galleria_dell'Accademia
 Stadel
 Berardo_Collection_Museum
 Guggenheim_Museum_Bilbao
-National_Museum_in_Krakow
+National_Museum_in_Kraków
 National_Portrait_Gallery,_London
 Scottish_National_Gallery
 National_Gallery_of_Australia
 Montreal_Museum_of_Fine_Arts
-Deutsches_Historisches_Museum
+German_Historical_Museum
 Garage_Museum_of_Contemporary_Art
 Beyeler_Foundation
 National_Gallery_of_Denmark
@@ -7366,78 +7187,78 @@ National_Museum_of_Art,_Osaka
 Getty_Center
 Museum_of_Fine_Arts
 Kelvingrove_Art_Gallery_and_Museum
-Sculpture_park
+Sculpture_garden
 Pitch
 Melody
-Scale (music)
+Scale_(music)
 Harmonic
-Romantic music
+Romantic_music
 Timbre
 Harmony
 Mode
 Chord
-Dynamics (music)
+Dynamics_(music)
 Articulation
 Texture
-Consonance and Dissonance
+Consonance_and_dissonance
 Expression
-Musical form
-Notation
-Music Theory
-Musical note
-Adolphe Adam
-Daniel Auber
-Hector Berlioz
-Francois-Adrien Boieldieu
-Sophia Dussek
-Ferdinand Hérold
-Mikhail Glinka
-Fanny Mendelssohn
-John Field
-Ignaz Moscheles
-Otto Nicolai
-Gioachino Rossini
-Ferdinand Ries
-Vincenzo Bellini
-Franz Berwald
-Luigi Cherubini
-Carl Czerny
-Gaetano Donizetti
-Johann Nepomuk Hummel
-Carl Loewe
-Anton Reicha
-Clara Schumann
-Louis Spohr
-Gaspare Spontini
-Ambroise Thomas
-Carl Maria von Weber
-Franz Liszt
-African popular music
-African heavy metal
-African hip hop
+Musical_form
+Notation_system
+Music_theory
+Musical_note
+Adolphe_Adam
+Daniel_Auber
+Hector_Berlioz
+François-Adrien_Boieldieu
+Sophia_Dussek
+Ferdinand_Hérold
+Mikhail_Glinka
+Fanny_Hensel
+John_Field
+Ignaz_Moscheles
+Otto_Nicolai
+Gioachino_Rossini
+Ferdinand_Ries
+Vincenzo_Bellini
+Franz_Berwald
+Luigi_Cherubini
+Carl_Czerny
+Gaetano_Donizetti
+Johann_Nepomuk_Hummel
+Carl_Loewe
+Anton_Reicha
+Clara_Schumann
+Louis_Spohr
+Gaspare_Spontini
+Ambroise_Thomas
+Carl_Maria_von_Weber
+Franz_Liszt
+African_popular_music
+African_heavy_metal
+African_hip-hop
 Afro-soul
-Afro house
+Afro_house
 Amapiano
 Apala
 Azonto
 Batuque
 Benga
 Bikutsi
-Bongo flava
-Cape jazz
+Bongo_Flava
+Cape_jazz
 Chimurenga
 Coladeira
 Coupé-décalé
-Fuji music
+Fuji_music
 Funaná
 Genge
-Gengeton
+Odi_Pop
 Gqom
 Highlife
 Hipco
 Isicathamiya
 Jit
-Jùjú
+Jùjú_music
 Kapuka
 Kalindula
 Kizomba
@@ -7450,52 +7271,49 @@ Mbalax
 Mbaqanga
 Mbube
 Morna
-Museve
+Music_of_Zimbabwe
 Ndombolo
 Ogene
-Palm-wine
-Boris _Pandža
+Palm_wine
+Boris_Pandža
 Raï
 Sakara
 Salegy
 Sega
 Semba
-Shangaan electro
-Sungura
+Shangaan_electro
 Taarab
 Zouglou
-Music of Indonesia
-Kecapi suling
-Tembang sunda
+Music_of_Indonesia
+Kacapi_suling
+Tembang_Sunda
 Kecak
 Dangdut
 Campursari
 Kroncong
-Langgam jawa
+Langgam_jawa
 Celempungan
-Gambang kromong
+Gambang_kromong
 Tanjidor
-Gambus
+Qanbūs
 Jaipongan
-Pop Sunda
-Qasidah modern
+Sundanese_music
 Gamelan
 Talempong
 Kulintang
 Angklung
 Suling
 Saluang
-Kacapi suling
 Kendang
-Gendang beleq
+Gendang_beleq
 Sasando
 Knitting_machine
 Spool_knitting
 Knitting_needle
 Knitted_fabric
-Aran_Jumper
+Aran_jumper
 Argyle_(pattern)
-Fair_Isle_(technique)
+Fair_Isle_(knitting)
 Intarsia_(knitting)
 Knitting_needle_cap
 Hook_gauge
@@ -7515,7 +7333,7 @@ Warp_knitting
 Basic_knitted_fabrics
 Decrease_(knitting)
 Dip_stitch
-elongated_stitch
+Elongated_stitch
 Increase_(knitting)
 Twisted_stitch
 Yarn_over
@@ -7526,28 +7344,28 @@ Stocking_frame
 Binding_off
 Bobble_(knitting)
 Brioche_knitting
-buttonhole_(knitting)
+Buttonhole_(knitting)
 Cable_knitting
 Casting_on_(knitting)
-double_knitting
+Double_knitting
 Drop-stitch_knitting
 Entrelac
-finger_knitting
+Finger_knitting
 Gather
 Gather_(knitting)
-grafting
+Grafting
 Hem
-illusion_knitting
-lace_knitting
-medallion_knitting
-pick_up_stitches_(knitting)
+Illusion_knitting
+Lace_knitting
+Medallion_knitting
+Pick_up_stitches_(knitting)
 Pleat_(knitting)
 Ribbing_(knitting)
 Short_row_(knitting)
 Slip-stitch_knitting
 Steek
 Three_needle_bindoff
-welting
+Welt
 Complete_garment_knitting
 Fully_fashioned_knitting
 History_of_knitting
@@ -7562,11 +7380,12 @@ Wu_School
 Yamato-e
 Rinpa_school
 Emakimono
-Kano school
-Shijo_school
+Kanō_school
+Shijō_school
 Arabic_miniature
 Mughal_painting
-ottoman_miniature
+Indian_art
+Ottoman_miniature
 Persian_miniature
 Pattachitra
 Bengal_School_of_Art
@@ -7574,19 +7393,19 @@ Kangra_painting
 Madhubani_art
 Samikshavad
 Thanjavur_painting
-warli_painting
+Warli_painting
 Kerala_mural_painting
 Tingatinga_(painting)
-virtual_art
+Virtual_art
 Outline_of_drawing_and_drawings
 Figure_drawing
 Model_(art)
-figure_painting
+Figure_painting
 Body_proportions
-academic_art
+Academic_art
 L'art_pompier
-composition
-elements_of_art
+Composition
+Elements_of_art
 Perspective_(graphical)
 Oblique_projection
 Parallel_projection
@@ -7597,32 +7416,32 @@ Cutaway_drawing
 Exploded-view_drawing
 Diagram
 Engineering_drawing
-plan_(drawing)
-structural_drawing
+Plan_(drawing)
+Structural_drawing
 Mechanical_systems_drawing
 Perspective_control
-Trompe-l%27%C5%93il
-Airbrush_Technique
-aerial_perspective
+Trompe-l'œil
+Airbrush
+Aerial_perspective
 Acrylic_painting_techniques
-aging
+Ageing
 Aquatint
 Assemblage_(art)
-Basse_taille
-burnishing
+Basse-taille
+Burnishing
 Freehand_brush_work
-camaieu
+Camaïeu
 Ceramic_forming_techniques
-potters_wheel
-Slipcasting
-cerography
-Champleve
+Potter's_wheel
+Slip_casting
+Cerography
+Champlevé
 Chiaroscuro
-cloisonne
+Cloisonné
 Contour_drawing
 Contour_rivalry
 Dalle_de_verre
-digital_painting
+Digital_painting
 Distressing
 Divisionism
 Drip_painting
@@ -7630,14 +7449,14 @@ Drybrush
 Dye-sublimation_printing
 Encaustic_painting
 En_résille
-etching
+Etching
 Etching_(microfabrication)
 Photoresist
 Fat_over_lean
-faux_painting
-finger_paint
-fresco
-mural
+Faux_painting
+Fingerpaint
+Fresco
+Mural
 Fresco-secco
 Casein_paint
 Silicate_mineral_paint
@@ -7659,39 +7478,36 @@ Intaglio_(printmaking)
 Lost-wax_casting
 Metalcut
 Multidimensional_art
-relief
-expensive_paintings
-Mural
+Relief
+List_of_most_expensive_paintings
 Nerikomi
 Paint_by_number
 Pholage
-Plique-%C3%A0-jour
-pointille
+Plique-à-jour
+Pointillé
 Repoussé_and_chasing
 Pointillism
-Pounce_(art)
+Pouncing
 Rapid_visualization
-graphic_artist
-relief_printing
+Graphic_designer
+Relief_printing
 Tarashikomi
 Hanging_scroll
 Transfer_technique_(drawing)
 Underpainting
-Verdaille
 Welded_sculpture
-watercolour_painting
 Wet-on-wet
-wood_engraving
+Wood_engraving
 Letterpress_printing
 Woodblock_printing_in_Japan
 African_brush-tailed_porcupine
 African_buffalo
 African_clawed_frog
-African_Grey_Hornbill
-African_Grey_Parrot
-African_Harrier-Hawk
-African_Jacana
-African_Penguin
+African_grey_hornbill
+Grey_parrot
+African_harrier-hawk
+African_jacana
+African_penguin
 Alamosaurus
 Albatross
 Albertosaurus
@@ -7699,15 +7515,15 @@ Alligator
 Allosaurus
 Alpaca
 Amazon_parrot
-Ammosaurus
+Anchisaurus
 Amphibian
 Anaconda
 Anatidae
-Angel_shark
-Anguis_fragilis
+Angelshark
+Common_slow_worm
 Animal
 Animal_cognition
-animal_physiology
+Physiology
 Ankylosaurus
 Ant
 Antarctic_krill
@@ -7718,9 +7534,9 @@ Antlion
 Apatosaurus
 Ape
 Aphid
-Aquatic_animals
+Aquatic_animal
 Archaeopteryx
-Arctic_Tern
+Arctic_tern
 Armadillo
 Arthropod
 Atlantic_herring
@@ -7728,10 +7544,10 @@ Atlantic_salmon
 Australian_green_tree_frog
 Aye-aye
 Baboon
-Bald_Eagle
+Bald_eagle
 Barbary_lion
 Barbary_macaque
-Barn_Owl
+Barn_owl
 Barracuda
 Basking_shark
 Bat
@@ -7741,23 +7557,23 @@ Beaver
 Bed_bug
 Bee
 Beetle
-Bilaterians
+Bilateria
 Bird
 Bird_migration
 Bird_of_prey
 Bison
 Black_panther
 Black_rhinoceros
-Black_Robin
+Black_robin
 Black_wildebeest
 Black-backed_jackal
 Black-footed_cat
-Black-winged_Stilt
+Black-winged_stilt
 Blacktip_reef_shark
-Blind_animals
-Blue_Jay
+Blindness_in_animals
+Blue_jay
 Blue_shark
-Blue_Tit
+Eurasian_blue_tit
 Blue_whale
 Blue_wildebeest
 Bobcat
@@ -7775,7 +7591,7 @@ Bushbuck
 Bushpig
 Camarasaurus
 Camel
-Canada_Goose
+Canada_goose
 Cane_toad
 Cape_lion
 Cape_porcupine
@@ -7786,10 +7602,9 @@ Cat
 Cattle
 Ceratopsidae
 Cheetah
-Chimpanzee
 Chordate
 Cnidaria
-Coal_Tit
+Coal_tit
 Coccinellidae
 Cochineal
 Cockatiel
@@ -7797,27 +7612,27 @@ Coconut_crab
 Cod
 Colony_(biology)
 Columbidae
-Common_agouti
-Common_Blackbird
-Common_Chaffinch
-Common_Cuckoo
-Common_Eider
-Common_Firecrest
-Common_House_Martin
-Common_Kingfisher
-Common_Nightingale
-Common_Pheasant
-Common_Pochard
-Common_Ringed_Plover
-Common_Tern
-Common_Whitethroat
-Common_Wood_Pigeon
+Agouti
+Common_blackbird
+Eurasian_chaffinch
+Common_cuckoo
+Common_eider
+Common_firecrest
+Western_house_martin
+Common_kingfisher
+Common_nightingale
+Common_pheasant
+Common_pochard
+Common_ringed_plover
+Common_tern
+Common_whitethroat
+Common_wood_pigeon
 Compsognathus
 Cookiecutter_shark
 Coot
 Cormorant
 Crayfish
-Crimson-collared_Tanager
+Crimson-collared_tanager
 Crocodile
 Crossbill
 Crow
@@ -7834,7 +7649,7 @@ Dinosaur
 Diplodocus
 Dodo
 Dolphin
-Domesticated_turkey
+Domestic_turkey
 Donkey
 Dormouse
 Dragonfly
@@ -7846,27 +7661,27 @@ Eastern_gray_squirrel
 Echinoderm
 Elephant
 Elephant_bird
-Elfin_Woods_Warbler
+Elfin_woods_warbler
 Emotion_in_animals
-Emperor_Penguin
+Emperor_penguin
 Emu
 Esox
 Ethiopian_wolf
 Ethology
-Eurasian_Blackcap
-Eurasian_Bullfinch
-Eurasian_Collared_Dove
-Eurasian_Eagle-Owl
-Eurasian_Jay
-Eurasian_Oystercatcher
-Eurasian_Skylark
-Eurasian_Sparrowhawk
-Eurasian_Wigeon
+Eurasian_blackcap
+Eurasian_bullfinch
+Eurasian_collared_dove
+Eurasian_eagle-owl
+Eurasian_jay
+Eurasian_oystercatcher
+Eurasian_skylark
+Eurasian_sparrowhawk
+Eurasian_wigeon
 European_badger
-European_Goldfinch
-European_Green_Woodpecker
-European_Greenfinch
-European_Herring_Gull
+European_goldfinch
+Eurasian_green_woodpecker
+European_greenfinch
+European_herring_gull
 European_hornet
 European_pine_marten
 Eustreptospondylus
@@ -7883,8 +7698,8 @@ Gallimimus
 Ganges_shark
 Gaur
 Gazelle
-Gentoo_Penguin
-Gerbil
+Gentoo_penguin
+Mongolian_gerbil
 Giant_eland
 Giant_panda
 Giganotosaurus
@@ -7892,21 +7707,21 @@ Ginglymostomatidae
 Giraffe
 Goat
 Goldcrest
-Golden_Eagle
+Golden_eagle
 Goldfish
 Goose
 Gorilla
-Gray_wolf
-Great_Auk
-Great_Black-backed_Gull
-Great_Bustard
-Great_Cormorant
+Wolf
+Great_auk
+Great_black-backed_gull
+Great_bustard
+Great_cormorant
 Great_hammerhead
-Great_Spotted_Woodpecker
-Great_Tit
+Great_spotted_woodpecker
+Great_tit
 Great_white_shark
 Greater_cane_rat
-Gr%C3%A9vy%27s_zebra
+Grévy's_zebra
 Grey_reef_shark
 Grey_seal
 Gull
@@ -7916,15 +7731,14 @@ Hamster
 Hawfinch
 Hawk
 Hedgehog
-Helmeted_Guineafowl
+Helmeted_guinea_fowl
 Heron
 Herrerasaurus
 Hippopotamus
 Homo_erectus
 Homo_floresiensis
-Honey_bee
 Horse
-House_Sparrow
+House_sparrow
 Howler_monkey
 Spider_monkey
 Human
@@ -7935,28 +7749,28 @@ Hymenoptera
 Hypsilophodon
 Ichthyosaur
 Iguanodon
-Indian_Peafowl
-Indian_Vulture
+Indian_peafowl
+Indian_vulture
 Insect
-Ivory-billed_Woodpecker
+Ivory-billed_woodpecker
 Jackal
 Jellyfish
-Kakapo
+Kākāpō
 Kangaroo
 Kestrel
-Killer_whale
+Orca
 Kite_(bird)
 Kookaburra
 Krill
 Latrodectus_mactans
 Lesothosaurus
 Lion
-List_of_extinct_birds
+List_of_extinct_bird_species_since_1500
 Lizard
 Lobster
-Long-tailed_Tit
-Lycaon_pictus
-Magellanic_Penguin
+Long-tailed_tit
+African_wild_dog
+Magellanic_penguin
 Magpie
 Maiasaura
 Mallard
@@ -7967,8 +7781,8 @@ Marginated_tortoise
 Massospondylus
 Menstruation_(mammal)
 Microraptor
-Minmi_(dinosaur)
-Mistle_Thrush
+Minmi_paravertebra
+Mistle_thrush
 Mole_(animal)
 Mollusca
 Mongoose
@@ -7979,7 +7793,7 @@ Moorhen
 Muriqui
 Muttaburrasaurus
 Myxobolus_cerebralis
-Naked_mole_rat
+Naked_mole-rat
 Nene_(bird)
 Nicobar_long-tailed_macaque
 Nuthatch
@@ -7995,14 +7809,14 @@ Owl
 Pachycephalosaurus
 Parasaurolophus
 Parrot
-Passenger_Pigeon
+Passenger_pigeon
 Pelycosaur
 Penguin
-Peregrine_Falcon
+Peregrine_falcon
 Picinae
-Pied_Avocet
+Pied_avocet
 Pig
-Pink_Pigeon
+Pink_pigeon
 Plains_zebra
 Plateosaurus
 Platypus
@@ -8022,18 +7836,18 @@ Rabbit
 Rat
 Raven
 Red_deer
-Red_Kite
+Red_kite
 Red_panda
 Red_squirrel
 Redwing
-Reed_Bunting
+Common_reed_bunting
 Reptile
 Right_whale
-Rock_Bunting
-Rock_Dove
+Rock_bunting
+Rock_dove
 Roe_deer
 Rook_(bird)
-Rose-ringed_Parakeet
+Rose-ringed_parakeet
 Saltasaurus
 San_Francisco_garter_snake
 Sardine
@@ -8047,19 +7861,19 @@ Sea_cucumber
 Seashell
 Shark
 Sheep
-Shelduck
+Tadorna
 Short-beaked_echidna
-Snow_Goose
-Snowy_Owl
+Snow_goose
+Snowy_owl
 Sociobiology
-Song_Thrush
-Southern_Rockhopper_Penguin
+Song_thrush
+Western_rockhopper_penguin
 Sparrow
 Sperm_whale
 Spider
 Spinosaurus
 Sponge
-Spotted_Flycatcher
+Spotted_flycatcher
 Stag_beetle
 Starling
 Stegosaurus
@@ -8072,7 +7886,7 @@ Swallow
 Swan
 Swift
 Tasmanian_devil
-Tawny_Owl
+Tawny_owl
 Termite
 Tern
 Terrestrial_animal
@@ -8082,7 +7896,7 @@ Thrush_(bird)
 Tiger
 Tiger_shark
 Tiktaalik
-Titanosaur
+Titanosauria
 Toad
 Tortoise
 Trapdoor_spider
@@ -8092,7 +7906,7 @@ Troodon
 Trout
 True_toad
 Tsetse_fly
-Tufted_Duck
+Tufted_duck
 Tuna
 Tunicate
 Turkey_(bird)
@@ -8110,14 +7924,14 @@ Walrus
 Wasp
 Water_buffalo
 Weasel
-Western_Jackdaw
+Western_jackdaw
 Whale
 Whale_shark
 Whale_vocalization
-White_Cockatoo
+White_cockatoo
 White_rhinoceros
-White_Wagtail
-Whooping_Crane
+White_wagtail
+Whooping_crane
 Wildcat
 Wildebeest
 Wombat
@@ -8140,13 +7954,13 @@ Chromatophore
 DNA_repair
 Genetic_code
 Genetics
-Mitochondrion
+Mitochondria
 Protein
 Sequence_alignment
 Aeroecology
 Applied_ecology
 Arcadian_ecology
-Assisted_colonization
+Assisted_migration
 Balance_of_nature
 Bioindicator
 Biological_rules
@@ -8154,14 +7968,13 @@ Biometeorology
 Bionomics
 Biosorption
 Biostasis
-Biotic_component
 Cognitive_ecology
 Community_greens
 Community_respiration
 Conservation_psychology
 Desert_ecology
 Eco-industrial_development
-EcoHealth
+Health_ecology
 Ecoinformatics
 Ecological_assessment
 Ecological_damage
@@ -8197,7 +8010,7 @@ Nutrient_cycle
 Nutrient_depletion
 Obligate_parasite
 Oligolecty
-Biological_classification
+Taxonomy_(biology)
 Evolution
 Evolutionary_biology
 Introduction_to_evolution
@@ -8228,7 +8041,7 @@ Human_body
 Immune_system
 Insulin
 Kidney
-Lens_(anatomy)
+Lens_(vertebrate_anatomy)
 Menstrual_cycle
 Nephron
 Orbit_(anatomy)
@@ -8241,7 +8054,7 @@ Barnacle
 Box_jellyfish
 Carcinus_maenas
 Carnivore
-Enterobius
+Pinworm_(parasite)
 Eukaryote
 Fungus
 Helicobacter_pylori
@@ -8269,7 +8082,7 @@ Banana
 Barley
 Basil
 Bean
-Beet
+Beetroot
 Biliprotein
 Black_pepper
 Black-eyed_pea
@@ -8289,7 +8102,7 @@ Coconut
 Coriander
 Corylus_avellana
 Cotton
-Cubeb
+Piper_cubeba
 Cultivar
 Cyclamen
 Cylindropuntia_imbricata
@@ -8316,7 +8129,7 @@ History_of_saffron
 Holly
 Horseradish
 Illicium_verum
-Ivy
+Hedera
 Kaffir_lime
 Kava
 Lavandula
@@ -8326,7 +8139,7 @@ Long_pepper
 Lovage
 Maize
 Mango
-Melissa_officinalis
+Lemon_balm
 Mentha
 Mistletoe
 Moringa_oleifera
@@ -8334,11 +8147,11 @@ Moss
 Mustard_plant
 Myco-heterotrophy
 Narcissus_(plant)
-Native_plant
+Native_species
 Nepenthes_rajah
 Nigella
 Nitrogen_fixation
-Nurse_plants
+Nurse_plant
 Oat
 Oenothera
 Oregano
@@ -8359,7 +8172,6 @@ Plant_ecology
 Plant_health
 Plant_nutrition
 Plant_strategies
-Plants
 Poison_ivy
 Potato
 Primary_succession
@@ -8380,7 +8192,7 @@ Sorrel
 Stylidium
 Sugar_beet
 Sugarcane
-Sunflower
+Common_sunflower
 Tamarind
 Tansy
 Taraxacum
@@ -8435,7 +8247,7 @@ Ethane
 Ethanol
 Ether
 Ethylene
-Folic_acid
+Folate
 Formic_acid
 Glucose
 Gold(III)_chloride
@@ -8545,7 +8357,7 @@ Krypton
 Lanthanide
 Lanthanum
 Lawrencium
-List_of_elements_by_name
+List_of_chemical_elements
 Lithium
 Livermorium
 Lutetium
@@ -8565,7 +8377,6 @@ Noble_gas
 Osmium
 Oxygen
 Periodic_table
-Periodic_table_(large_version)
 Phosphorus
 Plutonium
 Polonium
@@ -8590,7 +8401,6 @@ Strontium
 Sulfur
 Technetium
 Tellurium
-Template:Periodic_table
 Terbium
 Thallium
 Thorium
@@ -8598,9 +8408,9 @@ Thulium
 Titanium
 Transition_metal
 Tungsten
-Ununoctium
-Ununpentium
-Ununtrium
+Oganesson
+Moscovium
+Nihonium
 Uranium
 Vanadium
 Xenon
@@ -8641,7 +8451,6 @@ Ivory
 Kevlar
 Liquid_crystal
 Natural_rubber
-Plastic
 Spectroscopy
 Stable_isotope
 Steel
@@ -8665,7 +8474,7 @@ Melting_point
 Molar_mass
 Molecular_mass
 Neutron
-pH
+PH
 Phase_(matter)
 Photon
 Plasma_(physics)
@@ -8711,30 +8520,31 @@ Waste
 Water_pollution
 Flags_of_Africa
 Flags_of_Asia
-Flags_of_Europe
+List_of_flags_of_Europe
 Flags_of_North_America
 Flags_of_Oceania
 Flags_of_South_America
 Northern_Hemisphere
-Anatolian_Plateau
+Anatolian_plateau
 Arabian_Peninsula
 Archipelago
-Cap_Vert
+Cap-Vert
 Cape_Guardafui
 Congo_Basin
 Mergui_Archipelago
 Ancient_Egypt
 Culture_of_Africa
 Decolonisation_of_Africa
-HIV_AIDS_in_Africa
+HIV/AIDS_in_Africa
 Intergovernmental_Panel_on_Climate_Change
-Niger_Congo_languages
+Niger–Congo_languages
+Nilo-Saharan_languages
 Religion_in_Africa
 Spearfishing
 Sustainable_Development_Goals
-Traditional_African_medicine
+African_traditional_medicine
 United_Nations_Environment_Programme
-World_Ocean
+Ocean
 Climate_change_in_Fiji
 Aquarium
 Aral_Sea
@@ -8745,7 +8555,7 @@ Bay_of_Bengal
 Caribbean_Sea
 Climate_inertia
 Dead_Sea
-Deep_sea_community
+Deep-sea_community
 Deep-sea_exploration
 English_Channel
 Great_Lakes
@@ -8753,20 +8563,18 @@ Gulf_of_Mexico
 Hudson_Bay
 Hydropower
 Ice_sheet
-Indian_Ocean
-Issyk_Kul
+Issyk-Kul
 Lake_Chad
 Lake_Powell
 Lake_Superior
 Lake_Tahoe
 List_of_lakes_by_area
-List_of_rivers_by_length
+List_of_river_systems_by_length
 Marine_biology
 Marine_geology
-Marine_habitats
+Marine_habitat
 Mooring_(oceanography)
 North_Sea
-Ocean
 Ocean_acidification
 Ocean_exploration
 Oxbow_lake
@@ -8783,19 +8591,19 @@ Bau_(island)
 Isthmus_of_Suez
 Jungle
 Kainji_Dam
-African_Plate
+African_plate
 Hawaii
 Southeast_Africa
 Islet
 Lau_Islands
 Marquesas_Islands
 Mount_Tomanivi
-Ovalau_(Fiji)
+Ovalau
 Ras_Hafun
 Rewa_River
-Saharo-Arabian_Region
+Saharo-Arabian_region
 Sigatoka_River
-Somali_Plate
+Somali_plate
 Steppe
 Tahiti
 Western_Sahara
@@ -8806,10 +8614,10 @@ Afroasiatic_languages
 Afrocentrism
 Amhara_people
 Amish
-Arab_people
+Arabs
 Austronesian_peoples
-Basque_people
-Berber_people
+Basques
+Berbers
 Black_Seminoles
 Crimean_Karaites
 Dayuan
@@ -8823,30 +8631,29 @@ Jews
 Khazars
 Khoisan_languages
 Kikuyu_people
-Kurdish_people
+Kurds
 Lapita_culture
 List_of_countries_by_life_expectancy
-List_of_indigenous_peoples
+List_of_Indigenous_peoples
 Mandan
-Maori_people
+Māori_people
 Melanesians
 Mestizo
 Moldovans
 Native_Americans_in_the_United_States
 Nuba_peoples
-Pashtun_people
+Pashtuns
 Polynesians
 Pygmy_peoples
 Romani_people
 Slavs
-Tamil_people
-Toraja
+Tamils
+Torajan_people
 Tuareg_people
 Organisation_of_African_Unity
 Southern_Hemisphere
-Water_in_Africa
 Megafauna
-Arid
+Aridity
 Blizzard
 Tropical_climate
 Marine_pollution
@@ -8895,21 +8702,20 @@ Aerospace
 Albedo
 Atmospheric_physics
 Atmospheric_science
-Attribution_of_recent_climate_change
+Causes_of_climate_change
 Autumn
 Cirrus_cloud
 Climate_change_in_Africa
 Climate_model
 Climate_of_Africa
-Climates
 Cloud
 Drought
-Effect_of_sun_angle_on_climate
-Effects_of_global_warming
+Effect_of_Sun_angle_on_climate
+Effects_of_climate_change
 El_Niño–Southern_Oscillation
 Eye_(cyclone)
 Flood
-Global_climate_model
+General_circulation_model
 Greenhouse_effect
 Greenhouse_gas
 Humidity
@@ -8927,18 +8733,17 @@ Rain
 Rainbow
 Research_balloon
 Retreat_of_glaciers_since_1850
-Satellite_temperature_measurements
+Satellite_temperature_measurement
 Sea_ice
 Snow
 Snowball_Earth
 Solar_cycle
-Solar_variation
 Spring_(season)
 Subtropics
 Summer
 Sunlight
 Taiga
-Temperateness
+Temperate_climate
 Temperature_record_of_the_last_2,000_years
 Thunderstorm
 Tornado
@@ -8970,7 +8775,6 @@ Devonian
 Eocene
 Geologic_time_scale
 History_of_Africa
-History_of_the_Earth
 Jurassic
 Miocene
 Oligocene
@@ -9011,17 +8815,16 @@ Feldspar
 Granite
 Gypsum
 List_of_minerals
-Mohs_scale_of_mineral_hardness
+Mohs_scale
 Oil_shale
 Pyrite
 Quartz
 Talc
 Turquoise
-Hurricane
 1980_eruption_of_Mount_St._Helens
 2004_Indian_Ocean_earthquake_and_tsunami
 2005_Kashmir_earthquake
-2005_Sumatra_earthquake
+2005_Nias–Simeulue_earthquake
 2007_Peru_earthquake
 2008_Sichuan_earthquake
 2010_Haiti_earthquake
@@ -9033,7 +8836,7 @@ Cyclone_Sidr
 Eruption_column
 Famine
 Floods_in_Bangladesh
-July_2006_Java_earthquake
+2006_Pangandaran_earthquake_and_tsunami
 Malnutrition
 Natural_disaster
 Typhoon
@@ -9046,8 +8849,6 @@ Humus
 Igneous_rock
 Metamorphic_rock
 Paleontology
-Pedology_(soil_study)
-Petroleum
 Petroleum_reservoir
 Sand
 Sediment
@@ -9068,22 +8869,19 @@ Iceland_hotspot
 Plate_tectonics
 Volcanic_pipe
 Volcano
-Agricultural_land‎
-Bodies_of_water‎
-Earth%27s_crustal_evolution
+Agricultural_land
+Earth's_crustal_evolution
 Evaporation
 Geosphere
 Magma_ocean
 Natural_material
-natural_resource
+Natural_resource
 Non-renewable_resource
 Seismology
 Space_climate
-Structure_of_the_Earth
+Internal_structure_of_Earth
 Thermophysics
 Water,_Land_and_Ecosystems
-James Cook
-Robert Falcon Scott
 Angular_momentum
 Energy
 Time
@@ -9119,7 +8917,6 @@ Half-life
 Isospin
 Nuclear_fission
 Nuclear_physics
-Color
 Laser
 Light
 Optics
@@ -9140,7 +8937,6 @@ Introduction_to_quantum_mechanics
 Quantum_field_theory
 Quantum_mechanics
 Renormalization
-Introduction_to_special_relativity
 Theory_of_relativity
 Atomic,_molecular,_and_optical_physics
 Gravity
@@ -9148,9 +8944,9 @@ Motion
 Physicist
 Theoretical_physics
 Vacuum
-Aberration_of_light
+Aberration_(astronomy)
 Chromatic_aberration
-Diffuse_interstellar_band
+Diffuse_interstellar_bands
 General_relativity
 Hawking_radiation
 Introduction_to_M-theory
@@ -9161,11 +8957,11 @@ Climate_of_Mars
 Age_of_the_universe
 Andromeda_Galaxy
 Big_Bang
-Cosmic_microwave_background_radiation
+Cosmic_microwave_background
 Cosmology
 Galaxy
 Hubble_Deep_Field
-Inflation_(cosmology)
+Cosmic_inflation
 Milky_Way
 Observable_universe
 Physical_cosmology
@@ -9175,16 +8971,16 @@ Universe
 4_Vesta
 Aristarchus_(crater)
 Asteroid
-Caloris_Basin
+Caloris_Planitia
 Cat's_Eye_Nebula
 Comet
 Comet_Hale–Bopp
 Comet_Hyakutake
 Comet_Shoemaker–Levy_9
-Comet_White–Ortiz–Bolelli
+C/1970_K1_(White–Ortiz–Bolelli)
 Crab_Nebula
 Full_moon
-Great_Comet
+Great_comet
 Great_Comet_of_1882
 H_II_region
 Halley's_Comet
@@ -9196,7 +8992,7 @@ Orion_Nebula
 Planetary_nebula
 Shackleton_(crater)
 Solar_eclipse
-90377_Sedna
+Sedna_(dwarf_planet)
 Ceres_(dwarf_planet)
 Definition_of_planet
 Eris_(dwarf_planet)
@@ -9204,7 +9000,7 @@ Gas_giant
 Great_Red_Spot
 Jupiter
 Kuiper_belt
-Makemake_(dwarf_planet)
+Makemake
 Mars
 Mercury_(planet)
 Neptune
@@ -9249,18 +9045,18 @@ Space_suit
 Spacecraft_propulsion
 Sputnik_1
 Sputnik_2
-Sputnik_program
+List_of_spacecraft_called_Sputnik
 16_Cygni
 47_Ursae_Majoris
 47_Ursae_Majoris_b
 55_Cancri
-55_Cancri_c
-55_Cancri_e
+55_Cancri_Ac
+55_Cancri_Ae
 Algol
 Binary_star
 Black_hole
 Dark_matter
-Extrasolar_planet
+Exoplanet
 Gliese_876
 Globular_cluster
 HD_28185
@@ -9275,21 +9071,19 @@ Solar_System
 Star
 Sun
 Upsilon_Andromedae
-Physical_universe
 Light_pollution
 Astrology_and_science
 Astronomer
 Constellation
 Cosmic_dust
-Earth‎
 Impact_crater
 Nebula
 Night
 Outer_space
-Satellites
+Satellite
 Space
 Space_telescope
-Star_systems
+Star_system
 Stratosphere
 Wormhole
 History_of_science
@@ -9298,7 +9092,7 @@ Jane_Goodall
 Sotho_people
 Sotho_language
 Christianity
-Traditional_African_religions
+African_traditional_religions
 Letsie_III
 Moshoeshoe_I
 Sam_Matekane
@@ -9312,7 +9106,7 @@ Nile_Basin
 Muhammad_Ali_dynasty
 Anglo-Egyptian_Sudan
 First_Sudanese_Civil_War
-Southern_Sudan_Autonomous_Region
+Southern_Sudan_autonomous_region
 Second_Sudanese_Civil_War
 Dinka_religion
 Abuk_(mythology)
@@ -9352,7 +9146,7 @@ Succulent_plant
 Quagga
 Caracal
 Sclerophyll
-Ntšeliseng_ʻMasechele_Khaketla
+Ntšeliseng_'Masechele_Khaketla
 Lillian_Ngoyi
 Miriam_Makeba
 Graça_Machel
@@ -9372,7 +9166,7 @@ Morabaraba
 Mancala
 Rainwater_harvesting_in_the_Sahel
 Agriculture_in_Angola
-School_Strike_for_Climate
+Fridays_for_Future
 African_leopard
 Bokang_Phelane
 Bonang_Matheba
@@ -9391,7 +9185,7 @@ Lydia_Nsekera
 Fatma_Samoura
 Mamokgethi_Phakeng
 Dahomey_Amazons
-Amina_(Queen_of_Zazzau)
+Amina_of_Zazzau
 Moremi_Ajasoro
 Nefertiti
 Cleopatra
@@ -9411,7 +9205,7 @@ Bycatch
 Protea_Cup
 Stormers
 Rugby_league_in_South_Africa
-South_African_Premier_Division
+South_African_Premiership
 African_Footballer_of_the_Year
 Anna_'Matlelima_Hlalele
 Habitat_fragmentation
@@ -9425,10 +9219,10 @@ Sustainability
 Anthropocene
 Ecological_footprint
 Carrying_capacity
-Government_of_Ethiopia
+Federal_government_of_Ethiopia
 Government_of_the_Marshall_Islands
 Local_government_in_Fiji
-Autonomous_Administration_of_North_and_East_Syria
+Democratic_Autonomous_Administration_of_North_and_East_Syria
 Economy_of_Rwanda
 Economy_of_Lesotho
 Zimbabwe_Rhodesia
@@ -9442,10 +9236,10 @@ Economy_of_South_Sudan
 Economy_of_the_Comoros
 Tragedy_of_the_commons
 Fortune_Global_500
-%27Neile_Alina_%27Mantoa_Fanana
-%27Mamoshebi_Kabi
+'Neile_Alina_'Mantoa_Fanana
+'Mamoshebi_Kabi
 Mathabiso_Lepono
-%27Mantšebo
+'Mantšebo
 Sport_management
 Sports_journalism
 Journalism
@@ -9485,7 +9279,7 @@ Gombe_Chimpanzee_War
 Mitumba_chimpanzee_community
 Kasakela_chimpanzee_community
 Primate_archaeology
-Lucy_(Australopithecus)
+Lucy_(hominid)
 Donald_Johanson
 Taung_Child
 Raymond_Dart
@@ -9556,13 +9350,13 @@ Afar_Region
 Maurice_Taieb
 Ethnolinguistics
 Copper_metallurgy_in_Africa
-Tui_Manu'a
+Tui_Manuʻa
 Salamasina
 Falefa
 Malietoa
 Tupua_Tamasese
 Mataʻafa
-Tuimalealiʻifano_Vaʻaletoʻa_Sualauvi II
+Tuimalealiʻifano_Vaʻaletoʻa_Sualauvi_II
 Territory_of_Western_Samoa
 Haile_Selassie
 Abiy_Ahmed
@@ -9574,7 +9368,7 @@ Africa_Centres_for_Disease_Control_and_Prevention
 World_Health_Organization
 Yellow_fever
 Lassa_fever
-Orthohantavirus
+Hantavirus
 Crimean–Congo_hemorrhagic_fever
 Mpox
 Yersinia_pestis
@@ -9638,7 +9432,7 @@ Neglected_tropical_diseases
 Dracunculiasis
 Transportation_planning
 Bicycle_transportation_planning_and_engineering
-Bikeway_controversies
+Anti-cycling_sentiment
 Cycling_infrastructure
 Bicycle_carrier
 Politics_of_climate_change
@@ -9678,8 +9472,8 @@ Sustainable_urbanism
 Urban_design
 Urban_decay
 Food_desert
-Societal_impacts_of_cars
-Environmental_effects_of_transport
+Societal_effects_of_cars
+Health_and_environmental_effects_of_transport
 Throw-away_society
 Ethical_consumerism
 Anti-consumerism
@@ -9697,7 +9491,7 @@ Journal_of_Transport_and_Land_Use
 Tourist_tax
 Urban_sprawl
 Gentrification
-Overconsumption_(economics)
+Overconsumption
 Ribbon_development
 Green_belt
 Peri-urbanisation
@@ -9762,7 +9556,7 @@ Grey_rhebok
 Joshua_Pulumo_Mohapeloa
 Famo
 Steenbok
-Shweshwe
+Seshoeshoe
 Effects_of_climate_change_on_human_health
 Central_Asian_cuisine
 Chinese_cuisine
@@ -9780,9 +9574,9 @@ Enclave_and_exclave
 Shiyani_Ngcobo
 Tyla
 Lwah_Ndlunkulu
-Guttural_toad
+Sclerophrys_gutturalis
 Transport_in_Lesotho
-Basuto_pony
+Basuto_Pony
 Middle_Eastern_cuisine
 Latin_American_cuisine
 Soul_food
@@ -9900,7 +9694,7 @@ Bosnia_and_Herzegovina_cuisine
 Cypriot_cuisine
 Greek_cuisine
 Italian_cuisine
-Kosovar_cuisine
+Kosovan_cuisine
 Macedonian_cuisine
 Maltese_cuisine
 Montenegrin_cuisine
@@ -9923,7 +9717,7 @@ Nauruan_cuisine
 Cuisine_of_the_Mariana_Islands
 New_Zealand_cuisine
 Tuvaluan_cuisine
-ASU_SolarSPELL_Initiative
+SolarSPELL
 Arab_cuisine
 Assyrian_cuisine
 Bahraini_cuisine
@@ -9973,19 +9767,19 @@ Centripetal_force
 Potential_energy
 Kiwi_(bird)
 Omnivore
-Nocturnality
+Nocturnal_animal
 Diurnality
 Aardwolf
 African_fish_eagle
 Finch
 Motsapi_Moorosi
-Adobe_Premiere_Pro
+Adobe_Premiere
 TSMC
 Michael_Schumacher
 Lesotho_Premier_League
 Adam_Smith
 Pareto_principle
-Austrian_School
+Austrian_school_of_economics
 Ring_of_Fire
 Hardhead
 Brian_Kaltak
@@ -10013,12 +9807,12 @@ Janet_Emerson_Bashen
 Ajah_Pritchard-Lolo
 Margaret_S._Collins
 Ahmed_Zewail
-Allan_McLeod_Cormack
+Allan_MacLeod_Cormack
 Sydney_Brenner
 Aaron_Klug
 Davidson_Nicol
 Edward_Marion_Augustus_Chandler
-Peter_C._Doherty
+Peter_Doherty_(immunologist)
 Mesopotamia
 Yoga
 Protestantism
@@ -10028,7 +9822,7 @@ Baptists
 Shamanism
 Paganism
 Wicca
-Afro-American_religion
+African_diaspora_religions
 Religion_in_Oceania
 Culture_of_Oceania
 History_of_the_Pacific_Islands
@@ -10045,7 +9839,7 @@ Idiophone
 Phallic_catshark
 Vanuatu_rain_forests
 History_of_Solomon_Islands
-Culture_of_the_Solomon_Islands
+Culture_of_the_Solomon_Islands_archipelago
 Bilua_language
 Touo_language
 Lavukaleve_language
@@ -10130,7 +9924,7 @@ Shorthand
 Classical
 Classical_music
 Classical_guitar
-Artificial_intelligence_visual_art
+AI_art
 WordPress
 Algorithmic_art
 Computer_art
@@ -10190,7 +9984,7 @@ Data_type
 Type_safety
 ChatGPT
 Google_Gemini
-Claude_(language_model)
+Claude_(AI)
 Microsoft_Copilot
 Microsoft_365
 GitHub_Copilot
@@ -10202,10 +9996,9 @@ Cell_type
 Personality_type
 Myers–Briggs_Type_Indicator
 Classical_conditioning
-Class_(biology)
+Class_(taxonomy)
 Social_class
 Wonders_of_the_World
-Eighth_Wonder_of_the_World
 History_of_artificial_intelligence
 Aircraft_pilot
 Student
@@ -10231,7 +10024,6 @@ Afrikaans
 Michelin_Guide
 Christiaan_Barnard
 Dassler_brothers_feud
-Poliomyelitis
 Citicorp_Center_engineering_crisis
 Rolex
 International_Baccalaureate
@@ -10264,7 +10056,7 @@ Domain_of_a_function
 Avoiuli
 Morija_Museum_&_Archives
 Thaba_Bosiu
-Student_leader
+Student_council
 Flag_of_Lesotho
 Apartheid
 Object-oriented_programming
@@ -10280,7 +10072,7 @@ Turing_test
 Mixed_martial_arts
 Nvidia
 1986–87_South_Pacific_cyclone_season
-Bauerfield_International_Airport
+Port_Vila_International_Airport
 Air_Vanuatu
 Beechcraft_Super_King_Air
 Baháʼu'lláh
@@ -10293,7 +10085,6 @@ Ramayana
 Sanskrit
 Indus_Valley_Civilisation
 Santa_Cruz_Islands
-Volcanic_island
 Cycling
 Baseball
 Association_football
@@ -10305,7 +10096,6 @@ Badminton
 Cricket
 Dance
 Chess
-Skipping_rope
 Game
 Gardening
 Climbing
@@ -10343,7 +10133,7 @@ List_of_birds_of_Lesotho
 Beef
 Eggs_as_food
 Bread
-Noodle
+Noodles
 Fruit
 Nut_(food)
 Rice
@@ -10368,25 +10158,14 @@ Scilly_naval_disaster_of_1707
 Costa_Concordia
 Julius_Caesar
 Baths_of_Caracalla
-Brass_instrument
 Didgeridoo
 Vibrato
 Wah-wah_(music)
-Organ_(music)
-Musical_instrument
-Double_bass
-Tin_whistle
-Horn_(instrument)
 Shofar
 Hyrax
 Browsing_(herbivory)
 Drakensberg_rockjumper
 Recorder_(musical_instrument)
-Drum_kit
-Rhythm_and_blues
-Salsa_music
-Music_of_India
-Music_of_Africa
 Polyrhythm
 Xylophone
 Tango
@@ -10397,7 +10176,6 @@ Ben_Enwonwu
 Kente_cloth
 Terracotta
 Traditional_African_masks
-Visual_arts_of_the_Indigenous_peoples_of_the_Americas
 Totem_pole
 Tūī
 Blue-faced_parrotfinch
@@ -10428,7 +10206,7 @@ Traditional_healers_of_Southern_Africa
 Aloe_polyphylla
 Vanuatu_megapode
 Hibiscus
-Megabat
+Pteropodidae
 Duck
 Frigatebird
 Black_noddy
@@ -10442,12 +10220,10 @@ Island_country
 Ni-Vanuatu
 Sea_turtle
 Grassland
-African_wild_dog
 Tooth_brushing
 Vanuatu_vatu
 QWERTY
 Walkman
-Mac_(computer)
 Fishing_rod
 Winter_Olympic_Games
 Winter_Palace
