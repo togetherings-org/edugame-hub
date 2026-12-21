@@ -2,6 +2,7 @@
 
 ## 0.3.1
 
+- Wiki BLAZE's icon draws its A and Z as shapes, not text, so they look the same on every device (Edugame Kit's docs/ICONS.md).
 - The repositories moved to the `togetherings-org` organization: the installer (`install.sh`), the release
   notes, the Pages site, the docs and the package's links now use `github.com/togetherings-org/...`, and site links
   `https://faya.togetherings.org/...`.
