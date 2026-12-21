@@ -1,11 +1,12 @@
-# Publishes site/ (Edugame Hub's home page) to GitHub Pages.
+# Publishes site/ (Edugame Hub's home page) to GitHub Pages, built by tools/build_site.py.
 # One-time setup: Settings > Pages > Source: GitHub Actions.
+# Visits are counted with GoatCounter when the organization's GOATCOUNTER_CODE variable is set.
 name: GitHub Pages
 
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/pages.yml"]
+    paths: ["site/**", "tools/build_site.py", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -25,9 +26,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the site
+        env:
+          GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
+        run: python tools/build_site.py -o _site
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: site
+          path: _site
 
   deploy:
     name: Pages
