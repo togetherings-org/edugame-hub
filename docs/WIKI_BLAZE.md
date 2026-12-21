@@ -18,6 +18,22 @@ Kiwix).
 3. **libzim** reads the file. `install.sh` installs it. `kolibri manage edugame_hub_check` says
    whether it's there.
 
+### Making a Wikipedia for Schools ZIM
+
+Full English Wikipedia is too big for many devices, and there's no ready-made Wikipedia for
+Schools ZIM to download. openZIM's [mwoffliner](https://github.com/openzim/mwoffliner) can make
+one from the game's list (`games/wiki-blaze/lists/wikipedia-for-schools.txt`), with each article
+as it is on Wikipedia today. It needs the internet for a few hours.
+
+- mwoffliner reads every line of an article list as a title, so give it a copy of the list
+  without the lines starting with `#`.
+- Run it from openZIM's container image, or with Node and Redis, with at least the Wikipedia
+  address, your email address, and the list (`mwoffliner --help` lists the options). Give the
+  file a clear title and description, and make it with pictures; a version without pictures is
+  much smaller.
+- Then choose the new file in step 2. Articles on the list that aren't in the file are left out
+  of play.
+
 ## Playing
 
 - **Free play:** a random start and goal each time, 3 to 6 links apart. There's no free-play
