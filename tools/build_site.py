@@ -4,8 +4,9 @@
 
 The page in site/ is copied as it is. When a GoatCounter code is set (--goatcounter, or the
 GOATCOUNTER_CODE variable that the Pages workflow passes from the organization's variable), visits
-are counted with GoatCounter, which uses no cookies, and the footer links to the public visit numbers
-for this site's pages. This is only for the published site: never the plugin, the standalone server,
+are counted with GoatCounter, which uses no cookies, and the footer shows "Views for this page: 1,234 ·
+stats by GoatCounter" from GoatCounter's public counter, linking to this page on the dashboard (hidden
+until the count loads). This is only for the published site: never the plugin, the standalone server,
 or the games.
 
 Standard library only.
@@ -15,12 +16,9 @@ import os
 import re
 import shutil
 import sys
-import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
-# The site's address under the organization's Pages domain (faya.togetherings.org/edugame-hub/).
-SITE_PATH = "/edugame-hub/"
 MARKER = "<!-- visit numbers -->"
 GOATCOUNTER_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,49}$")
 
@@ -45,17 +43,52 @@ def tracker(code):
             % code)
 
 
-def visits_url(code, path=SITE_PATH):
-    """The public visit numbers, filtered to this site's own pages."""
-    return "https://%s.goatcounter.com/?filter=%s" % (code, urllib.parse.quote(path, safe=""))
+def views(code):
+    """The footer's line with this page's views, filled in and shown by VIEWS_SCRIPT once GoatCounter answers."""
+    return ('<span id="gc-views" style="display:none">Views for this page: <span class="gc-views-n"></span> &middot; '
+            '<a href="https://%s.goatcounter.com/">stats by GoatCounter</a></span>' % code)
+
+
+VIEWS_SCRIPT = """<script>
+  // Shows this page's views from GoatCounter's public counter, with a link to this page on the dashboard.
+  // Stays hidden if the counter can't be read (no script, an ad blocker, or a page with no views yet).
+  (function () {
+    var box = document.getElementById("gc-views"), tries = 0;
+    if (!box || !window.XMLHttpRequest) return;
+    function show() {
+      var gc = window.goatcounter, tag = document.querySelector("script[data-goatcounter]");
+      if (!gc || !gc.get_data || !tag) {
+        if (++tries < 50) setTimeout(show, 200);
+        return;
+      }
+      var base = tag.getAttribute("data-goatcounter").replace(/count$/, ""), path = gc.get_data().p;
+      var x = new XMLHttpRequest();
+      x.open("GET", base + "counter/" + encodeURIComponent(path) + ".json");
+      x.onload = function () {
+        var n;
+        try { n = String(JSON.parse(x.responseText).count).replace(/[^0-9]/g, ""); } catch (e) { return; }
+        if (x.status !== 200 || !n) return;
+        var lang = document.documentElement.lang || "en";
+        box.querySelector(".gc-views-n").textContent = Number(n).toLocaleString(lang);
+        box.querySelector("a").href = base + "?filter=" + encodeURIComponent("at:start at:end in:path " + path);
+        box.style.display = "";
+      };
+      x.send();
+    }
+    show();
+  })();
+</script>
+"""
 
 
 def add_counting(html, code):
-    """The page with GoatCounter's script before </head> and the footer's link at the marker."""
-    if "</head>" not in html or MARKER not in html:
-        raise SiteError("site/index.html needs a </head> and the marker %s in its footer." % MARKER)
+    """The page with GoatCounter's script before </head>, the views line at the marker, and its script
+    before </body>."""
+    if "</head>" not in html or "</body>" not in html or MARKER not in html:
+        raise SiteError("site/index.html needs a </head>, a </body>, and the marker %s in its footer." % MARKER)
     html = html.replace("</head>", tracker(code) + "</head>", 1)
-    return html.replace(MARKER, '<a href="%s">Visit numbers</a>.' % visits_url(code), 1)
+    html = html.replace(MARKER, views(code), 1)
+    return html.replace("</body>", VIEWS_SCRIPT + "</body>", 1)
 
 
 def build(out_dir, goatcounter=None):

@@ -23,12 +23,14 @@ def test_no_code_is_the_page_as_it_is(tmp_path):
         assert built(tmp_path, None) == f.read()
 
 
-def test_a_code_adds_the_script_and_the_footer_link(tmp_path):
+def test_a_code_adds_the_script_and_the_views_line(tmp_path):
     page = built(tmp_path, " Togetherings ")
     assert ('<script data-goatcounter="https://togetherings.goatcounter.com/count" async '
             'src="//gc.zgo.at/count.js"></script>\n</head>') in page
-    assert ('<a href="https://togetherings.goatcounter.com/?filter=%2Fedugame-hub%2F">Visit numbers</a>.</footer>'
-            in page)
+    assert ('MIT licence. <span id="gc-views" style="display:none">Views for this page: <span class="gc-views-n"></span> '
+            '&middot; <a href="https://togetherings.goatcounter.com/">stats by GoatCounter</a></span></footer>') in page
+    assert 'base + "counter/" + encodeURIComponent(path) + ".json"' in page
+    assert page.index('id="gc-views"') < page.index('getElementById("gc-views")') < page.index("</body>")
     assert build_site.MARKER not in page
 
 
