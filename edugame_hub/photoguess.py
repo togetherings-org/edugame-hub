@@ -1,5 +1,5 @@
 """
-The rules of a photo-guessing game (BeaconHunt), run on the server so the
+The rules of a photo-guessing game (Beacon Hunt), run on the server so the
 answers stay hidden. No Django imports.
 
 An attempt has a few rounds. Each round shows one street photo. The server
@@ -141,7 +141,7 @@ def pick_places(found, count, rng=random, countries=None, power=1.0, max_share=N
 
     ``found`` is (pack, place) pairs, as from places_on_map(). Countries are
     drawn by their "weight" in the countries file raised to ``power``, then
-    capped (see capped_weights). BeaconHunt's weight mixes area and
+    capped (see capped_weights). Beacon Hunt's weight mixes area and
     population; country mode uses it as it is (power 1), place mode squared
     (power 2), so in place mode big, populous countries come up much more
     often. Without weights, all countries are equally likely.

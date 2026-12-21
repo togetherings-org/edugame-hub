@@ -1,6 +1,6 @@
 """
 Reading Wikipedia on the device, for games that use the "wikipedia-race"
-service (Wiki BLAZE). No Django imports.
+service (Wiki Blaze). No Django imports.
 
 The data comes from a Wikipedia .zim file (the same files Kiwix and
 Internet-in-a-Box use), read with the ``libzim`` package. For tests and the

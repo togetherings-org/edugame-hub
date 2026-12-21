@@ -1,11 +1,11 @@
 # Photo packs
 
 Photo packs hold the street photos for games that use the `photo-guess` service, such as
-[BeaconHunt](https://github.com/togetherings-org/beacon-hunt). Each pack covers one region of the
+[Beacon Hunt](https://github.com/togetherings-org/beacon-hunt). Each pack covers one region of the
 world (for example West Africa). A game plays photos from every pack on the device, either on
 the whole world map or on one continent's map.
 
-Packs are made with BeaconHunt's pack tool, on a computer with internet. They're too big to go
+Packs are made with Beacon Hunt's pack tool, on a computer with internet. They're too big to go
 through the Setup page's install button, so copy them onto the device (for example with a USB
 stick).
 
@@ -132,7 +132,7 @@ caps below.
 "max_photo_ratio": 3
 ```
 
-* `weights`: each mode uses the countries' weights raised to this power. BeaconHunt's weight is
+* `weights`: each mode uses the countries' weights raised to this power. Beacon Hunt's weight is
   (area × population)^¼. Country mode uses it as it is, so small countries still come up
   regularly; place mode squares it, so big, populous countries come up much more often, roughly in
   proportion to how much inhabited land they have.

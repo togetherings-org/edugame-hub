@@ -1,7 +1,7 @@
 # Tiny wiki
 
 About 20 short, linked articles in the same shape as a Wikipedia ZIM file, for
-tests and for trying Wiki BLAZE in the preview server without a real Wikipedia
+tests and for trying Wiki Blaze in the preview server without a real Wikipedia
 file:
 
     edugame-hub-preview games --wikipedia examples/tiny-wiki

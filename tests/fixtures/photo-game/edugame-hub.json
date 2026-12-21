@@ -4,7 +4,7 @@
   "id": "org.example.photo-test",
   "version": "1.0.0",
   "title": "Photo test",
-  "description": "A bare game for testing the photo-guess service. The real game is BeaconHunt.",
+  "description": "A bare game for testing the photo-guess service. The real game is Beacon Hunt.",
   "requires_platform": ">=0.2",
   "service": "photo-guess",
   "data": [{"name": "photo-packs"}],

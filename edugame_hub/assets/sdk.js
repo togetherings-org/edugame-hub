@@ -12,7 +12,7 @@
  *                                          platform: {name: "edugame-hub", host, version, api})
  *   EdugameHub.start({resume: true, board: "level-2"})
  *                                       -> {attempt, public, resumed, time_limit, elapsed}
- *   EdugameHub.move(type, data)         -> {} (or, for Wiki BLAZE, the next page)
+ *   EdugameHub.move(type, data)         -> {} (or, for Wiki Blaze, the next page)
  *   EdugameHub.finish({score, detail}) or finish({values: {acc: 97, wpm: 41}, detail})
  *                                       -> {attempt, standing, counts}
  *   EdugameHub.abandon()
@@ -32,7 +32,7 @@
  * Every move a game reports is kept, so coaches can see how a game went.
  * Opened outside Edugame Hub (e.g. straight from a folder), the SDK runs in
  * *preview mode*: results are kept in this browser only, and games that need
- * the server (like Wiki BLAZE) can't be played.
+ * the server (like Wiki Blaze) can't be played.
  */
 (function () {
   "use strict";

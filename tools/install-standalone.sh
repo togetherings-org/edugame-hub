@@ -29,12 +29,12 @@ if [ ! -x "$DIR/venv/bin/python" ]; then
   "$PYTHON" -m venv "$DIR/venv" || { echo "Couldn't make a virtual environment. On Debian or Ubuntu: sudo apt install python3-venv" >&2; exit 1; }
 fi
 PIP=("$DIR/venv/bin/python" -m pip install --no-index --find-links wheels --upgrade)
-# libzim (for Wiki BLAZE) only has wheels for some computers: install without it if needed.
+# libzim (for Wiki Blaze) only has wheels for some computers: install without it if needed.
 if "${PIP[@]}" "edugame-hub[wikipedia]" >/dev/null 2>&1; then
-  echo "Installed Edugame Hub with Wiki BLAZE support."
+  echo "Installed Edugame Hub with Wiki Blaze support."
 else
   "${PIP[@]}" edugame-hub
-  echo "Installed Edugame Hub. (Wiki BLAZE needs libzim, which isn't available for this computer here.)"
+  echo "Installed Edugame Hub. (Wiki Blaze needs libzim, which isn't available for this computer here.)"
 fi
 
 sed -e "s#@DIR@#$DIR#g" -e "s#@USER@#$(id -un)#g" edugame-hub.service.in > "$DIR/edugame-hub.service"

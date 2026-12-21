@@ -208,7 +208,7 @@ def rows(spec, ranked_results, me_id=None, visibility="names", limit=20):
     Each row has ``values`` (every field), and ``score`` and ``seconds`` (the
     first ranked field and the time) for games that show one score. Rows from
     one attempt carry its id as ``attempt_id`` (the caller removes it or uses
-    it to add details such as a Wiki BLAZE route).
+    it to add details such as a Wiki Blaze route).
     """
     time_key = next((f["key"] for f in spec["fields"] if f["source"] == "time"), None)
     out = []

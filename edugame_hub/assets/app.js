@@ -315,7 +315,7 @@
         ? (STANDALONE
           ? el("p", {}, ["Install games on the ", el("a", { href: "#/status", text: "Setup page" }), "."])
           : el("p", {}, ["Saved and Scored Games come in Kolibri channels: add them in Kolibri Studio and import the channel. ",
-            "Install Server Games, like Wiki BLAZE, on the ", el("a", { href: "#/status", text: "Setup page" }), "."]))
+            "Install Server Games, like Wiki Blaze, on the ", el("a", { href: "#/status", text: "Setup page" }), "."]))
         : el("p", { text: "Ask your coach or administrator to add some." })
     ]);
   }
@@ -733,7 +733,7 @@
     return state[0].toUpperCase() + state.slice(1) + ": " + bits.join(", ") + ".";
   }
 
-  // Dates, start and goal, and (for Wiki BLAZE) the shortest route.
+  // Dates, start and goal, and (for Wiki Blaze) the shortest route.
   function challengeFacts(g, c) {
     var items = [el("dt", { text: "Open" }), el("dd", { text: openText(c) })];
     if (c.start) items.push(el("dt", { text: "Start and goal" }), el("dd", { text: c.start + " → " + c.goal }));
@@ -802,7 +802,7 @@
     }).reduce(function (a, b) { return a.concat(b); }, [])));
   }
 
-  // One scoreboard: a column for each of the game's fields (and, for Wiki BLAZE
+  // One scoreboard: a column for each of the game's fields (and, for Wiki Blaze
   // after a challenge closes, each player's route).
   function boardPanel(spec, board) {
     var fields = spec.fields;
@@ -917,7 +917,7 @@
     setView([head, c ? challengeFacts(g, c) : null, el("div", { class: "panel" }, [table])], { title: g.title });
   }
 
-  // One learner's attempts. Wiki BLAZE attempts show the route and every move.
+  // One learner's attempts. Wiki Blaze attempts show the route and every move.
   function historyList(g, r, spec) {
     var list = el("ol");
     r.history.forEach(function (a) {
@@ -1262,11 +1262,11 @@
     stopPlay();
     loadGames().then(function () { return api("api/article-lists"); }).then(function (data) {
       var head = pageHead([["Games", "#/"]], "Article lists",
-        "Lists of Wikipedia articles for Wiki BLAZE challenges. Learners can only visit articles in the chosen list.",
+        "Lists of Wikipedia articles for Wiki Blaze challenges. Learners can only visit articles in the chosen list.",
         [el("a", { class: "button primary", href: "#/lists/new", text: "New list" })]);
       if (!data.lists.length) {
         setView([head, el("div", { class: "empty" }, [el("h2", { text: "No lists yet" }),
-          el("p", { text: "Wiki BLAZE comes with the Wikipedia for Schools list. Make your own to keep a challenge to one topic." })])], { title: "Article lists" });
+          el("p", { text: "Wiki Blaze comes with the Wikipedia for Schools list. Make your own to keep a challenge to one topic." })])], { title: "Article lists" });
         return;
       }
       var tbody = el("tbody");
@@ -1441,7 +1441,7 @@
     return el("section", { class: "panel setup-panel" }, [form]);
   }
 
-  // Photo packs for BeaconHunt: a folder of region packs, copied onto the device.
+  // Photo packs for Beacon Hunt: a folder of region packs, copied onto the device.
   function photoPacksPanel(data) {
     var info = data.photo_packs;
     var folder = el("input", { id: "packs-folder", type: "text", value: info.folder });
@@ -1466,8 +1466,8 @@
       }
     }, [
       el("div", { class: "field" }, [
-        el("label", { for: "packs-folder", text: "Photo packs for BeaconHunt" }),
-        el("div", { class: "help", text: "Copy photo packs (one folder or .zip per region, made with BeaconHunt's pack tool) into this folder." }),
+        el("label", { for: "packs-folder", text: "Photo packs for Beacon Hunt" }),
+        el("div", { class: "help", text: "Copy photo packs (one folder or .zip per region, made with Beacon Hunt's pack tool) into this folder." }),
         list,
         (info.problems || []).length ? el("ul", { class: "problems" }, info.problems.map(function (p) { return el("li", { text: p }); })) : null,
         folder
@@ -1502,7 +1502,7 @@
       }
     }, [
       el("div", { class: "field" }, [
-        el("label", { for: "wiki-pick", text: "Wikipedia file for Wiki BLAZE" }),
+        el("label", { for: "wiki-pick", text: "Wikipedia file for Wiki Blaze" }),
         el("div", { class: "help", text: data.zim_files.length
           ? "These .zim files are on this device. Use an English Wikipedia file, ideally one that includes the Wikipedia for Schools articles."
           : "No .zim files were found in /library/zims/content. Type the path of a Wikipedia .zim file." }),

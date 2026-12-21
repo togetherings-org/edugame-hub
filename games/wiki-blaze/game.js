@@ -1,4 +1,4 @@
-/* Wiki BLAZE (Browsing Links A-to-Z Exploration).
+/* Wiki Blaze (Browsing Links A-to-Z Exploration).
  *
  * The Edugame Hub server does the real work: it reads the articles from the
  * device's Wikipedia file, checks every link, keeps the learner's chain of
@@ -206,7 +206,7 @@
   KG.ready().then(function (info) {
     S.info = info;
     if (info.preview) {
-      $("intro-rule").textContent = "Wiki BLAZE needs Edugame Hub to play, because the server reads Wikipedia and checks every link.";
+      $("intro-rule").textContent = "Wiki Blaze needs Edugame Hub to play, because the server reads Wikipedia and checks every link.";
       $("btn-start").disabled = true;
       return;
     }

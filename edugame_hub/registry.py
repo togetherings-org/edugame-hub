@@ -82,8 +82,8 @@ def local_game_dirs():
 #
 # Large data a game needs from the device, by name:
 # * "wikipedia": the path of a Wikipedia .zim file (or, for testing, a folder of
-#   .html articles), for Wiki BLAZE
-# * "photo-packs": a folder of photo packs (see photos.py), for BeaconHunt. If
+#   .html articles), for Wiki Blaze
+# * "photo-packs": a folder of photo packs (see photos.py), for Beacon Hunt. If
 #   it isn't set, <KOLIBRI_HOME>/edugame_hub/photo-packs is used.
 # Administrators choose them on the Setup page, which writes data_sources.json;
 # EDUGAME_HUB_DATA_<NAME> variables also work.

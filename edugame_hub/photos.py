@@ -1,6 +1,6 @@
 """
 Photo packs: street photos with their locations, for games that use the
-"photo-guess" service (BeaconHunt). No Django imports.
+"photo-guess" service (Beacon Hunt). No Django imports.
 
 A photo pack is a folder or a .zip in the photo-packs folder on the device
 (by default ``<KOLIBRI_HOME>/edugame_hub/photo-packs``; an administrator can
@@ -20,7 +20,7 @@ choose another on the Setup page). One pack per region, for example
     LICENSE.txt    the photos' license
     CREDITS.txt    who took each photo
 
-Packs are made with BeaconHunt's pack tool (github.com/togetherings-org/beacon-hunt).
+Packs are made with Beacon Hunt's pack tool (github.com/togetherings-org/beacon-hunt).
 The places (with their locations) never reach the browser: the server picks
 them and sends only the photos, with any GPS data inside the files removed.
 """

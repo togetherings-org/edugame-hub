@@ -1,4 +1,4 @@
-# Wiki BLAZE
+# Wiki Blaze
 
 **Browsing Links A-to-Z Exploration.** Learners start on one Wikipedia article and try to reach a
 goal article by clicking links, using as few links as they can. It runs fully offline, using a
@@ -10,7 +10,7 @@ Kiwix).
 1. **Install the game.** On the games page, open **Setup**, choose `org.togetherings.wiki-blaze-<version>.zip`
    (attached to each [release](https://github.com/togetherings-org/edugame-hub/releases)) and click
    **Install**.
-2. **Choose the Wikipedia file.** Still on Setup, under *Wikipedia file for Wiki BLAZE*, pick the
+2. **Choose the Wikipedia file.** Still on Setup, under *Wikipedia file for Wiki Blaze*, pick the
    `.zim` file. Files in `/library/zims/content` (where IIAB keeps them) are listed; choose
    *Another file* to type any other path. Use an English Wikipedia file. The default article list
    (below) works best with a file that has the Wikipedia for Schools articles, such as a full
@@ -58,7 +58,7 @@ browser's developer tools.
 
 ## Challenges (coaches)
 
-On the games page, click **Challenges** on the Wiki BLAZE card, then **New challenge**:
+On the games page, click **Challenges** on the Wiki Blaze card, then **New challenge**:
 
 - **Name, class, when it opens and closes**, which attempt counts and a time limit, as for any
   game. A challenge can open now, when you press **Open**, or at a set time, and close when you
@@ -108,7 +108,7 @@ usable links.
 
 ## For game makers: the `wikipedia-race` service
 
-Wiki BLAZE is a Server Game: its manifest asks for a server feature:
+Wiki Blaze is a Server Game: its manifest asks for a server feature:
 
 ```json
 "service": "wikipedia-race",

@@ -60,7 +60,7 @@ class Challenge(models.Model):
     closes_at = models.DateTimeField(null=True, blank=True)
     created_by_id = models.CharField(max_length=32, blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
-    best_json = models.TextField(default="{}")  # Wiki BLAZE: the shortest route, worked out in the background
+    best_json = models.TextField(default="{}")  # Wiki Blaze: the shortest route, worked out in the background
 
     class Meta:
         indexes = [models.Index(fields=["facility_id", "game_key"], name="hub_challenge_game")]
@@ -91,7 +91,7 @@ class Attempt(models.Model):
     seconds = models.FloatField(null=True, blank=True)
     score = models.FloatField(null=True, blank=True)
     public_json = models.TextField(default="{}")
-    state_json = models.TextField(default="{}")  # kept by the server (e.g. a Wiki BLAZE chain)
+    state_json = models.TextField(default="{}")  # kept by the server (e.g. a Wiki Blaze chain)
     events_json = models.TextField(default="[]")  # every move, for coaches
     detail_json = models.TextField(default="{}")
     values_json = models.TextField(default="{}")  # every score the game reported, by field (see scoring.py)
@@ -124,7 +124,7 @@ class PlayerState(models.Model):
 
 
 class ArticleList(models.Model):
-    """A coach's list of Wikipedia articles for Wiki BLAZE challenges (one title per line)."""
+    """A coach's list of Wikipedia articles for Wiki Blaze challenges (one title per line)."""
 
     id = models.AutoField(primary_key=True)
     facility_id = models.CharField(max_length=32)

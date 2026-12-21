@@ -7,7 +7,7 @@ There are three kinds of game, all zipped HTML5 apps with a
 
 * Saved Games keep each learner's progress.
 * Scored Games also report scores for scoreboards (see scoring.py).
-* Server Games need this plugin's server to play (Wiki BLAZE, BeaconHunt).
+* Server Games need this plugin's server to play (Wiki Blaze, Beacon Hunt).
 
 Saved and Scored Games are made with Edugame Kit
 (github.com/togetherings-org/edugame-kit) and added to Kolibri through Kolibri

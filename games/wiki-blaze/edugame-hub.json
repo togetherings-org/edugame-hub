@@ -3,7 +3,7 @@
   "type": "server",
   "id": "org.togetherings.wiki-blaze",
   "version": "0.2.0",
-  "title": "Wiki BLAZE",
+  "title": "Wiki Blaze",
   "description": "Browsing Links A-to-Z Exploration: get from one Wikipedia article to another by following links, in as few links as you can.",
   "entry": "index.html",
   "language": "en",

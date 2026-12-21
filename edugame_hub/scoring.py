@@ -51,7 +51,7 @@ in SCORM ``cmi.suspend_data``:
 * Left out: the Edugame Kit way. Each board is a key holding a list of the
   fields' values in ``fields`` order; keys starting with "_" are never boards.
 * ``{"in": "scorm", "only_if": {"from": "done", "equals": 1}}``: a game's own
-  way (Lessons In Typing, Studies In Geography). Each field says ``from``.
+  way (Lit Typing, Singe Maps). Each field says ``from``.
 """
 import re
 

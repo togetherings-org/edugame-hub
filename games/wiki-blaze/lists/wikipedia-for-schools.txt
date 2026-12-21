@@ -3,7 +3,7 @@
 # and without lines that weren't articles (0, 1, ERROR, and three category pages and a template). Each
 # title is the article's own title (not a redirect), once per article, and articles Wikipedia deleted are out. Also
 # the article list for building a Wikipedia for Schools ZIM with mwoffliner (docs/WIKI_BLAZE.md).
-# Wiki BLAZE's default list: learners can only visit these articles, and random
+# Wiki Blaze's default list: learners can only visit these articles, and random
 # start and goal pairs are picked from them. One title per line, as in Wikipedia
 # addresses (spaces may be written as _). Lines starting with # are ignored.
 Abacus

@@ -7,8 +7,8 @@ Every game is a zip file with a ``edugame-hub.json`` at its root. The
 
 * ``"saved"``: Saved Games keep each learner's progress, and nothing more.
 * ``"scored"``: Scored Games also report scores, for scoreboards (see scoring.py).
-* ``"server"``: Server Games need this plugin's server to play (Wiki BLAZE,
-  BeaconHunt): the server runs the rules, so they can't work offline or
+* ``"server"``: Server Games need this plugin's server to play (Wiki Blaze,
+  Beacon Hunt): the server runs the rules, so they can't work offline or
   anywhere else. They use one of the plugin's services.
 
 Saved and Scored Games are made with Edugame Kit (github.com/togetherings-org/edugame-kit)
@@ -163,7 +163,7 @@ class Manifest(object):
 
     @property
     def free_play_scoreboard(self):
-        """False for games whose free-play rounds can't be compared (like random Wiki BLAZE pairs)."""
+        """False for games whose free-play rounds can't be compared (like random Wiki Blaze pairs)."""
         return self.has_scores and self.scoring.get("free_play_scoreboard", True)
 
     def platform_settings_schema(self, in_channel=False):

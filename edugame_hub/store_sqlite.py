@@ -186,7 +186,7 @@ class SQLiteStore(Store):
                 c.best = best
                 self.challenge_save(c)
 
-    # ------------------------------------------------------------ Wiki BLAZE article lists
+    # ------------------------------------------------------------ Wiki Blaze article lists
 
     def article_lists(self, facility_id):
         found = [self._record(i, d) for i, d in self._rows("SELECT id, data FROM article_lists WHERE facility_id=?", (facility_id,))]

@@ -3,7 +3,7 @@
   "type": "scored",
   "id": "org.togetherings.singe",
   "version": "0.24.0",
-  "title": "Studies In Geography",
+  "title": "Singe Maps",
   "description": "Find regions, capitals and flags on maps.",
   "color": "#2d5d8a",
   "scoring": {

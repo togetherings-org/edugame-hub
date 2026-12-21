@@ -7,7 +7,7 @@
  │   edugame-hub.json      │            │ registry.py   finds games                   │
  │   index.html, game.js    │            │ service.py    free play, challenges, scores │
  └──────────────────────────┘            │ wiki.py       reads the Wikipedia ZIM       │
- Kolibri channel (HTML5 apps)            │ wikirace.py   Wiki BLAZE rules              │
+ Kolibri channel (HTML5 apps)            │ wikirace.py   Wiki Blaze rules              │
  ┌──────────────────────────┐   import   │ channel.py    scoreboards for channel games │
  │ lit-lesson-1.zip         │ ─────────▶ │ views.py      page, JSON API, game files    │
  │   edugame-hub.json      │            │ models.py     results in Kolibri's database │
@@ -62,10 +62,10 @@ games page and for saved data in channels alike. Attempts keep every value the g
 - **The games page is trusted.** It's part of the plugin. It receives requests from the game
   through `postMessage`, accepts them only from its own iframe, and makes the API calls itself.
   Games can only do what the message API offers.
-- **Scores come from the game**, except in Wiki BLAZE. The server refuses scores outside the
+- **Scores come from the game**, except in Wiki Blaze. The server refuses scores outside the
   manifest's `min` and `max`, measures time itself and keeps every move for coaches. A learner
   with developer tools could still report a made-up score; these are learning games, not tests.
-- **Wiki BLAZE is checked by the server.** Every article comes from the server, which checks each
+- **Wiki Blaze is checked by the server.** Every article comes from the server, which checks each
   link, keeps the chain and works out the score (`wikirace.py`).
 - **Only device administrators install games.** Uploads are written to a temporary file in
   pieces, checked (manifest, start page, size limit) and only then moved into the games folder.
@@ -79,10 +79,10 @@ don't depend on Kolibri's internal migration history.
 
 | Table | What it holds |
 |---|---|
-| `Attempt` | One play: game, learner, challenge (empty for free play), attempt number, status (started, finished, abandoned, expired), server times, score, the server's state (a Wiki BLAZE chain), every move, and the result details. Coach resets mark attempts *voided* rather than deleting them. |
-| `Challenge` | A game set up for one class: name, settings, which attempt counts, time limit, whether a coach opened or closed it with the buttons (these win over times, since a Pi's clock can be wrong), optional open and close times, and (Wiki BLAZE) the shortest route. |
+| `Attempt` | One play: game, learner, challenge (empty for free play), attempt number, status (started, finished, abandoned, expired), server times, score, the server's state (a Wiki Blaze chain), every move, and the result details. Coach resets mark attempts *voided* rather than deleting them. |
+| `Challenge` | A game set up for one class: name, settings, which attempt counts, time limit, whether a coach opened or closed it with the buttons (these win over times, since a Pi's clock can be wrong), optional open and close times, and (Wiki Blaze) the shortest route. |
 | `GameSettings` | Free-play settings per game per facility: platform rules and the game's own options. |
-| `ArticleList` | A coach's list of Wikipedia articles for Wiki BLAZE, per facility. |
+| `ArticleList` | A coach's list of Wikipedia articles for Wiki Blaze, per facility. |
 | `PlayerState` | Up to 64 KB of saved data per game per learner. |
 | `Room` | A Smoke Signals game: its code, host, players, settings, which step it's on and when that step's time runs out. A version number stops two players' changes overwriting each other. Deleted (with its entries) 7 days after its last change. |
 | `RoomEntry` | One prompt, drawing or guess in a room, for one chain and step (only one each). |
@@ -114,7 +114,7 @@ Each game is checked against this device: plugin version (`requires_platform`), 
 (the Wikipedia file), start page present. Problems are shown instead of a broken game. Files that
 look like games but can't be used get an `x-` key and show on the Setup page.
 
-## Wiki BLAZE
+## Wiki Blaze
 
 `wiki.py` reads a Wikipedia ZIM with libzim (or, for tests, a folder like `examples/tiny-wiki`):
 it follows redirects, cleans articles (removes scripts, styles and forms; turns links to allowed

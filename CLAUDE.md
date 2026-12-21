@@ -31,12 +31,12 @@
   `ranking.py` (ranking for attempts and channel saves). The kit writes this spec and saves boards as
   lists in field order, "_" keys for its own save: change both repos together.
 - Never send scores to Kolibri itself (SCORM score.raw is read as completion); games set `passed`.
-- Games we keep working: LIT, SINGE (channels, their own save formats; examples/channel-games),
-  Sparkle (games page, scoring short form, counts "best" on a running total), BeaconHunt, Wiki
-  BLAZE and Smoke Signals (Server Games). BoBo Na Mi will be a Saved Game.
+- Games we keep working: Lit Typing, Singe Maps (channels, their own save formats; examples/channel-games),
+  Sparkle (games page, scoring short form, counts "best" on a running total), Beacon Hunt, Wiki
+  Blaze and Smoke Signals (Server Games). Bobo na Mi will be a Saved Game.
 - A Server Game's page lives here (`games/<game>/`) when it shares only its service with the
-  plugin (Wiki BLAZE, Smoke Signals); it gets its own repository when it has its own tools,
-  content or licensing (BeaconHunt).
+  plugin (Wiki Blaze, Smoke Signals); it gets its own repository when it has its own tools,
+  content or licensing (Beacon Hunt).
 - Writing style for anything users see: plain words, sentence case, active voice.
-- BeaconHunt (github.com/togetherings-org/beacon-hunt) uses the photo-guess service; the photo-pack
+- Beacon Hunt (github.com/togetherings-org/beacon-hunt) uses the photo-guess service; the photo-pack
   format in docs/PHOTO_PACKS.md is shared with its pack tool, so change both together.

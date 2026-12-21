@@ -14,8 +14,8 @@ on the Edugame Hub scoreboards, in Moodle and other learning systems, RACHEL, Su
 Kiwix, and adds the right `edugame-hub.json` for you. See [CHANNEL_GAMES.md](CHANNEL_GAMES.md).
 
 **This page is about Server Games:** games that need the plugin's server, so they can't go through
-Studio. Wiki BLAZE uses the `wikipedia-race` service ([WIKI_BLAZE.md](WIKI_BLAZE.md)),
-BeaconHunt uses `photo-guess` ([PHOTO_PACKS.md](PHOTO_PACKS.md)) and Smoke Signals uses
+Studio. Wiki Blaze uses the `wikipedia-race` service ([WIKI_BLAZE.md](WIKI_BLAZE.md)),
+Beacon Hunt uses `photo-guess` ([PHOTO_PACKS.md](PHOTO_PACKS.md)) and Smoke Signals uses
 `smoke-signals` ([SMOKE_SIGNALS.md](SMOKE_SIGNALS.md)). The server keeps what the learner
 mustn't see, like the answers, works out the score, or brings several players together. A device administrator installs them on
 the games page. (The games page can install the other kinds too, which is handy for trying a game,

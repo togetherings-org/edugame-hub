@@ -1,6 +1,6 @@
 """
 Build a small Wikipedia-style ZIM file from examples/tiny-wiki, for testing
-Wiki BLAZE with real ZIM reading (libzim). Used by tests/test_zim.py and the
+Wiki Blaze with real ZIM reading (libzim). Used by tests/test_zim.py and the
 real-Kolibri test in CI.
 
     python -m tests.make_test_zim OUTPUT.zim
@@ -56,7 +56,7 @@ def build(output):
             c.add_illustration(48, _png48())  # libzim up to 3.7
         except TypeError:
             # Newer libzim changed this call. The icon only matters to Kiwix,
-            # not to Wiki BLAZE, so a test file can do without it.
+            # not to Wiki Blaze, so a test file can do without it.
             pass
         for name, value in {"Name": "test_wiki_en", "Title": "Tiny wiki", "Description": "A tiny wiki for tests",
                             "Language": "eng", "Creator": "Edugame Hub", "Publisher": "Edugame Hub",

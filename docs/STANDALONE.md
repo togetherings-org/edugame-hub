@@ -55,7 +55,7 @@ edugame-hub set-password [--data DIR]
   private), `admin.json` (the password, hashed), `games/` (games installed on the Setup page) and
   `data-sources.json`. Back up this folder to keep everyone's results.
 - `GAME_FOLDERS`: extra folders of games, for game makers trying their games.
-- `--wikipedia` and `--photos`: the Wikipedia file for Wiki BLAZE and BeaconHunt's photo packs.
+- `--wikipedia` and `--photos`: the Wikipedia file for Wiki Blaze and Beacon Hunt's photo packs.
   Both can also be chosen on the Setup page.
 - `--host 127.0.0.1` keeps it to this computer.
 
