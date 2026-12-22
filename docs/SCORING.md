@@ -124,8 +124,8 @@ them from there. `saved_data` says how:
   entries that don't match, for example `{"from": "done", "equals": 1}` for lessons not passed yet.
 
 See [CHANNEL_GAMES.md](CHANNEL_GAMES.md) for the rest, and
-[examples/channel-games](../examples/channel-games) for Lessons In Typing (accuracy then speed,
-a board for each lesson) and Studies In Geography (accuracy then time, a board for each map and
+[examples/channel-games](../examples/channel-games) for Lit Typing (accuracy then speed,
+a board for each lesson) and Singe Maps (accuracy then time, a board for each map and
 mode).
 
 Don't send scores to Kolibri itself (`cmi.core.score.raw`): Kolibri reads a SCORM score as how

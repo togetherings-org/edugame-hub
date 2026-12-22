@@ -1,4 +1,4 @@
-"""Photo packs and the photo-guess rules (BeaconHunt), with a small generated test pack."""
+"""Photo packs and the photo-guess rules (Beacon Hunt), with a small generated test pack."""
 import os
 
 import pytest

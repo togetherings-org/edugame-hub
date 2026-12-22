@@ -6,14 +6,14 @@ both together.
 
     edugame-hub-preview path/to/games-folder [--port 8765]
         [--wikipedia examples/tiny-wiki]            (or a Wikipedia .zim file)
-        [--photos path/to/photo-packs]              (photo packs for BeaconHunt)
+        [--photos path/to/photo-packs]              (photo packs for Beacon Hunt)
         [--channel examples/channel-games/preview.json]
 
 Then open http://127.0.0.1:8765/ and switch between pretend learners, a coach
 and an administrator with the bar at the bottom of the page.
 
 * Game folders (or .zip files) in the folders you name are installed games (any type).
-* ``--wikipedia`` chooses the Wikipedia data for Wiki BLAZE.
+* ``--wikipedia`` chooses the Wikipedia data for Wiki Blaze.
 * ``--channel`` adds Scored Games in channels, with pretend saved data, as if learners
   had played them in Learn.
 """
@@ -118,9 +118,9 @@ def main(argv=None):
     parser.add_argument("folders", nargs="*", help="Folders containing games (game folders or .zip files).")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument("--wikipedia", help="A Wikipedia .zim file (or a folder like examples/tiny-wiki) for Wiki BLAZE.")
+    parser.add_argument("--wikipedia", help="A Wikipedia .zim file (or a folder like examples/tiny-wiki) for Wiki Blaze.")
     parser.add_argument("--channel", help="JSON file with channel game resources and pretend saved data.")
-    parser.add_argument("--photos", help="A folder of photo packs for BeaconHunt.")
+    parser.add_argument("--photos", help="A folder of photo packs for Beacon Hunt.")
     args = parser.parse_args(argv)
     if args.folders:
         os.environ["EDUGAME_HUB_PATH"] = os.pathsep.join(os.path.abspath(f) for f in args.folders)

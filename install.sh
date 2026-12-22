@@ -200,7 +200,7 @@ trap rollback ERR
 "$PY" -m pip install --upgrade "${PIP_FLAGS[@]}" "${SPEC[@]}"
 NEW="$("$PY" -m pip show "$PACKAGE" | sed -n 's/^Version: //p')"
 
-# libzim lets Wiki BLAZE read Wikipedia .zim files. The other games work
+# libzim lets Wiki Blaze read Wikipedia .zim files. The other games work
 # without it, so a failure here only gives a warning.
 if [ -n "$BUNDLE" ]; then
   LIBZIM_SPEC=(--no-index --find-links "$BUNDLE/wheels" "libzim>=3.1")
@@ -208,7 +208,7 @@ else
   LIBZIM_SPEC=("libzim>=3.1")
 fi
 "$PY" -m pip install "${PIP_FLAGS[@]}" "${LIBZIM_SPEC[@]}" >/dev/null 2>&1 \
-  || warn "Couldn't install libzim, which Wiki BLAZE needs to read Wikipedia. The other games work without it."
+  || warn "Couldn't install libzim, which Wiki Blaze needs to read Wikipedia. The other games work without it."
 
 say "Enabling the plugin and updating the database"
 run_kolibri plugin enable "$PLUGIN"

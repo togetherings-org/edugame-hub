@@ -10,7 +10,7 @@ and installing games. Everything is kept in one data folder:
     <data>/games/            games installed on the Setup page
     <data>/data-sources.json the Wikipedia file and photo packs chosen on the Setup page
 
-Only the Python standard library is needed (libzim too, for Wiki BLAZE).
+Only the Python standard library is needed (libzim too, for Wiki Blaze).
 """
 import argparse
 import getpass
@@ -397,8 +397,8 @@ def main(argv=None):
     p.add_argument("--data", default=DEFAULT_DATA, help="where results and installed games are kept (default: %(default)s)")
     p.add_argument("--port", type=int, default=8080)
     p.add_argument("--host", default="0.0.0.0", help="address to listen on (default: every network)")
-    p.add_argument("--wikipedia", help="a Wikipedia .zim file for Wiki BLAZE (can also be chosen on the Setup page)")
-    p.add_argument("--photos", help="a folder of photo packs for BeaconHunt")
+    p.add_argument("--wikipedia", help="a Wikipedia .zim file for Wiki Blaze (can also be chosen on the Setup page)")
+    p.add_argument("--photos", help="a folder of photo packs for Beacon Hunt")
     p.set_defaults(func=serve)
     p = sub.add_parser("set-password", help="set or change the administrator password")
     p.add_argument("--data", default=DEFAULT_DATA)

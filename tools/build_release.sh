@@ -2,8 +2,8 @@
 # Build everything for a release into dist/:
 #   edugame_hub-<v>-py3-none-any.whl      the plugin
 #   edugame_hub-<v>.tar.gz                source
-#   games/*.zip                              the sample games and Wiki BLAZE, to install on the Setup page
-#   edugame-hub-kolibri-<v>.tar.gz         the Kolibri plugin + libzim wheels (for Wiki BLAZE) for Raspberry Pi and PCs + install.sh
+#   games/*.zip                              the sample games and Wiki Blaze, to install on the Setup page
+#   edugame-hub-kolibri-<v>.tar.gz         the Kolibri plugin + libzim wheels (for Wiki Blaze) for Raspberry Pi and PCs + install.sh
 #   edugame-hub-standalone-<v>.tar.gz     the same wheels, to run without Kolibri, + an installer
 #   SHA256SUMS
 set -euo pipefail
@@ -40,7 +40,7 @@ Edugame Hub $VERSION for Kolibri - offline installer
    It finds Kolibri, installs or updates the plugin from the wheels/ folder,
    updates the database, and restarts Kolibri.
 
-3. The games/ folder has the sample games and Wiki BLAZE. Install them on
+3. The games/ folder has the sample games and Wiki Blaze. Install them on
    the games page: open Games in Kolibri's menu, then Setup, and choose a
    .zip file. (Or copy the .zip files into Kolibri's games folder, shown at
    the end of the install.)

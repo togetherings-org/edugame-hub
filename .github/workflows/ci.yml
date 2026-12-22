@@ -81,7 +81,7 @@ jobs:
           --superusername admin --superuserpassword admin123 --language_id en --noinput
       - name: Setup check
         run: tools/ci_run.sh "Setup check" kolibri manage edugame_hub_check
-      - name: Make a small Wikipedia file for Wiki BLAZE
+      - name: Make a small Wikipedia file for Wiki Blaze
         run: python -m tests.make_test_zim "$RUNNER_TEMP/tiny-wiki.zim"
       - name: Integration test
         env:
@@ -148,7 +148,7 @@ jobs:
         run: |
           for i in $(seq 1 90); do curl -fsS -o /dev/null http://127.0.0.1:8009/kolibri/ && break; sleep 2; done
           curl -fsSL http://127.0.0.1:8009/kolibri/en/edugame_hub/ | grep -q "assets/app.js"
-      - name: libzim was installed for Wiki BLAZE
+      - name: libzim was installed for Wiki Blaze
         run: |
           sudo -u kolibri env KOLIBRI_HOME=/library/kolibri kolibri manage edugame_hub_check > check.txt
           cat check.txt

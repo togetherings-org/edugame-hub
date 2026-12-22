@@ -11,7 +11,7 @@ nothing from the plugin. No Django or Kolibri imports.
 
 Words used here:
 
-* game: the umbrella, for example "Lessons In Typing". One manifest id.
+* game: the umbrella, for example "Lit Typing". One manifest id.
 * resource: one HTML5 app in a channel (one Kolibri content item). A game can
   have many, and they can be in different lessons and channels.
 * board: one scored thing inside the saved data, for example a typing lesson

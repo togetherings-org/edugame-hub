@@ -1,4 +1,4 @@
-"""Reading Wikipedia and the Wiki BLAZE rules, using the tiny wiki in examples/ (no libzim needed)."""
+"""Reading Wikipedia and the Wiki Blaze rules, using the tiny wiki in examples/ (no libzim needed)."""
 import os
 
 import pytest
@@ -14,7 +14,7 @@ CLASS_A = "e" * 32
 
 @pytest.fixture
 def blaze():
-    """Wiki BLAZE with the tiny wiki as its Wikipedia file."""
+    """Wiki Blaze with the tiny wiki as its Wikipedia file."""
     os.environ["EDUGAME_HUB_DATA_WIKIPEDIA"] = TINY
     try:
         game = folder_game("wiki-blaze")

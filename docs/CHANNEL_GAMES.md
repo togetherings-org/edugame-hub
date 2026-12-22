@@ -35,7 +35,7 @@ to read scores out of its saved data. HTML5 apps without this file are left alon
 
 Words used on this page:
 
-- **Game**: the umbrella, for example "Lessons In Typing". Every resource whose manifest has the
+- **Game**: the umbrella, for example "Lit Typing". Every resource whose manifest has the
   same `id` belongs to the same game, even across lessons and channels.
 - **Resource**: one HTML5 app (one zip) in a channel.
 - **Board**: one scored thing in the saved data, for example one typing lesson, or one map played
@@ -96,7 +96,7 @@ Add `"saved_data": {"in": "scorm"}` to `scoring`, and give each field a `from`: 
 objects (`"acc"`), or a position for lists (`0` is the first). `only_if` skips entries that
 don't match.
 
-Lessons In Typing: one lesson per resource, accuracy then speed, and only passed lessons count:
+Lit Typing: one lesson per resource, accuracy then speed, and only passed lessons count:
 
 ```json
 {
@@ -104,7 +104,7 @@ Lessons In Typing: one lesson per resource, accuracy then speed, and only passed
   "type": "scored",
   "id": "org.togetherings.lit",
   "version": "0.21.0",
-  "title": "Lessons In Typing",
+  "title": "Lit Typing",
   "description": "Typing lessons. Each lesson teaches a few new keys.",
   "color": "#2f6f5e",
   "scoring": {
@@ -148,7 +148,7 @@ Lessons In Typing: one lesson per resource, accuracy then speed, and only passed
 }
 ```
 
-Studies In Geography: several maps and modes per resource, values in a list, accuracy then time:
+Singe Maps: several maps and modes per resource, values in a list, accuracy then time:
 
 ```json
 {
@@ -156,7 +156,7 @@ Studies In Geography: several maps and modes per resource, values in a list, acc
   "type": "scored",
   "id": "org.togetherings.singe",
   "version": "0.24.0",
-  "title": "Studies In Geography",
+  "title": "Singe Maps",
   "description": "Find regions, capitals and flags on maps.",
   "color": "#2d5d8a",
   "scoring": {

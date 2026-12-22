@@ -36,9 +36,9 @@ class Command(BaseCommand):
         try:
             import libzim  # noqa: F401
 
-            out("libzim: installed (Wiki BLAZE can read Wikipedia .zim files)")
+            out("libzim: installed (Wiki Blaze can read Wikipedia .zim files)")
         except ImportError:
-            out("libzim: not installed (Wiki BLAZE needs it to read Wikipedia .zim files)")
+            out("libzim: not installed (Wiki Blaze needs it to read Wikipedia .zim files)")
         sources = registry.data_sources()
         out("Data sources (%s):" % registry.data_sources_file())
         for name, path in sorted(sources.items()):

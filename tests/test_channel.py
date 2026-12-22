@@ -251,7 +251,7 @@ def test_resources_group_into_one_game_per_id_using_the_newest_manifest():
     copy = resource("singe", "5" * 32, "World (copy in another channel)")
     games = channel.group_resources([older, new, copy, resource("lit", "1" * 32, "Lesson 1")])
     singe = [g for g in games if g.manifest.id == "org.togetherings.singe"][0]
-    assert singe.key == "c-org.togetherings.singe" and singe.title == "Studies In Geography"
+    assert singe.key == "c-org.togetherings.singe" and singe.title == "Singe Maps"
     assert sorted(singe.content_ids) == ["5" * 32, "6" * 32]
     assert channel.board_name(singe.spec, "mars_flags") == "Mars: flags"
     assert len(games) == 2

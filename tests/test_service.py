@@ -37,7 +37,7 @@ def test_sample_games_are_valid_and_playable():
     for name in ("number-hunt", "memory-match"):
         game = folder_game(name)
         assert game.playable, game.problems
-    # Wiki BLAZE needs a Wikipedia file first.
+    # Wiki Blaze needs a Wikipedia file first.
     blaze = folder_game("wiki-blaze")
     assert not blaze.playable and "'wikipedia' data source" in " ".join(blaze.problems)
 

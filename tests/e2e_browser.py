@@ -266,7 +266,7 @@ def main():
             )
             assert sandbox == "blocked", sandbox
 
-            # Coach makes a Wiki BLAZE challenge for Class A: Cat to Moon
+            # Coach makes a Wiki Blaze challenge for Class A: Cat to Moon
             page.goto(base + "?as=coach#/challenges/" + BLAZE + "/new")
             page.locator("#c-title").fill("Cat to Moon")
             page.select_option("#f-g-list", label="Every article in the Wikipedia file")
@@ -291,7 +291,7 @@ def main():
 
             # Amina plays the challenge from her game card
             page.goto(base + "?as=amina#/")
-            card = page.locator(".game", has_text="Wiki BLAZE")
+            card = page.locator(".game", has_text="Wiki Blaze")
             card.locator(".challenge a:has-text('Play')").click()
             frame = page.frame_locator("iframe.game-frame")
             frame.locator("#intro-pair:not([hidden])").wait_for()
@@ -324,7 +324,7 @@ def main():
 
             # Challenge scoreboard and the coach's view of every step
             page.goto(base + "#/")
-            page.locator(".game", has_text="Wiki BLAZE").locator(".challenge a:has-text('Scoreboard')").click()
+            page.locator(".game", has_text="Wiki Blaze").locator(".challenge a:has-text('Scoreboard')").click()
             page.locator("table tbody tr").first.wait_for()
             assert "5 links" in page.locator("table").inner_text()
             page.goto(base + "?as=coach#/challenges/" + BLAZE)
@@ -394,7 +394,7 @@ def main():
 
             # Scored Games in Learn: scoreboards read from (pretend) saved data in Learn
             page.goto(base + "?as=amina#/")
-            card = page.locator(".game", has_text="Studies In Geography")
+            card = page.locator(".game", has_text="Singe Maps")
             assert "scores on 3 maps" in card.inner_text(), card.inner_text()
             card.locator("text=Scoreboard").click()
             page.locator(".scores").wait_for()

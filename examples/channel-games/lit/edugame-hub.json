@@ -3,7 +3,7 @@
   "type": "scored",
   "id": "org.togetherings.lit",
   "version": "0.21.0",
-  "title": "Lessons In Typing",
+  "title": "Lit Typing",
   "description": "Typing lessons. Each lesson teaches a few new keys.",
   "color": "#2f6f5e",
   "scoring": {

@@ -2,6 +2,7 @@
 
 ## 0.3.1
 
+- **New names** (togetherings-org/plans#19): Wiki BLAZE is now Wiki Blaze (its tagline still says what the name stood for, Browsing Links A-to-Z Exploration), and the docs, Setup page and examples say Beacon Hunt, Lit Typing, Singe Maps, and Bobo na Mi. Ids, folders, saves, and scoreboards don't change.
 - Wiki BLAZE's icon draws its A and Z as shapes, not text, so they look the same on every device (Edugame Kit's docs/ICONS.md).
 - The repositories moved to the `togetherings-org` organization: the installer (`install.sh`), the release
   notes, the Pages site, the docs and the package's links now use `github.com/togetherings-org/...`, and site links

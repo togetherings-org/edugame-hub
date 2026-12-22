@@ -181,7 +181,7 @@ def test_scoreboard_visibility():
     assert [r["name"] for r in rows] == ["Amina Learner", "Ben Ochieng"]  # own row always shown
 
 
-# Like Lessons In Typing: accuracy first, then speed, both higher is better, no time.
+# Like Lit Typing: accuracy first, then speed, both higher is better, no time.
 TYPING = spec({
     "fields": [
         {"key": "acc", "label": "Accuracy", "unit": "%", "order": "desc", "total": "average"},

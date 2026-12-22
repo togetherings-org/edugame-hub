@@ -21,7 +21,7 @@ Kolibri.
   - *Saved Games* keep each learner's progress.
   - *Scored Games* also keep scores: one score, or several (like accuracy and speed), with a
     scoreboard for each level or lesson and one for the whole game.
-  - *Server Games*, like Wiki BLAZE, BeaconHunt, and Smoke Signals, need the hub's server to run their rules.
+  - *Server Games*, like Wiki Blaze, Beacon Hunt, and Smoke Signals, need the hub's server to run their rules.
 - **Saved and Scored Games are added through Kolibri Studio**, as ordinary HTML5 apps in a
   channel. Learners open them from Learn (also offline in the Kolibri app), coaches assign them
   in lessons, and the games page shows Scored Games' scoreboards from the scores they save. Make
@@ -39,23 +39,23 @@ Kolibri.
 
 | Game | Kind | What it is | Where to get it |
 |---|---|---|---|
-| **Wiki BLAZE** (Browsing Links A-to-Z Exploration) | Server Game | Race from one Wikipedia article to another by following links, using the Wikipedia file already on the device. See [docs/WIKI_BLAZE.md](docs/WIKI_BLAZE.md). | Attached to each [release](https://github.com/togetherings-org/edugame-hub/releases) here |
-| **[BeaconHunt](https://github.com/togetherings-org/beacon-hunt)** | Server Game | Guess where in the world a street photo was taken. | Its releases |
+| **Wiki Blaze** (Browsing Links A-to-Z Exploration) | Server Game | Race from one Wikipedia article to another by following links, using the Wikipedia file already on the device. See [docs/WIKI_BLAZE.md](docs/WIKI_BLAZE.md). | Attached to each [release](https://github.com/togetherings-org/edugame-hub/releases) here |
+| **[Beacon Hunt](https://github.com/togetherings-org/beacon-hunt)** | Server Game | Guess where in the world a street photo was taken. | Its releases |
 | **Smoke Signals** (Sketches Morph Oddly, Kindling Excitement) | Server Game | A drawing and guessing game for a group: write something, the next player draws it, the next guesses the drawing, and so on. See [docs/SMOKE_SIGNALS.md](docs/SMOKE_SIGNALS.md). | Attached to each [release](https://github.com/togetherings-org/edugame-hub/releases) here |
-| **[Lessons In Typing](https://github.com/togetherings-org/lit)** (LIT) | Scored Game | Touch-typing lessons in several languages and keyboard layouts, scored by accuracy and speed. | Its releases, through Kolibri Studio |
+| **[Lit Typing](https://github.com/togetherings-org/lit)** (Lit: Lessons In Typing) | Scored Game | Touch-typing lessons in several languages and keyboard layouts, scored by accuracy and speed. | Its releases, through Kolibri Studio |
 | **[Singe Maps](https://github.com/togetherings-org/singe)** (Singe: Studies in Geography) | Scored Game | Find regions, capitals and flags on maps. | Its releases, through Kolibri Studio |
 | **[Sparkle](https://github.com/togetherings-org/sparkle)** | Scored Game | Guess the hidden word from letter clues: a new word every day, plus practice words. | Its releases |
 | **[Bobo na Mi](https://github.com/togetherings-org/bobo-na-mi)** | Saved Game | Push words to change the rules and solve puzzles. | Coming soon |
 | **[Number Hunt and Memory Match](https://github.com/togetherings-org/edugame-kit/tree/main/examples)** | Scored Games | Small example games. | Edugame Kit |
 
-Wiki BLAZE and Smoke Signals each say what they do so that everyone can play them, and what they don't do yet, in
+Wiki Blaze and Smoke Signals each say what they do so that everyone can play them, and what they don't do yet, in
 `games/wiki-blaze/ACCESSIBILITY.md` and `games/smoke-signals/ACCESSIBILITY.md`.
 
 **[Edugame Kit](https://github.com/togetherings-org/edugame-kit)** is how Saved and Scored Games are
 made: one zip that works in Kolibri channels, the Edugame Hub scoreboards, Moodle and other
 learning systems, RACHEL, Sugarizer and Kiwix.
 
-Example manifests for Lessons In Typing and Studies In Geography, which keep their scores their
+Example manifests for Lit Typing and Singe Maps, which keep their scores their
 own way, are in [examples/channel-games](examples/channel-games).
 
 ## Install
@@ -113,7 +113,7 @@ page, where any game can be installed. See **[docs/STANDALONE.md](docs/STANDALON
   **Install**. Installing a newer version keeps the old one, so you can go back. (Copying the
   zip into `<KOLIBRI_HOME>/edugame_hub/games/` works too; on IIAB that's
   `/library/kolibri/edugame_hub/games/`.) Only device administrators can install games.
-- **Wiki BLAZE** also needs a Wikipedia `.zim` file, and **BeaconHunt** a photo pack: choose them
+- **Wiki Blaze** also needs a Wikipedia `.zim` file, and **Beacon Hunt** a photo pack: choose them
   on the Setup page.
 
 Administrators can see why a game can't be played on the Setup page, or with:
@@ -142,7 +142,7 @@ edugame-hub-pack games/my-game # package as dist/<id>-<version>.zip
 ## How it works
 
 See **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** for the design, including the sandbox, how
-results are stored, how Wiki BLAZE reads Wikipedia, and what's planned next.
+results are stored, how Wiki Blaze reads Wikipedia, and what's planned next.
 
 ## Development
 
@@ -171,7 +171,7 @@ Kolibri, and the installer on an IIAB-like system for every pull request.
 2. On GitHub, go to **Releases > Draft a new release**, type the tag (for example `v0.2.0`),
    choose **Create new tag on publish** with target `main`, give it a title and click
    **Publish release**.
-3. GitHub Actions then runs the tests and attaches the plugin, the offline bundle, the Wiki BLAZE
+3. GitHub Actions then runs the tests and attaches the plugin, the offline bundle, the Wiki Blaze
    and Smoke Signals zips and checksums to the release (a few minutes). If the release notes are empty, they're filled in
    from the changelog.
 

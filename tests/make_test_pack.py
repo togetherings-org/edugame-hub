@@ -1,7 +1,7 @@
 """
 Make a small photo pack for tests: a few places in West Africa with tiny
 coloured pictures (PNG) instead of real photos. The real packs come from
-BeaconHunt's pack tool.
+Beacon Hunt's pack tool.
 
     python -m tests.make_test_pack OUTPUT_FOLDER [--zip]
 """

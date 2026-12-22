@@ -6,7 +6,7 @@ Integration test inside a real Kolibri. Run from the repository folder with:
 Expects the plugin enabled and migrated, the device provisioned (with a super
 admin called "admin"), and EDUGAME_HUB_PATH pointing at the repository's
 games/ folder. EDUGAME_HUB_TEST_WIKI can point at a test Wikipedia ZIM
-(made with: python -m tests.make_test_zim tiny.zim) to test Wiki BLAZE.
+(made with: python -m tests.make_test_zim tiny.zim) to test Wiki Blaze.
 Creates test users in the current Kolibri database, so only use a throwaway one.
 """
 import io
@@ -269,7 +269,7 @@ if admin is not None:
 else:
     check(False, "no super admin called 'admin' to test installing")
 
-# ------------------------------------------------- photo guessing (BeaconHunt)
+# ------------------------------------------------- photo guessing (Beacon Hunt)
 
 if admin is not None:
     import tempfile
@@ -304,7 +304,7 @@ if admin is not None:
     check(status == 200 and result["attempt"]["score"] == reply["total"], "the server added up the points: %s" % reply["total"])
     jpost(a, base + "api/games/%s/remove" % PG)
 
-# ------------------------------------------------------------ Wiki BLAZE
+# ------------------------------------------------------------ Wiki Blaze
 
 wiki_zim = os.environ.get("EDUGAME_HUB_TEST_WIKI")
 if wiki_zim and admin is not None:
@@ -312,11 +312,11 @@ if wiki_zim and admin is not None:
     check(status == 200, "administrator chose the Wikipedia file")
     status, data = jget(learner, base + "api/games")
     blaze = [g for g in data["games"] if g["key"] == BLAZE]
-    check(bool(blaze) and blaze[0]["playable"], "Wiki BLAZE is ready to play: %s" % blaze)
+    check(bool(blaze) and blaze[0]["playable"], "Wiki Blaze is ready to play: %s" % blaze)
     status, made = jpost(c, base + "api/games/%s/challenges" % BLAZE, {
         "title": "Cat to Moon", "class_id": classroom.id, "settings": {"start": "cat", "goal": "Moon", "list": "all"},
     })
-    check(status == 201 and made["start"] == "Cat" and made["goal"] == "Moon", "Wiki BLAZE challenge made: %s" % (made,))
+    check(status == 201 and made["start"] == "Cat" and made["goal"] == "Moon", "Wiki Blaze challenge made: %s" % (made,))
     for _ in range(40):  # the shortest route is worked out in a background thread
         best = Challenge.objects.get(id=made["id"]).best
         if best.get("status"):
@@ -345,7 +345,7 @@ if wiki_zim and admin is not None:
     status, info = jget(c, base + "api/article-lists/%d?game=%s" % (saved["id"], BLAZE))
     check(info.get("found") == 3 and info.get("missing") == ["Mars"], "article list checked against Wikipedia: %s" % info)
 else:
-    print("skip Wiki BLAZE test (EDUGAME_HUB_TEST_WIKI not set)")
+    print("skip Wiki Blaze test (EDUGAME_HUB_TEST_WIKI not set)")
 
 # ------------------------------------------------------------ games in channels
 
@@ -448,6 +448,6 @@ print()
 if FAILURES:
     print("%d check(s) failed" % len(FAILURES))
     sys.exit(1)
-tested = "with Wiki BLAZE" if os.environ.get("EDUGAME_HUB_TEST_WIKI") else "WITHOUT Wiki BLAZE"
+tested = "with Wiki Blaze" if os.environ.get("EDUGAME_HUB_TEST_WIKI") else "WITHOUT Wiki Blaze"
 print("::notice title=Integration test::SMOKE OK %s" % tested)
 print("SMOKE OK")

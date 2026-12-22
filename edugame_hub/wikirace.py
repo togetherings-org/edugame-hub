@@ -1,5 +1,5 @@
 """
-The rules of a Wikipedia race (Wiki BLAZE: Browsing Links A-to-Z Exploration),
+The rules of a Wikipedia race (Wiki Blaze: Browsing Links A-to-Z Exploration),
 run on the server so results can't be faked. No Django imports.
 
 A learner starts on one article and must reach the goal article by following
@@ -96,7 +96,7 @@ class Race(object):
             state["backs"] += 1
             log = {"back_to": chain[-1], "title": self.wiki.title(chain[-1]), "steps": len(chain) - 1}
         else:
-            raise RaceError("Wiki BLAZE only understands 'go' and 'back'.")
+            raise RaceError("Wiki Blaze only understands 'go' and 'back'.")
         state["chain"] = chain
         return state, self.reply(state), log
 
