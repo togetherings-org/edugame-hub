@@ -26,6 +26,15 @@
     return;
   }
 
+  // Inside Kolibri's own page frame (static/edugame_hub.app/frame.js), the page's parts appear once Kolibri has
+  // mounted its app bar: start then.
+  if (!document.getElementById("view")) {
+    document.addEventListener("edugame-hub:frame-ready", start, { once: true });
+    return;
+  }
+  start();
+
+  function start() {
   var API_VERSION = 3; // must match sdk.js
   var CSRF = document.querySelector('meta[name="csrf-token"]').content;
   var SIGN_IN = document.querySelector('meta[name="sign-in"]').content || "/";
@@ -1544,4 +1553,5 @@
 
   window.addEventListener("hashchange", route);
   route();
+  }
 })();

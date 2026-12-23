@@ -1,0 +1,15 @@
+{% extends "kolibri/base.html" %}
+{% load webpack_tags %}
+{% comment %}
+  The games page inside Kolibri's own page frame: Kolibri's app bar, side menu and colours (kolibri/base.html, and
+  static/edugame_hub.app/frame.js, which mounts Kolibri's AppBarPage). The games page itself is assets/app.js, as on
+  the standalone server; frame.js makes its box and tells it to start.
+{% endcomment %}
+{% block content %}
+<meta name="csrf-token" content="{{ csrf_token }}">
+<meta name="sign-in" content="{{ sign_in }}">
+<meta name="hub-host" content="kolibri">
+<link rel="stylesheet" href="assets/app.css?v={{ version }}">
+{% webpack_asset 'edugame_hub.app' %}
+<script src="assets/app.js?v={{ version }}"></script>
+{% endblock %}

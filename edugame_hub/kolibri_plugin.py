@@ -1,4 +1,5 @@
 from kolibri.core.hooks import NavigationHook
+from kolibri.core.webpack.hooks import WebpackBundleHook
 from kolibri.plugins import KolibriPluginBase
 from kolibri.plugins.hooks import register_hook
 
@@ -32,3 +33,15 @@ class GamesNavItem(NavigationHook):
         except NoReverseMatch:
             url = None
         return {"url": url, "label": "Games"}
+
+
+@register_hook
+class GamesPageFrame(WebpackBundleHook):
+    """The games page inside Kolibri's own page frame (templates/edugame_hub/kolibri_page.html).
+
+    Like the menu entry, a hand-written script (static/edugame_hub.app/frame.js) with its build-info file
+    (build/edugame_hub.app_stats.json), so no build step is needed. If the frame can't load, the script
+    falls back to the Hub's own header.
+    """
+
+    bundle_id = "app"
