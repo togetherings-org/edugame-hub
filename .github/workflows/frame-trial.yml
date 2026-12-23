@@ -5,7 +5,7 @@ name: Frame trial screenshots
 
 on:
   push:
-    branches: [kolibri-frame-trial]
+    branches: [kolibri-frame-trial, kolibri-frame]
   workflow_dispatch:
 
 permissions:
@@ -39,19 +39,13 @@ jobs:
           kolibri manage migrate
           kolibri manage provisiondevice --facility "Test School" --preset formal --superusername admin --superuserpassword admin123 --language_id en --noinput
           kolibri manage shell -c "from kolibri.core.auth.models import Facility, FacilityUser; f=Facility.get_default_facility(); FacilityUser.objects.create_user('learner', facility=f, password='learner123', full_name='Fatu Kamara')"
-      - name: Before (the Hub's own page)
-        env:
-          EDUGAME_HUB_KOLIBRI_FRAME: "0"
+      - name: Some results and classes to show (the Kolibri check)
+        run: kolibri manage shell -c "exec(open('tests/integration/smoke.py').read())"
+      - name: Screenshots inside Kolibri's frame
         run: |
           kolibri start --port 8080
           for i in $(seq 1 60); do curl -fsS -o /dev/null http://127.0.0.1:8080/ && break; sleep 2; done
-          python -m tests.integration.frame_screenshots http://127.0.0.1:8080/ shots before
-          kolibri stop
-      - name: After (inside Kolibri's frame)
-        run: |
-          kolibri start --port 8080
-          for i in $(seq 1 60); do curl -fsS -o /dev/null http://127.0.0.1:8080/ && break; sleep 2; done
-          python -m tests.integration.frame_screenshots http://127.0.0.1:8080/ shots after
+          python -m tests.integration.frame_screenshots http://127.0.0.1:8080/ shots
       - name: Kolibri's log
         if: failure()
         run: tail -n 80 "$KOLIBRI_HOME/logs/kolibri.txt" || true

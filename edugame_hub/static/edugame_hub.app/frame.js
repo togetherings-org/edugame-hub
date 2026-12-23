@@ -15,6 +15,18 @@
   var NAME = "edugame_hub.app";
   var started = false;
 
+  // The games page's tabs in Kolibri's app bar: the names Kolibri's tab links point to, for the page's own
+  // addresses (must match TABS in static/edugame_hub.side_nav/side_nav.js). Kolibri's router only names them, so
+  // its tab links have somewhere to point and the open tab is highlighted; app.js still draws every page.
+  var TAB_ROUTES = [
+    { name: "EDUGAME_HUB_GAMES", path: "/games" },
+    { name: "EDUGAME_HUB_BOARDS", path: "/board" },
+    { name: "EDUGAME_HUB_CHALLENGES", path: "/challenges" },
+    { name: "EDUGAME_HUB_RESULTS", path: "/results" },
+    { name: "EDUGAME_HUB_SETTINGS", path: "/settings" },
+    { name: "EDUGAME_HUB_SETUP", path: "/setup" }
+  ];
+
   function mod(name) {
     var core = window.kolibriCoreAppGlobal;
     var m = core && core[name];
@@ -105,10 +117,15 @@
       if (!router._vueRouter && router.initRouter) router.initRouter();
       var polling = heartbeat && heartbeat.startPolling ? heartbeat.startPolling() : Promise.resolve();
       Promise.resolve(polling).then(function () {
+        var vueRouter = router.initRoutes ? router.initRoutes(TAB_ROUTES) : undefined;
+        // A tab changes the address without the browser's "hashchange", so tell app.js.
+        if (vueRouter && vueRouter.afterEach) vueRouter.afterEach(function () {
+          document.dispatchEvent(new CustomEvent("edugame-hub:navigate"));
+        });
         new Vue({
           el: "rootvue",
           store: store,
-          router: router.initRoutes ? router.initRoutes([]) : undefined,
+          router: vueRouter,
           render: function (h) {
             return h(AppBarPage, { props: { title: "Games" } }, [h("div", { attrs: { id: "hub-root" } })]);
           },

@@ -3,15 +3,18 @@
  * offline and is easy to follow.
  *
  * Pages (the part of the address after #):
- *   #/                                  the games list
+ *   #/ or #/games                       the games list
  *   #/play/<game>[/c/<challenge>]       play in free play, or in a challenge
  *   #/board/<game>[/c/<challenge>][/b/<board>]    a scoreboard (games with levels: one board per level)
+ *   #/board/<channel game>[/<board>[/<class>]]    scoreboards of Scored Games in channels (was #/scores/...)
  *   #/results/<game>[/c/<challenge>][/b/<board>]  coaches: every learner's attempts
  *   #/challenges/<game>[/new|/edit/<id>]  coaches: set up challenges
  *   #/settings/<game>                   coaches: free-play settings
- *   #/scores/<game>[/<board>[/<class>]] scoreboards of Scored Games in channels
- *   #/lists[/new|/<id>]                 coaches: Wikipedia article lists
- *   #/status                            administrators: install games, Setup
+ *   #/setup                             Setup: administrators install games; coaches keep article lists
+ *   #/setup/lists[/new|/<id>]           coaches: Wikipedia article lists (was #/lists...)
+ *
+ * #/board, #/challenges, #/results and #/settings without a game list the games to choose from. Inside
+ * Kolibri these pages are tabs in Kolibri's app bar (static/edugame_hub.side_nav/side_nav.js).
  *
  * Games run in a sandboxed iframe (no access to the Kolibri session). They
  * send requests with postMessage through sdk.js; handleGameMessage() below
@@ -44,6 +47,7 @@
   var view = document.getElementById("view");
   var barMid = document.getElementById("bar-mid");
   var barEnd = document.getElementById("bar-end");
+  var IN_KOLIBRI = document.documentElement.classList.contains("in-kolibri");
 
   var S = { me: null, platform: null, games: null, classes: null, play: null };
 
@@ -192,22 +196,29 @@
     (opts.mid || []).forEach(function (n) { barMid.appendChild(n); });
     renderBarEnd(opts.playing);
     if (!opts.keepScroll) window.scrollTo(0, 0);
+    // Inside Kolibri, the play page fills the window from wherever Kolibri's app bar and tabs end.
+    if (opts.playing && IN_KOLIBRI) {
+      var top = view.getBoundingClientRect().top + window.scrollY;
+      document.documentElement.style.setProperty("--hub-top", Math.ceil(top + 8) + "px");
+    }
     document.title = (opts.title ? opts.title + " - " : "") + "Games";
   }
 
   function renderBarEnd(playing) {
     barEnd.innerHTML = "";
     if (!S.me) return;
-    if (S.me.role === "admin" && !playing) barEnd.appendChild(el("a", { href: "#/status", text: "Setup" }));
+    // Inside Kolibri, Setup is a tab in Kolibri's app bar, which also shows who is signed in.
+    if (IN_KOLIBRI) return;
+    if (isCoach() && !playing) barEnd.appendChild(el("a", { href: "#/setup", text: "Setup" }));
     barEnd.appendChild(el("span", { class: "who", text: S.me.name }));
   }
 
   function pageHead(crumbs, title, intro, actions) {
     return el("div", { class: "page-head" }, [
       el("div", {}, [
-        el("nav", { class: "crumbs", "aria-label": "Where you are" }, crumbs.map(function (c) {
+        crumbs.length ? el("nav", { class: "crumbs", "aria-label": "Where you are" }, crumbs.map(function (c) {
           return el("a", { class: "crumb", href: c[1], text: c[0] });
-        })),
+        })) : null,
         el("h1", { text: title }),
         intro ? el("p", { text: intro }) : null
       ]),
@@ -284,21 +295,14 @@
   function renderLobby() {
     stopPlay();
     loadGames(true).then(function (games) {
-      var head = el("div", { class: "page-head" }, [
-        el("div", {}, [
-          el("h1", { text: "Games" }),
-          el("p", { text: games.length ? (STANDALONE ? "Your results are saved under your name." : "Your results are saved to your Kolibri account.") : "" })
-        ]),
-        isCoach() && games.some(isRace) ? el("div", { class: "row" }, [el("a", { class: "button quiet", href: "#/lists", text: "Article lists" })]) : null
-      ]);
+      // The page's name is in the header (Kolibri's app bar, or the Hub's own), so the list starts with "Play here".
       if (!games.length) {
-        setView([head, emptyShelf()]);
+        setView([emptyShelf()]);
         return;
       }
       var inChannels = games.filter(function (g) { return g.origin === "channel" && g.playable; });
       var here = games.filter(function (g) { return inChannels.indexOf(g) < 0; });
       setView([
-        head,
         shelfSection("games-here", "Play here", "Play these games here, anytime.", here),
         shelfSection("games-in-learn", "Scored Games in Learn", "Play these in Learn. Here you can see their scoreboards.", inChannels)
       ]);
@@ -322,9 +326,9 @@
       el("h2", { text: "No games on this device yet" }),
       admin
         ? (STANDALONE
-          ? el("p", {}, ["Install games on the ", el("a", { href: "#/status", text: "Setup page" }), "."])
+          ? el("p", {}, ["Install games on the ", el("a", { href: "#/setup", text: "Setup page" }), "."])
           : el("p", {}, ["Saved and Scored Games come in Kolibri channels: add them in Kolibri Studio and import the channel. ",
-            "Install Server Games, like Wiki Blaze, on the ", el("a", { href: "#/status", text: "Setup page" }), "."]))
+            "Install Server Games, like Wiki Blaze, on the ", el("a", { href: "#/setup", text: "Setup page" }), "."]))
         : el("p", { text: "Ask your coach or administrator to add some." })
     ]);
   }
@@ -352,7 +356,7 @@
       el("span", { text: plural((g.resources || []).length, "resource") + " in Learn" }),
       el("span", { text: s.boards ? "You have scores on " + plural(s.boards, label) : "No scores from you yet" })
     ];
-    var actions = [el("a", { class: "button primary", href: "#/scores/" + g.key, text: "Scoreboard" })];
+    var actions = [el("a", { class: "button primary", href: "#/board/" + g.key, text: "Scoreboard" })];
     if ((g.resources || []).length === 1) {
       actions.push(el("a", { class: "button quiet", href: learnUrl(g.resources[0].node_id), text: "Open in Learn" }));
     }
@@ -682,8 +686,9 @@
         intro.push(COUNTS_TEXT[data.counts] || "");
         var playHref = "#/play/" + key + (c ? "/c/" + c.id : "");
         var canPlay = !c || c.state === "open";
-        var head = pageHead([["Games", "#/"]], title, intro.join(" "), [
-          picker, canPlay ? el("a", { class: "button primary", href: playHref, text: "Play" }) : null
+        var crumbs = c ? [["Challenges", "#/challenges/" + key]] : [["Scoreboards", "#/board"]];
+        var head = pageHead(crumbs, title, intro.join(" "), [
+          c ? null : gameSwitch("board", key), picker, canPlay ? el("a", { class: "button primary", href: playHref, text: "Play" }) : null
         ]);
         var parts = [head];
         if (c) parts.push(challengeFacts(g, c));
@@ -774,10 +779,10 @@
   function drawScores(g, data, picker, boardId, classId) {
     var spec = data.spec;
     var csv = gamePath(g.key, "/boards" + q({ format: "csv", "class": classId }));
-    var head = pageHead([["Games", "#/"]], g.title + " scoreboard",
+    var head = pageHead([["Scoreboards", "#/board"]], g.title + " scoreboard",
       "Scores from playing " + g.title + " in Learn. Each learner's best result counts" +
         (spec.boards && spec.boards.total ? ", and " + spec.boards.total_label + " adds them up." : "."),
-      [picker, isCoach() && data.boards.length ? el("a", { class: "button", href: csv, text: "Download CSV" }) : null]);
+      [gameSwitch("board", g.key), picker, isCoach() && data.boards.length ? el("a", { class: "button", href: csv, text: "Download CSV" }) : null]);
     var notes = [];
     if (data.visibility === "hidden" && !isCoach()) notes.push("Your coach has hidden other players' results.");
     if (data.visibility === "initials" && !isCoach()) notes.push("Other players are shown by their initials.");
@@ -797,7 +802,7 @@
       var mine = b.mine ? "You: " + rankWord(b.mine.rank) + " of " + b.players : plural(b.players, "player");
       nav.appendChild(el("a", {
         class: "board-link" + (b === board ? " current" : ""),
-        href: "#/scores/" + g.key + "/" + encodeURIComponent(b.id) + (classId ? "/" + classId : ""),
+        href: "#/board/" + g.key + "/" + encodeURIComponent(b.id) + (classId ? "/" + classId : ""),
         "aria-current": b === board ? "page" : null
       }, [el("span", { class: "board-name", text: b.name }), el("span", { class: "board-sub", text: mine })]));
     });
@@ -871,8 +876,8 @@
       data.boards.forEach(function (b) { levelPicker.appendChild(el("option", { value: b.id, text: b.name })); });
       levelPicker.value = data.board;
     }
-    var crumbs = [["Games", "#/"]];
-    if (c) crumbs.push(["Challenges", "#/challenges/" + key]);
+    var crumbs = [["Results", "#/results"]];
+    if (c) crumbs = [["Challenges", "#/challenges/" + key]];
     var head = pageHead(crumbs, (c ? c.title : g.title + " free play") + " results",
       {
         first: "The counted result is each learner's first attempt. Later attempts are practice.",
@@ -880,7 +885,7 @@
         latest: "The counted result is each learner's latest attempt.",
         total: "The counted result is each learner's attempts added up."
       }[data.counts] || "",
-      [levelPicker, picker, el("a", { class: "button", href: csv, text: "Download CSV" })]);
+      [c ? null : gameSwitch("results", key), levelPicker, picker, el("a", { class: "button", href: csv, text: "Download CSV" })]);
     if (!data.rows.length) {
       setView([head, el("div", { class: "empty" }, [el("h2", { text: "Nobody has played yet" }),
         el("p", { text: classId || c ? "No one in this class has played yet." : "Results appear here once learners play." })])], { title: g.title });
@@ -983,7 +988,7 @@
         input.appendChild(el("option", { value: String(i), text: c.label }));
         if (c.value === value) input.value = String(i);
       });
-      var extra = field.type === "article_list" ? el("div", { class: "help" }, [el("a", { href: "#/lists", text: "Make or change article lists" })]) : null;
+      var extra = field.type === "article_list" ? el("div", { class: "help" }, [el("a", { href: "#/setup/lists", text: "Make or change article lists" })]) : null;
       return { node: el("div", { class: "field" }, [el("label", { for: id, text: field.label }), help, input, extra, err]), input: input, field: field, err: err,
         read: function () { return field.choices[Number(input.value)].value; } };
     }
@@ -1081,7 +1086,7 @@
       ? "These settings apply to everyone in your facility."
       : STANDALONE ? "Settings for free play, for everyone who plays here. Challenges have their own settings."
       : "Settings for free play, for everyone in your facility. Challenges have their own settings.";
-    setView([pageHead([["Games", "#/"]], g.title + " settings", intro), form], { title: g.title });
+    setView([pageHead([["Settings", "#/settings"]], g.title + " settings", intro, [gameSwitch("settings", g.key)]), form], { title: g.title });
   }
 
   // ================================================================ challenges (coaches)
@@ -1094,9 +1099,9 @@
   }
 
   function drawChallenges(g, data) {
-    var head = pageHead([["Games", "#/"]], g.title + " challenges",
+    var head = pageHead([["Challenges", "#/challenges"]], g.title + " challenges",
       "Set up " + g.title + " for a class, with its own settings and dates. Each challenge has its own scoreboard.",
-      [el("a", { class: "button primary", href: "#/challenges/" + g.key + "/new", text: "New challenge" })]);
+      [gameSwitch("challenges", g.key), el("a", { class: "button primary", href: "#/challenges/" + g.key + "/new", text: "New challenge" })]);
     if (!data.challenges.length) {
       setView([head, el("div", { class: "empty" }, [el("h2", { text: "No challenges yet" }),
         el("p", { text: data.classes.length ? "Make one for one of your classes." : "You need a class to set a challenge. Make one in Kolibri's Facility page." })])], { title: g.title });
@@ -1257,7 +1262,7 @@
       gameFields.length ? el("fieldset", {}, [el("legend", { text: "Game options" })].concat(gameFields.map(function (f) { return f.node; }))) : null,
       el("div", { class: "row" }, [saveBtn, el("a", { class: "button quiet", href: "#/challenges/" + g.key, text: "Cancel" })])
     ]);
-    setView([pageHead([["Games", "#/"], ["Challenges", "#/challenges/" + g.key]], c ? "Change challenge" : "New " + g.title + " challenge",
+    setView([pageHead([["Challenges", "#/challenges"], [g.title, "#/challenges/" + g.key]], c ? "Change challenge" : "New " + g.title + " challenge",
       isRace(g) ? "Every learner gets the same start and goal. Leave them blank and one is picked at random." : null), clockNotice(), form], { title: g.title });
   }
 
@@ -1267,30 +1272,31 @@
     return (S.games || []).filter(function (g) { return isRace(g) && g.playable; })[0] || null;
   }
 
-  function renderLists() {
-    stopPlay();
-    loadGames().then(function () { return api("api/article-lists"); }).then(function (data) {
-      var head = pageHead([["Games", "#/"]], "Article lists",
-        "Lists of Wikipedia articles for Wiki Blaze challenges. Learners can only visit articles in the chosen list.",
-        [el("a", { class: "button primary", href: "#/lists/new", text: "New list" })]);
-      if (!data.lists.length) {
-        setView([head, el("div", { class: "empty" }, [el("h2", { text: "No lists yet" }),
-          el("p", { text: "Wiki Blaze comes with the Wikipedia for Schools list. Make your own to keep a challenge to one topic." })])], { title: "Article lists" });
-        return;
-      }
-      var tbody = el("tbody");
-      data.lists.forEach(function (l) {
-        tbody.appendChild(el("tr", {}, [
-          el("td", {}, [el("a", { href: "#/lists/" + l.id, text: l.name })]),
-          el("td", { class: "num", text: String(l.count) }),
-          el("td", { text: when(l.updated_at) })
-        ]));
-      });
-      setView([head, el("div", { class: "panel" }, [el("table", {}, [
-        el("thead", {}, [el("tr", {}, [el("th", { text: "Name" }), el("th", { class: "num", text: "Articles" }), el("th", { text: "Changed" })])]),
-        tbody
-      ])])], { title: "Article lists" });
-    }).catch(showError);
+  // Wikipedia article lists for Wiki Blaze challenges: a panel on the Setup page, for coaches and administrators.
+  function listsPanel(data) {
+    var head = el("div", { class: "panel-head" }, [
+      el("div", {}, [
+        el("h2", { id: "lists", text: "Article lists" }),
+        el("p", { class: "help", text: "Lists of Wikipedia articles for Wiki Blaze challenges. Learners can only visit articles in the chosen list." })
+      ]),
+      el("a", { class: "button primary", href: "#/setup/lists/new", text: "New list" })
+    ]);
+    if (!data.lists.length) {
+      return el("section", { class: "panel lists-panel" }, [head,
+        el("p", { text: "No lists yet. Wiki Blaze comes with the Wikipedia for Schools list. Make your own to keep a challenge to one topic." })]);
+    }
+    var tbody = el("tbody");
+    data.lists.forEach(function (l) {
+      tbody.appendChild(el("tr", {}, [
+        el("td", {}, [el("a", { href: "#/setup/lists/" + l.id, text: l.name })]),
+        el("td", { class: "num", text: String(l.count) }),
+        el("td", { text: when(l.updated_at) })
+      ]));
+    });
+    return el("section", { class: "panel lists-panel" }, [head, el("table", {}, [
+      el("thead", {}, [el("tr", {}, [el("th", { text: "Name" }), el("th", { class: "num", text: "Articles" }), el("th", { text: "Changed" })])]),
+      tbody
+    ])]);
   }
 
   function renderListForm(listId) {
@@ -1329,7 +1335,7 @@
         saveBtn.disabled = true;
         api("api/article-lists" + (listId ? "/" + listId : ""), { body: { name: name.value, titles: titles.value } }).then(function (saved) {
           toast("List saved.");
-          location.hash = "#/lists/" + saved.id;
+          location.hash = "#/setup/lists/" + saved.id;
           if (String(saved.id) === String(listId)) renderListForm(listId);
         }).catch(function (err) {
           if (!showFieldErrors(fields, err.fields)) toast(err.message);
@@ -1349,29 +1355,51 @@
       ]),
       el("div", { class: "row" }, [
         saveBtn,
-        el("a", { class: "button quiet", href: "#/lists", text: "Back to lists" }),
+        el("a", { class: "button quiet", href: "#/setup/lists", text: "Back to lists" }),
         listId ? el("button", { class: "quiet danger", type: "button", text: "Delete list", onclick: function () {
           if (!confirm("Delete this list? Challenges that use it will need another list.")) return;
-          api("api/article-lists/" + listId + "/delete", { body: {} }).then(function () { toast("List deleted."); location.hash = "#/lists"; })
+          api("api/article-lists/" + listId + "/delete", { body: {} }).then(function () { toast("List deleted."); location.hash = "#/setup/lists"; })
             .catch(function (e) { toast(e.message); });
         } }) : null
       ])
     ]);
-    setView([pageHead([["Games", "#/"], ["Article lists", "#/lists"]], listId ? (data ? data.name : "List") : "New article list"), check, form], { title: "Article lists" });
+    setView([pageHead([["Setup", "#/setup"], ["Article lists", "#/setup/lists"]], listId ? (data ? data.name : "List") : "New article list"), check, form], { title: "Article lists" });
   }
 
   // ================================================================ Setup (administrators)
 
-  function renderStatus() {
+  // Setup: administrators install games and choose data files; coaches and administrators keep article lists.
+  function renderStatus(focusLists) {
     stopPlay();
-    loadGames().then(function () { return api("api/status"); }).then(drawStatus).catch(showError);
+    loadGames().then(function () {
+      if (!isCoach()) {
+        var err = new Error("Setup is for coaches and administrators.");
+        err.code = "forbidden";
+        throw err;
+      }
+      return Promise.all([
+        S.me.role === "admin" ? api("api/status") : null,
+        api("api/article-lists")
+      ]);
+    }).then(function (res) {
+      drawStatus(res[0], res[1]);
+      if (focusLists) {
+        var lists = document.getElementById("lists");
+        if (lists && lists.scrollIntoView) lists.scrollIntoView();
+      }
+    }).catch(showError);
   }
 
-  function drawStatus(data) {
-    var parts = [pageHead([["Games", "#/"]], "Setup", "Install games, choose the Wikipedia file, and see anything that stops a game from working."), clockNotice()];
+  function drawStatus(data, lists) {
+    if (!data) {
+      setView([pageHead([], "Setup", "Wikipedia article lists for Wiki Blaze challenges."), listsPanel(lists)], { title: "Setup" });
+      return;
+    }
+    var parts = [pageHead([], "Setup", "Install games, choose the Wikipedia file, keep article lists, and see anything that stops a game from working."), clockNotice()];
     if (data.can_install) parts.push(installPanel(data));
     parts.push(wikipediaPanel(data));
     if (data.photo_packs) parts.push(photoPacksPanel(data));
+    parts.push(listsPanel(lists));
 
     var rows = el("tbody");
     data.games.forEach(function (g) {
@@ -1523,14 +1551,98 @@
     return el("section", { class: "panel setup-panel" }, [form]);
   }
 
+  // ================================================================ choosing a game
+
+  // The pages that belong to one game each, and which games have one. Inside Kolibri these are tabs.
+  var TAB_PAGES = {
+    board: { title: "Scoreboards", intro: "Choose a game to see its scoreboard.",
+      has: function (g) {
+        if (g.origin === "channel") return g.playable;
+        return g.playable && !!g.scoring && (g.free_play_scoreboard || (g.challenges || []).length > 0);
+      } },
+    challenges: { title: "Challenges", staff: true, intro: "Choose a game to set up challenges for a class.",
+      has: function (g) { return g.origin !== "channel" && g.playable && !!g.id && !!g.scoring; } },
+    results: { title: "Results", staff: true, intro: "Choose a game to see every learner's attempts.",
+      has: function (g) { return g.origin !== "channel" && g.playable && !!g.id && !!g.scoring; } },
+    settings: { title: "Settings", staff: true, intro: "Choose a game to change its settings.",
+      has: function (g) { return g.playable && (g.origin === "channel" || !!g.id); } }
+  };
+
+  // #/board, #/challenges, #/results and #/settings without a game: the games to choose from.
+  function renderPicker(tab) {
+    stopPlay();
+    var page = TAB_PAGES[tab];
+    loadGames().then(function (games) {
+      if (page.staff && !isCoach()) {
+        var err = new Error(page.title + " are for coaches and administrators.");
+        err.code = "forbidden";
+        throw err;
+      }
+      var list = games.filter(page.has);
+      var head = pageHead([], page.title, list.length ? page.intro : null);
+      if (!list.length) {
+        setView([head, el("div", { class: "empty" }, [
+          el("h2", { text: "No games here yet" }),
+          el("p", { text: tab === "board"
+            ? "Scoreboards appear for Scored Games, and for games with challenges."
+            : "Only games that keep scores have " + page.title.toLowerCase() + "." })
+        ])], { title: page.title });
+        return;
+      }
+      var ul = el("ul", { class: "pick-list" });
+      list.forEach(function (g) {
+        ul.appendChild(el("li", {}, [el("a", { class: "pick", href: "#/" + tab + "/" + g.key }, [
+          el("img", { class: "game-icon small", src: gamePath(g.key, "/icon"), alt: "" }),
+          el("span", { class: "pick-name", text: g.title }),
+          kindTag(g)
+        ])]));
+      });
+      setView([head, ul], { title: page.title });
+    }).catch(showError);
+  }
+
+  // On a page for one game: a list to switch to another game's page of the same kind.
+  function gameSwitch(tab, key) {
+    var page = TAB_PAGES[tab];
+    var list = (S.games || []).filter(page.has);
+    if (list.length < 2) return null;
+    var pick = el("select", { "aria-label": "Game", class: "game-switch", onchange: function () {
+      location.hash = "#/" + tab + "/" + pick.value;
+    } });
+    list.forEach(function (g) { pick.appendChild(el("option", { value: g.key, text: g.title })); });
+    pick.value = key;
+    return pick;
+  }
+
   // ================================================================ router
 
+  // Older addresses, and their place now.
+  function newAddress(hash) {
+    var m;
+    if ((m = /^#\/scores(\/.*)?$/.exec(hash))) return "#/board" + (m[1] || "");
+    if ((m = /^#\/lists(\/.*)?$/.exec(hash))) return "#/setup/lists" + (m[1] || "");
+    if (hash === "#/status") return "#/setup";
+    // Inside Kolibri the games list is a tab, and tabs need a name in the address.
+    if (IN_KOLIBRI && (hash === "" || hash === "#" || hash === "#/")) return "#/games";
+    return null;
+  }
+
+  var routed = null;
   function route() {
+    var moved = newAddress(location.hash);
+    if (moved) {
+      location.replace(moved);
+      return;
+    }
+    routed = location.hash;
     var parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
     var name = parts[0], key = parts[1] || null;
     // ".../c/<id>" picks a challenge
     var challenge = parts[2] === "c" && parts[3] ? parts[3] : null;
     if (name === "play" && key) return renderPlay(key, challenge);
+    if (TAB_PAGES[name] && !key) return renderPicker(name);
+    // Scored Games in channels have their own scoreboards
+    if (name === "board" && key && key.indexOf("c-") === 0) return renderScores(key, parts[2] || null, parts[3] || null);
     // ".../b/<id>" picks a board (a level, or the total)
     var bAt = parts.indexOf("b", 2), board = bAt > 0 && parts[bAt + 1] !== undefined ? parts[bAt + 1] : null;
     if (name === "board" && key) return renderBoard(key, challenge, board);
@@ -1541,16 +1653,18 @@
       if (parts[2] === "edit" && parts[3]) return renderChallengeForm(key, parts[3]);
       return renderChallenges(key);
     }
-    if (name === "scores" && key) return renderScores(key, parts[2] || null, parts[3] || null);
-    if (name === "lists") {
-      if (parts[1] === "new") return renderListForm(null);
-      if (parts[1]) return renderListForm(parts[1]);
-      return renderLists();
+    if (name === "setup") {
+      if (key === "lists" && parts[2] === "new") return renderListForm(null);
+      if (key === "lists" && parts[2]) return renderListForm(parts[2]);
+      return renderStatus(key === "lists");
     }
-    if (name === "status") return renderStatus();
     return renderLobby();
   }
 
+  // Kolibri's tabs change the address without "hashchange" (frame.js passes it on); draw each address once.
+  document.addEventListener("edugame-hub:navigate", function () {
+    if (location.hash !== routed) route();
+  });
   window.addEventListener("hashchange", route);
   route();
   }
