@@ -62,5 +62,5 @@
     "Togetherings"
   ],
   "license": "MIT",
-  "catalogue": {"category": "game", "kolibri": {"categories": ["visual_art"], "activities": ["create"]}, "players": "group", "subtitle": {"en": "Drawing and guessing game", "fr": "Jeu de dessin et de devinettes"}}
+  "catalogue": {"category": "game", "kolibri": {"categories": ["visual_art", "writing"], "activities": ["create"]}, "players": "group", "subtitle": {"en": "Drawing and guessing game", "fr": "Jeu de dessin et de devinettes"}}
 }
