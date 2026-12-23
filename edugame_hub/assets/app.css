@@ -241,8 +241,7 @@ ul.packs li { margin: .15rem 0; }
 /* ------------------------------------------------- inside Kolibri's frame */
 /* In Kolibri, static/edugame_hub.app/frame.js puts the games page inside Kolibri's own app bar and side menu, adds
    the class "in-kolibri", and sets the colour variables above from Kolibri's theme. So the page is light or dark when
-   Kolibri is (a dark theme plugin), not when the device is, and games in their frames are told the same through
-   color-scheme. Kolibri's own fonts apply. */
+   Kolibri is (a dark theme plugin), not when the device is. Kolibri's own fonts apply. */
 html.in-kolibri { color-scheme: light; --radius: 8px; }
 html.in-kolibri.kolibri-is-dark { color-scheme: dark; }
 html.in-kolibri body { background: var(--paper); font-size: 16px; }

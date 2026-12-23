@@ -16,8 +16,8 @@
   and no longer to guests, who couldn't play without signing in.
 - Inside Kolibri, the games page follows Kolibri's theme, not the device's: light in a light Kolibri (also on a
   device set to dark, where a few of the page's own colours used to turn dark), and dark when a dark theme plugin
-  (togetherings-org/kolibri-dark-theme) makes Kolibri dark. Games in their frames are told the same theme through
-  `color-scheme`, so a game on its Auto setting can follow Kolibri.
+  (togetherings-org/kolibri-dark-theme) makes Kolibri dark. Games in their frames still follow the device when
+  they're on Auto.
 
 - Smoke Signals is under Reading and writing on the website too, as well as Art and play: players write and guess phrases
   (Kolibri's `writing` category).
