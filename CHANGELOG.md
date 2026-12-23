@@ -4,7 +4,7 @@
 
 - **Inside Kolibri's own page**: in Kolibri, the games page sits inside Kolibri's app bar and side menu, with
   Kolibri's colours, fonts, cards, tables and form fields. Its pages are tabs in Kolibri's app bar: Games and
-  Scoreboards for everyone, and Challenges, Results, Settings and Setup for coaches and administrators. On a phone,
+  Scoreboards for everyone, and Challenges, Results, Settings and Setup for coaches and administrators, each with one of Kolibri's one-colour icons. On a phone,
   the tabs that don't fit go in Kolibri's More menu. A tab without a game lists the games to choose from, and each
   game's page has a list to switch to another game. If Kolibri's parts aren't there (another Kolibri version), the
   page keeps its own header; `EDUGAME_HUB_KOLIBRI_FRAME=0` turns the frame off. The standalone server is unchanged.

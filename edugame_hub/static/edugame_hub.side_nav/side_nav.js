@@ -12,11 +12,11 @@
   "use strict";
   var BUNDLE = "edugame_hub.side_nav";
 
-  // label, the address after "#", the route's name, and an icon from Kolibri's own set; "staff" tabs are for
-  // coaches and administrators.
+  // label, the address after "#", the route's name, and an icon from Kolibri's own set (one-colour icons only,
+  // like the rest of the app bar); "staff" tabs are for coaches and administrators.
   var TABS = [
     { label: "Games", route: "/games", name: "EDUGAME_HUB_GAMES", icon: "app" },
-    { label: "Scoreboards", route: "/board", name: "EDUGAME_HUB_BOARDS", icon: "star" },
+    { label: "Scoreboards", route: "/board", name: "EDUGAME_HUB_BOARDS", icon: "allUsers" },
     { label: "Challenges", route: "/challenges", name: "EDUGAME_HUB_CHALLENGES", icon: "timer", staff: true },
     { label: "Results", route: "/results", name: "EDUGAME_HUB_RESULTS", icon: "reports", staff: true },
     { label: "Settings", route: "/settings", name: "EDUGAME_HUB_SETTINGS", icon: "settings", staff: true },
