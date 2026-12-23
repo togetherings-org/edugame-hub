@@ -14,7 +14,10 @@
   `#/scores/<game>...` opens `#/board/<game>...`.
 - Games is just below Learn in Kolibri's side menu, with its tabs under it. It's shown to everyone who has signed in,
   and no longer to guests, who couldn't play without signing in.
-- Inside Kolibri, the games page stays light even when the device is set to dark, like the rest of Kolibri.
+- Inside Kolibri, the games page follows Kolibri's theme, not the device's: light in a light Kolibri (also on a
+  device set to dark, where a few of the page's own colours used to turn dark), and dark when a dark theme plugin
+  (togetherings-org/kolibri-dark-theme) makes Kolibri dark. Games in their frames are told the same theme through
+  `color-scheme`, so a game on its Auto setting can follow Kolibri.
 
 - Smoke Signals is under Reading and writing on the website too, as well as Art and play: players write and guess phrases
   (Kolibri's `writing` category).
