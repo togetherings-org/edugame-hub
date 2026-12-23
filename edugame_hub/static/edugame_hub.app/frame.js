@@ -107,6 +107,16 @@
     };
     var style = document.documentElement.style;
     Object.keys(set).forEach(function (k) { if (set[k]) style.setProperty(k, set[k]); });
+    // A dark Kolibri (a dark theme plugin changes these colours before the page is drawn): the Hub's own dark
+    // colours for what Kolibri has no colour for, and color-scheme: dark for the browser's own parts.
+    document.documentElement.classList.toggle("kolibri-is-dark", isDark(t.surface));
+  }
+
+  function isDark(hex) {
+    var m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex || "");
+    if (!m) return false;
+    var rgb = [m[1], m[2], m[3]].map(function (h) { return parseInt(h, 16) / 255; });
+    return 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2] < 0.4;
   }
 
   function ready() {
