@@ -64,7 +64,7 @@ def main(base, out, prefix):
                     problems.append("%s: the page shows an error" % name)
                 if prefix == "after":
                     # Kolibri's side menu, opened from its app bar
-                    toggle = page.get_by_role("button", name=re.compile("menu|navigation", re.I)).first
+                    toggle = page.get_by_role("button", name=re.compile("menu|navigation", re.I)).locator("visible=true").first
                     try:
                         toggle.click(timeout=10000)
                         page.wait_for_timeout(1200)
@@ -76,6 +76,10 @@ def main(base, out, prefix):
                     if who == "learner":
                         page.goto(base + "en/learn/#/home")
                         page.wait_for_timeout(5000)
+                        welcome = page.get_by_role("button", name=re.compile("continue", re.I))
+                        if welcome.count():                      # Kolibri's first-visit welcome dialog
+                            welcome.first.click()
+                            page.wait_for_timeout(1000)
                         learn = "kolibri-learn-%s-%s.png" % (who, size_name)
                         page.screenshot(path=os.path.join(out, learn), full_page=True)
                         print(learn, flush=True)

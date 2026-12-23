@@ -234,7 +234,8 @@ ul.packs li { margin: .15rem 0; }
    dark setting doesn't apply here, or the page would be dark inside a light Kolibri). Kolibri's own fonts apply. */
 html.in-kolibri { color-scheme: light; --radius: 8px; }
 html.in-kolibri body { background: var(--paper); font-size: 16px; }
-html.in-kolibri main { max-width: none; padding: 0 0 2rem; }
+html.in-kolibri main { max-width: none; padding: 1.5rem 0 2rem; }
+@media (max-width: 600px) { html.in-kolibri main { padding-top: .5rem; } }
 html.in-kolibri .bar { background: transparent; border: 0; min-height: 0; padding: 0; margin-bottom: .5rem; }
 html.in-kolibri .bar:empty, html.in-kolibri .bar-end .who { display: none; }
 html.in-kolibri .page-head h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: 0; }
