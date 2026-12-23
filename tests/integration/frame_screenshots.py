@@ -80,6 +80,15 @@ def open_menu(page):
     page.wait_for_timeout(1200)
 
 
+def swapper(icon):
+    """For page.route: the games page as Kolibri sends it, with another icon in the menu entry's data."""
+    def swap(route, request=None):
+        response = route.fetch()
+        body = response.text().replace('"label":"Games"}', '"label":"Games","icon":%s}' % json.dumps(icon))
+        route.fulfill(response=response, body=body)
+    return swap
+
+
 def main(base, out):
     os.makedirs(out, exist_ok=True)
     problems = []
@@ -145,11 +154,7 @@ def main(base, out):
         sign_in(page, base, "learner", "learner123")
         page_url = re.compile(r".*/en/edugame_hub/$")
         for icon in ICONS:
-            def swap(route, icon=icon):
-                response = route.fetch()
-                body = response.text().replace('"label":"Games"}', '"label":"Games","icon":%s}' % json.dumps(icon))
-                route.fulfill(response=response, body=body)
-            page.route(page_url, swap)
+            page.route(page_url, swapper(icon))
             open_page(page, base, "#/games")
             open_menu(page)
             page.screenshot(path=os.path.join(out, "menu-icon-%s.png" % icon), clip={"x": 0, "y": 0, "width": 300, "height": 330})
