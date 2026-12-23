@@ -100,6 +100,17 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Sign-in return and Kolibri menu link (real browser)
         run: tools/ci_run.sh "Live browser test" python -m tests.integration.live_browser http://127.0.0.1:8080/ admin admin123
+      - name: Screenshots inside Kolibri's page frame (learner and administrator, computer and phone)
+        if: matrix.python == '3.11'
+        run: |
+          kolibri manage shell -c "from kolibri.core.auth.models import Facility, FacilityUser; FacilityUser.objects.create_user('learner', facility=Facility.get_default_facility(), password='learner123', full_name='Fatu Kamara')"
+          tools/ci_run.sh "Kolibri screenshots" python -m tests.integration.frame_screenshots http://127.0.0.1:8080/ kolibri-screenshots
+      - uses: actions/upload-artifact@v4
+        if: always() && matrix.python == '3.11'
+        with:
+          name: kolibri-screenshots
+          path: kolibri-screenshots
+          if-no-files-found: ignore
       - name: Stop Kolibri
         if: always()
         run: kolibri stop || true

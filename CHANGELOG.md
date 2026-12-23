@@ -2,6 +2,20 @@
 
 ## 0.3.1
 
+- **Inside Kolibri's own page**: in Kolibri, the games page sits inside Kolibri's app bar and side menu, with
+  Kolibri's colours, fonts, cards, tables and form fields. Its pages are tabs in Kolibri's app bar: Games and
+  Scoreboards for everyone, and Challenges, Results, Settings and Setup for coaches and administrators, each with one of Kolibri's one-colour icons. On a phone,
+  the tabs that don't fit go in Kolibri's More menu. A tab without a game lists the games to choose from, and each
+  game's page has a list to switch to another game. If Kolibri's parts aren't there (another Kolibri version), the
+  page keeps its own header; `EDUGAME_HUB_KOLIBRI_FRAME=0` turns the frame off. The standalone server is unchanged.
+- The games list starts at "Play here", without the "Games" heading and the line under it.
+- Article lists are part of the Setup page. Coaches see a Setup page with only the article lists; administrators see
+  everything. Older addresses still work: `#/lists...` opens `#/setup/lists...`, `#/status` opens `#/setup`, and
+  `#/scores/<game>...` opens `#/board/<game>...`.
+- Games is just below Learn in Kolibri's side menu, with its tabs under it. It's shown to everyone who has signed in,
+  and no longer to guests, who couldn't play without signing in.
+- Inside Kolibri, the games page stays light even when the device is set to dark, like the rest of Kolibri.
+
 - Smoke Signals is under Reading and writing on the website too, as well as Art and play: players write and guess phrases
   (Kolibri's `writing` category).
 - **New names** (togetherings-org/plans#19): Wiki BLAZE is now Wiki Blaze (its tagline still says what the name stood for, Browsing Links A-to-Z Exploration), and the docs, Setup page and examples say Beacon Hunt, Lit Typing, Singe Maps, and Bobo na Mi. Ids, folders, saves, and scoreboards don't change.

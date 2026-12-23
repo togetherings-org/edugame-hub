@@ -84,7 +84,7 @@ followed and each time they went back, with times.
 
 ### Article lists
 
-On the games page, click **Article lists**. A list has a name and article titles, one per line,
+On the games page, open **Setup** (in Kolibri, a tab in Kolibri's app bar): article lists are part of it, for coaches and administrators. A list has a name and article titles, one per line,
 written as on Wikipedia ("Solar System" or "Solar_System"). You can paste titles or load a text
 file. After saving, the page shows how many titles were found in the Wikipedia file and which
 weren't (often a spelling difference, or an article the file doesn't have). Lists belong to your

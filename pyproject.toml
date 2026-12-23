@@ -50,7 +50,7 @@ packages = [
 version = { attr = "edugame_hub.__version__" }
 
 [tool.setuptools.package-data]
-edugame_hub = ["assets/*", "static/edugame_hub.side_nav/*", "build/*.json"]
+edugame_hub = ["assets/*", "static/edugame_hub.side_nav/*", "static/edugame_hub.app/*", "templates/edugame_hub/*", "build/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

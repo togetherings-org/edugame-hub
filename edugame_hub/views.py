@@ -211,6 +211,19 @@ def _csv(text, game, what):
 
 @require_GET
 def index(request):
+    # Inside Kolibri's own page frame (app bar, side menu, colours), unless EDUGAME_HUB_KOLIBRI_FRAME=0. If that
+    # page can't be made (a Kolibri without kolibri/base.html), the Hub's own page as before.
+    if os.environ.get("EDUGAME_HUB_KOLIBRI_FRAME", "1") != "0":
+        from django.shortcuts import render
+        from django.template import TemplateDoesNotExist
+
+        try:
+            response = render(request, "edugame_hub/kolibri_page.html",
+                              {"version": __version__, "sign_in": _kolibri_root()})
+            response["Cache-Control"] = "no-cache"
+            return response
+        except TemplateDoesNotExist:
+            pass
     with open(os.path.join(ASSETS, "index.html"), encoding="utf-8") as f:
         html = f.read()
     html = (
