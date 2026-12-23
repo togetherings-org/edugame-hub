@@ -117,7 +117,10 @@ def main(base, out):
                     open_page(page, base, "#/games")
                     more = page.get_by_role("button", name=re.compile("more", re.I)).locator("visible=true")
                     if more.count():
-                        more.first.click()
+                        try:
+                            more.first.click(timeout=5000)
+                        except Exception:                   # something lies over it: click it directly
+                            more.first.evaluate("b => b.click()")
                         page.wait_for_timeout(800)
                         page.screenshot(path=os.path.join(out, "tabs-more-admin-phone.png"))
                         print("tabs-more-admin-phone.png", flush=True)
