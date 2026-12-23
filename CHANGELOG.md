@@ -25,7 +25,7 @@
 - Wiki BLAZE's icon draws its A and Z as shapes, not text, so they look the same on every device (Edugame Kit's docs/ICONS.md).
 - The repositories moved to the `togetherings-org` organization: the installer (`install.sh`), the release
   notes, the Pages site, the docs and the package's links now use `github.com/togetherings-org/...`, and site links
-  `https://faya.togetherings.org/...`.
+  `https://faya.games/...`.
 - Wiki BLAZE's Wikipedia for Schools list is tidied: one title per line with `_` for spaces, no
   duplicates or `#section` parts, and without lines that weren't articles (`0`, `1`, `ERROR`, three category
   pages, and `Template:Periodic_table`). Ten titles written with `%` codes (such as `Gr%C3%A9vy%27s_zebra`) are written out, and 11 articles from openZIM's 2021 copy of the list that had dropped out because of misspelled titles are back, each with its subject. Every title is now the article's own title rather than a redirect to it, so no article is listed twice (199 repeats removed); six titles lost stray characters, and five articles Wikipedia has deleted are out. It now has 10,234 articles, the same as the ZIM made from it. docs/WIKI_BLAZE.md says how to make a Wikipedia for Schools ZIM from it

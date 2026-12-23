@@ -7,9 +7,9 @@ with [Edugame Kit](https://github.com/togetherings-org/edugame-kit) and
 [Edugame Template](https://github.com/togetherings-org/edugame-template). It works fully offline and
 is built with [Internet-in-a-Box](https://internet-in-a-box.org/) in mind.
 
-- Edugame Hubs site: <https://faya.togetherings.org/edugame-hub/>
-- Kit docs and examples: <https://faya.togetherings.org/edugame-kit/>
-- All our games and tools: <https://faya.togetherings.org/>
+- Edugame Hubs site: <https://faya.games/edugame-hub/>
+- Kit docs and examples: <https://faya.games/edugame-kit/>
+- All our games and tools: <https://faya.games/>
 
 Edugame Hub is made by [Togetherings](https://github.com/togetherings-org), the makers of Faya Games.
 It's an independent project, not made by or connected with Learning Equality, the makers of
