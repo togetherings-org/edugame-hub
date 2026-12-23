@@ -23,7 +23,8 @@ def sign_in(page, base, username, password, out):
     # password, so the sign-in page's steps differ between accounts.)
     page.goto(base + "en/auth/")
     facility = page.request.get(base + "api/public/v1/facility/").json()[0]["id"]
-    token = [c["value"] for c in page.context.cookies() if c["name"] == "csrftoken"][0]
+    page.request.get(base + "api/auth/session/current/")            # sets Kolibri's CSRF cookie
+    token = [c["value"] for c in page.context.cookies() if c["name"].endswith("csrftoken")][0]
     r = page.request.post(
         base + "api/auth/session/",
         data={"username": username, "password": password, "facility": facility},
