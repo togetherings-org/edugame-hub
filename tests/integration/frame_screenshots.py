@@ -66,7 +66,11 @@ def main(base, out, prefix):
                     # Kolibri's side menu, opened from its app bar
                     toggle = page.get_by_role("button", name=re.compile("menu|navigation", re.I)).locator("visible=true").first
                     try:
-                        toggle.click(timeout=10000)
+                        try:
+                            toggle.click(timeout=10000)
+                        except Exception:                       # phone widths: click the button directly
+                            page.evaluate("""() => [...document.querySelectorAll('button')]
+                                .find(b => /menu|navigation/i.test(b.getAttribute('aria-label') || '')).click()""")
                         page.wait_for_timeout(1200)
                         menu = "%s-menu-%s-%s.png" % (prefix, who, size_name)
                         page.screenshot(path=os.path.join(out, menu))
