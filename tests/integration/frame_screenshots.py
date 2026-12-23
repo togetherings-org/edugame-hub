@@ -1,14 +1,13 @@
 """
 Screenshots of the games page in a running Kolibri, inside Kolibri's own page frame: signed in as a learner and as
 an administrator, at a computer's width and a phone's, with Kolibri's side menu open, and Kolibri's Learn page to
-compare with. Also the side menu with a few of Kolibri's icons in place of the menu entry's star, to choose from.
+compare with.
 
     python -m tests.integration.frame_screenshots http://127.0.0.1:8080/ OUT_DIR
 
 Accounts: admin / admin123 and learner / learner123. Runs best after tests/integration/smoke.py, which leaves
 results and classes to show. Exits non-zero if a page shows an error or isn't inside Kolibri's frame.
 """
-import json
 import os
 import re
 import sys
@@ -29,8 +28,6 @@ PAGES = {
         ("setup", "#/setup"),
     ],
 }
-# Kolibri's own icons that come closest to a joystick (Kolibri has no game icon, and plugins can't add one).
-ICONS = ["star", "app", "html5", "interactSolid", "practiceSolid", "activities"]
 
 
 def sign_in(page, base, username, password):
@@ -78,17 +75,6 @@ def open_menu(page):
         page.evaluate("""() => [...document.querySelectorAll('button')]
             .find(b => /menu|navigation/i.test(b.getAttribute('aria-label') || '')).click()""")
     page.wait_for_timeout(1200)
-
-
-def swapper(icon):
-    """For page.route: the games page as Kolibri sends it, with another icon in the menu entry's data."""
-    def swap(route, request=None):
-        response = route.fetch()
-        text = response.text()
-        body = text.replace('"label":"Games"}', '"label":"Games","icon":%s}' % json.dumps(icon))
-        print("  menu icon %s: %s" % (icon, "swapped" if body != text else "menu data not found"), flush=True)
-        route.fulfill(response=response, body=body)
-    return swap
 
 
 def main(base, out):
@@ -151,21 +137,6 @@ def main(base, out):
                     print("  browser error: %s" % e[:300], flush=True)
                 context.close()
 
-        # The side menu with other icons for "Games": the page as Kolibri sends it, with another icon named in
-        # the menu entry's data (static/edugame_hub.side_nav/side_nav.js reads "icon" from it).
-        context = browser.new_context(viewport=SIZES["computer"])
-        page = context.new_page()
-        sign_in(page, base, "learner", "learner123")
-        page_url = lambda url: url.split("#")[0].split("?")[0].endswith("/en/edugame_hub/")  # noqa: E731
-        for icon in ICONS:
-            page.route(page_url, swapper(icon))
-            page.goto("about:blank")                         # so the games page loads afresh
-            open_page(page, base, "#/games")
-            open_menu(page)
-            page.screenshot(path=os.path.join(out, "menu-icon-%s.png" % icon), clip={"x": 0, "y": 0, "width": 300, "height": 330})
-            print("menu-icon-%s.png" % icon, flush=True)
-            page.unroute(page_url)
-        context.close()
         browser.close()
     if problems:
         print("\n".join(problems))
