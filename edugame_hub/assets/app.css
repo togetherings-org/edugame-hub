@@ -42,9 +42,9 @@
 html, body { height: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 var(--ui); }
 [hidden] { display: none !important; }
-:focus-visible { outline: 3px solid var(--action); outline-offset: 2px; border-radius: 4px; }
-a { color: var(--action); }
-h1, h2, h3 { line-height: 1.2; margin: 0; }
+:where(html:not(.in-kolibri), #hub-root) :focus-visible { outline: 3px solid var(--action); outline-offset: 2px; border-radius: 4px; }
+:where(html:not(.in-kolibri), #hub-root) a { color: var(--action); }
+:where(html:not(.in-kolibri), #hub-root) h1, :where(html:not(.in-kolibri), #hub-root) h2, :where(html:not(.in-kolibri), #hub-root) h3 { line-height: 1.2; margin: 0; }
 
 /* ------------------------------------------------------------------ bar */
 .bar {
@@ -61,20 +61,20 @@ h1, h2, h3 { line-height: 1.2; margin: 0; }
 .bar-end { display: flex; align-items: center; gap: .9rem; color: var(--muted); font-size: .9rem; }
 .bar-end a { color: var(--muted); }
 
-main { max-width: 64rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; outline: none; }
+:where(html:not(.in-kolibri), #hub-root) main { max-width: 64rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; outline: none; }
 .page-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .75rem 1.5rem; margin-bottom: 1.25rem; }
 .page-head h1 { font-size: 1.9rem; letter-spacing: -.01em; }
 .page-head p { margin: .3rem 0 0; color: var(--muted); }
 .crumb { display: inline-block; margin-bottom: .6rem; font-size: .9rem; color: var(--muted); }
 
 /* --------------------------------------------------------------- buttons */
-button, .button {
+:where(html:not(.in-kolibri), #hub-root) button, .button {
   font: inherit; font-size: .95rem; border-radius: 8px; padding: .5rem 1rem; cursor: pointer;
   border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none;
   display: inline-flex; align-items: center; gap: .4rem; line-height: 1.2;
 }
-button:hover:not(:disabled), .button:hover { border-color: var(--action); }
-button:disabled { opacity: .5; cursor: default; }
+:where(html:not(.in-kolibri), #hub-root) button:hover:not(:disabled), .button:hover { border-color: var(--action); }
+:where(html:not(.in-kolibri), #hub-root) button:disabled { opacity: .5; cursor: default; }
 .primary { background: var(--action); border-color: var(--action); color: var(--action-ink); font-weight: 650; }
 .quiet { border-color: transparent; background: transparent; color: var(--action); padding-left: .5rem; padding-right: .5rem; }
 .quiet:hover:not(:disabled) { border-color: transparent; background: var(--action-soft); }
@@ -103,7 +103,7 @@ button:disabled { opacity: .5; cursor: default; }
 .empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 14px; padding: 2rem 1.5rem; }
 .empty h2 { font-size: 1.15rem; margin-bottom: .4rem; }
 .empty p { margin: .3rem 0; color: var(--muted); max-width: 40rem; }
-code { font-size: .88em; background: var(--sunk); border: 1px solid var(--line); border-radius: 4px; padding: .05rem .3rem; }
+:where(html:not(.in-kolibri), #hub-root) code { font-size: .88em; background: var(--sunk); border: 1px solid var(--line); border-radius: 4px; padding: .05rem .3rem; }
 
 .rule-note { display: inline-flex; align-items: center; gap: .4rem; font-size: .85rem; color: var(--ink); }
 .rule-note::before { content: ""; width: .55rem; height: .55rem; border-radius: 50%; background: var(--gold); flex: none; }
@@ -126,11 +126,11 @@ body.playing .bar { min-height: 3.25rem; }
 
 /* ---------------------------------------------------------------- tables */
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.1rem; overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
-th { text-align: left; font-weight: 600; color: var(--muted); font-size: .85rem; border-bottom: 1px solid var(--line); padding: .45rem .5rem; white-space: nowrap; }
-td { border-bottom: 1px solid var(--line); padding: .55rem .5rem; vertical-align: top; }
+:where(html:not(.in-kolibri), #hub-root) table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+:where(html:not(.in-kolibri), #hub-root) th { text-align: left; font-weight: 600; color: var(--muted); font-size: .85rem; border-bottom: 1px solid var(--line); padding: .45rem .5rem; white-space: nowrap; }
+:where(html:not(.in-kolibri), #hub-root) td { border-bottom: 1px solid var(--line); padding: .55rem .5rem; vertical-align: top; }
 tr:last-child td { border-bottom: 0; }
-td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+:where(html:not(.in-kolibri), #hub-root) td.num, :where(html:not(.in-kolibri), #hub-root) th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 tr.me td { background: var(--action-soft); font-weight: 650; }
 .rank { display: inline-grid; place-items: center; min-width: 1.9rem; height: 1.9rem; border-radius: 50%; font-weight: 700; font-variant-numeric: tabular-nums; }
 .rank.r1 { background: var(--gold); color: #3a2a00; }
@@ -158,11 +158,11 @@ tr.me td { background: var(--action-soft); font-weight: 650; }
 .history ol { margin: 0; padding-left: 1.2rem; }
 .history li { margin: .35rem 0; }
 pre.detail { margin: .3rem 0 0; font-size: .8rem; max-height: 12rem; overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: .5rem; white-space: pre-wrap; word-break: break-word; }
-select, input { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .45rem .6rem; }
+:where(html:not(.in-kolibri), #hub-root) select, :where(html:not(.in-kolibri), #hub-root) input { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: .45rem .6rem; }
 
 /* ------------------------------------------------------------- settings */
-fieldset { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 1rem 1.2rem 1.2rem; margin: 0 0 1rem; }
-legend { font-weight: 650; padding: 0 .4rem; }
+:where(html:not(.in-kolibri), #hub-root) fieldset { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 1rem 1.2rem 1.2rem; margin: 0 0 1rem; }
+:where(html:not(.in-kolibri), #hub-root) legend { font-weight: 650; padding: 0 .4rem; }
 .field { display: grid; gap: .3rem; margin-top: .9rem; max-width: 32rem; }
 .field label { font-weight: 600; font-size: .92rem; }
 .field .help { color: var(--muted); font-size: .85rem; }
@@ -208,7 +208,7 @@ dl.kv dd { margin: 0; word-break: break-word; }
 ol.moves { margin: .3rem 0 0; padding-left: 1.2rem; font-size: .85rem; font-variant-numeric: tabular-nums; max-height: 14rem; overflow: auto; }
 
 /* ---------------------------------------------------------- lists, setup */
-textarea { font: .9rem/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); background: var(--surface);
+:where(html:not(.in-kolibri), #hub-root) textarea { font: .9rem/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink); background: var(--surface);
   border: 1px solid var(--line); border-radius: 8px; padding: .5rem .6rem; width: 100%; resize: vertical; }
 .field.wide { max-width: none; }
 .missing { font-size: .88rem; color: var(--muted); max-height: 8rem; overflow: auto; }
@@ -218,7 +218,7 @@ textarea { font: .9rem/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monos
 .setup-panel .row { margin-top: .75rem; }
 .install-result { margin-top: .6rem; font-size: .92rem; }
 .install-result.err { color: var(--danger); }
-input[type="file"] { padding: .35rem; max-width: 100%; }
+:where(html:not(.in-kolibri), #hub-root) input[type="file"] { padding: .35rem; max-width: 100%; }
 
 /* ------------------------------------------------------- open and close */
 .when { display: flex; flex-wrap: wrap; gap: .5rem; }
@@ -234,8 +234,8 @@ ul.packs li { margin: .15rem 0; }
    dark setting doesn't apply here, or the page would be dark inside a light Kolibri). Kolibri's own fonts apply. */
 html.in-kolibri { color-scheme: light; --radius: 8px; }
 html.in-kolibri body { background: var(--paper); font-size: 16px; }
-html.in-kolibri main { max-width: none; padding: 1.5rem 0 2rem; }
-@media (max-width: 600px) { html.in-kolibri main { padding-top: .5rem; } }
+html.in-kolibri main#view { max-width: none; padding: 1.5rem 0 2rem; }
+@media (max-width: 600px) { html.in-kolibri main#view { padding-top: .5rem; } }
 html.in-kolibri .bar { background: transparent; border: 0; min-height: 0; padding: 0; margin-bottom: .5rem; }
 html.in-kolibri .bar:empty, html.in-kolibri .bar-end .who { display: none; }
 html.in-kolibri .page-head h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: 0; }
@@ -245,11 +245,11 @@ html.in-kolibri .game, html.in-kolibri .panel, html.in-kolibri .empty {
   box-shadow: 0 1px 2px rgba(0,0,0,.14), 0 2px 1px -1px rgba(0,0,0,.12), 0 1px 3px rgba(0,0,0,.2);
 }
 html.in-kolibri .game-icon { border-radius: var(--radius); }
-html.in-kolibri button, html.in-kolibri .button { border-radius: 4px; min-height: 36px; padding: 0 1rem; font-weight: 700; font-size: .875rem; }
+html.in-kolibri :where(#hub-root) button, html.in-kolibri .button { border-radius: 4px; min-height: 36px; padding: 0 1rem; font-weight: 700; font-size: .875rem; }
 html.in-kolibri .primary { border: 0; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
 html.in-kolibri .quiet { padding: 0 .6rem; }
 /* The play page fills the window below Kolibri's app bar (and its tabs): app.js measures where it starts. */
-html.in-kolibri body.playing main { height: calc(100vh - var(--hub-top, 9rem)); padding: 0; }
+html.in-kolibri body.playing main#view { height: calc(100vh - var(--hub-top, 9rem)); padding: 0; }
 html.in-kolibri body:not(.playing) .bar { display: none; }
 html.in-kolibri body.playing .bar { padding: .25rem 0 .5rem; gap: .75rem; }
 
@@ -257,21 +257,21 @@ html.in-kolibri body.playing .bar { padding: .25rem 0 .5rem; gap: .75rem; }
 html.in-kolibri .crumbs { font-size: .875rem; }
 html.in-kolibri .crumbs a { color: var(--action); font-weight: 600; text-decoration: none; }
 html.in-kolibri .page-head p { color: var(--muted); }
-html.in-kolibri .boards, html.in-kolibri fieldset, html.in-kolibri .pick {
+html.in-kolibri .boards, html.in-kolibri :where(#hub-root) fieldset, html.in-kolibri .pick {
   border: 0; border-radius: var(--radius);
   box-shadow: 0 1px 2px rgba(0,0,0,.14), 0 2px 1px -1px rgba(0,0,0,.12), 0 1px 3px rgba(0,0,0,.2);
 }
 html.in-kolibri .panel { padding: 1rem 1.25rem; }
-html.in-kolibri legend { font-weight: 700; font-size: 1.05rem; padding: 0; margin-bottom: .25rem; float: left; width: 100%; }
-html.in-kolibri legend + * { clear: both; }
-html.in-kolibri th { color: var(--muted); font-weight: 700; font-size: .75rem; text-transform: none; border-bottom: 1px solid var(--line); }
-html.in-kolibri td { border-bottom: 1px solid var(--line); }
-html.in-kolibri tbody tr:hover td { background: var(--sunk); }
-html.in-kolibri select, html.in-kolibri input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), html.in-kolibri textarea {
+html.in-kolibri :where(#hub-root) legend { font-weight: 700; font-size: 1.05rem; padding: 0; margin-bottom: .25rem; float: left; width: 100%; }
+html.in-kolibri :where(#hub-root) legend + * { clear: both; }
+html.in-kolibri :where(#hub-root) th { color: var(--muted); font-weight: 700; font-size: .75rem; text-transform: none; border-bottom: 1px solid var(--line); }
+html.in-kolibri :where(#hub-root) td { border-bottom: 1px solid var(--line); }
+html.in-kolibri :where(#hub-root) tbody tr:hover td { background: var(--sunk); }
+html.in-kolibri :where(#hub-root) select, html.in-kolibri :where(#hub-root) input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), html.in-kolibri :where(#hub-root) textarea {
   border: 0; border-bottom: 1px solid var(--muted); border-radius: 2px 2px 0 0; background: var(--sunk); padding: .55rem .6rem;
 }
-html.in-kolibri select:focus, html.in-kolibri input:focus, html.in-kolibri textarea:focus { outline: 2px solid var(--action); outline-offset: 1px; }
-html.in-kolibri input[type="checkbox"], html.in-kolibri input[type="radio"] { accent-color: var(--action); width: 1.1rem; height: 1.1rem; }
+html.in-kolibri :where(#hub-root) select:focus, html.in-kolibri :where(#hub-root) input:focus, html.in-kolibri :where(#hub-root) textarea:focus { outline: 2px solid var(--action); outline-offset: 1px; }
+html.in-kolibri :where(#hub-root) input[type="checkbox"], html.in-kolibri :where(#hub-root) input[type="radio"] { accent-color: var(--action); width: 1.1rem; height: 1.1rem; }
 html.in-kolibri .tag { border-radius: 4px; font-weight: 600; font-size: .75rem; }
 html.in-kolibri .challenge { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 html.in-kolibri .board-link.current { box-shadow: inset 3px 0 0 var(--action); }
