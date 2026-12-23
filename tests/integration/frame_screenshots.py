@@ -18,12 +18,21 @@ SIZES = {"computer": {"width": 1280, "height": 900}, "phone": {"width": 390, "he
 USERS = {"learner": ("learner", "learner123"), "admin": ("admin", "admin123")}
 
 
-def sign_in(page, base, username, password):
+def sign_in(page, base, username, password, out):
     page.goto(base + "en/auth/#/signin")
     page.locator("#username input").wait_for(timeout=60000)
+    page.wait_for_timeout(1000)
     page.locator("#username input").fill(username)
-    page.locator("button.login-btn, .login-btn button, .login-btn").first.click()
-    page.locator("#password input").wait_for(timeout=30000)
+    page.locator("#username input").press("Enter")
+    try:
+        page.locator("#password input").wait_for(timeout=15000)
+    except Exception:
+        page.locator("button.login-btn, .login-btn button, .login-btn").first.click()
+        try:
+            page.locator("#password input").wait_for(timeout=15000)
+        except Exception:
+            page.screenshot(path=os.path.join(out, "debug-sign-in-%s.png" % username), full_page=True)
+            raise
     page.locator("#password input").fill(password)
     page.locator("#password input").press("Enter")
     page.wait_for_url(lambda url: "/auth/" not in url, timeout=60000)
@@ -47,7 +56,7 @@ def main(base, out, prefix):
                 errors = []
                 page.on("pageerror", lambda e: errors.append(str(e)))
                 page.on("console", lambda m: m.type == "error" and errors.append(m.text))
-                sign_in(page, base, username, password)
+                sign_in(page, base, username, password, out)
                 games_page(page, base)
                 framed = page.evaluate("() => document.documentElement.classList.contains('in-kolibri')")
                 name = "%s-games-%s-%s.png" % (prefix, who, size_name)
