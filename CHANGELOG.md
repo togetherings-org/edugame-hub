@@ -2,6 +2,8 @@
 
 ## 0.3.1
 
+- Smoke Signals is under Reading and writing on the website too, as well as Art and play: players write and guess phrases
+  (Kolibri's `writing` category).
 - **New names** (togetherings-org/plans#19): Wiki BLAZE is now Wiki Blaze (its tagline still says what the name stood for, Browsing Links A-to-Z Exploration), and the docs, Setup page and examples say Beacon Hunt, Lit Typing, Singe Maps, and Bobo na Mi. Ids, folders, saves, and scoreboards don't change.
 - Wiki BLAZE's icon draws its A and Z as shapes, not text, so they look the same on every device (Edugame Kit's docs/ICONS.md).
 - The repositories moved to the `togetherings-org` organization: the installer (`install.sh`), the release
