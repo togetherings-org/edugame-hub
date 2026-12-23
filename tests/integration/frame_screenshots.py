@@ -123,7 +123,9 @@ def main(base, out):
                 print(menu, flush=True)
                 # On a phone, the tabs that don't fit go in Kolibri's "More" menu
                 if size_name == "phone" and who == "admin":
-                    open_page(page, base, "#/games")
+                    page.reload()                            # closes the side menu
+                    page.locator("#view > *").first.wait_for(timeout=60000)
+                    page.wait_for_timeout(2000)
                     more = page.get_by_role("button", name=re.compile("more", re.I)).locator("visible=true")
                     if more.count():
                         try:
