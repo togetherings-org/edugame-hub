@@ -84,7 +84,9 @@ def swapper(icon):
     """For page.route: the games page as Kolibri sends it, with another icon in the menu entry's data."""
     def swap(route, request=None):
         response = route.fetch()
-        body = response.text().replace('"label":"Games"}', '"label":"Games","icon":%s}' % json.dumps(icon))
+        text = response.text()
+        body = text.replace('"label":"Games"}', '"label":"Games","icon":%s}' % json.dumps(icon))
+        print("  menu icon %s: %s" % (icon, "swapped" if body != text else "menu data not found"), flush=True)
         route.fulfill(response=response, body=body)
     return swap
 
@@ -154,9 +156,10 @@ def main(base, out):
         context = browser.new_context(viewport=SIZES["computer"])
         page = context.new_page()
         sign_in(page, base, "learner", "learner123")
-        page_url = re.compile(r".*/en/edugame_hub/$")
+        page_url = lambda url: url.split("#")[0].split("?")[0].endswith("/en/edugame_hub/")  # noqa: E731
         for icon in ICONS:
             page.route(page_url, swapper(icon))
+            page.goto("about:blank")                         # so the games page loads afresh
             open_page(page, base, "#/games")
             open_menu(page)
             page.screenshot(path=os.path.join(out, "menu-icon-%s.png" % icon), clip={"x": 0, "y": 0, "width": 300, "height": 330})
