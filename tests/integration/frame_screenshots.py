@@ -19,23 +19,18 @@ USERS = {"learner": ("learner", "learner123"), "admin": ("admin", "admin123")}
 
 
 def sign_in(page, base, username, password, out):
-    page.goto(base + "en/auth/#/signin")
-    page.locator("#username input").wait_for(timeout=60000)
-    page.wait_for_timeout(1000)
-    page.locator("#username input").fill(username)
-    page.locator("#username input").press("Enter")
-    try:
-        page.locator("#password input").wait_for(timeout=15000)
-    except Exception:
-        page.locator("button.login-btn, .login-btn button, .login-btn").first.click()
-        try:
-            page.locator("#password input").wait_for(timeout=15000)
-        except Exception:
-            page.screenshot(path=os.path.join(out, "debug-sign-in-%s.png" % username), full_page=True)
-            raise
-    page.locator("#password input").fill(password)
-    page.locator("#password input").press("Enter")
-    page.wait_for_url(lambda url: "/auth/" not in url, timeout=60000)
+    # Through Kolibri's own session API, as its sign-in page does. (Learners on this test device sign in with no
+    # password, so the sign-in page's steps differ between accounts.)
+    page.goto(base + "en/auth/")
+    facility = page.request.get(base + "api/public/v1/facility/").json()[0]["id"]
+    token = [c["value"] for c in page.context.cookies() if c["name"] == "csrftoken"][0]
+    r = page.request.post(
+        base + "api/auth/session/",
+        data={"username": username, "password": password, "facility": facility},
+        headers={"X-CSRFToken": token, "Referer": base + "en/auth/"},
+    )
+    if not r.ok:
+        raise SystemExit("couldn't sign in as %s: %s %s" % (username, r.status, r.text()[:200]))
 
 
 def games_page(page, base):
