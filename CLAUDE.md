@@ -37,6 +37,13 @@
 - A Server Game's page lives here (`games/<game>/`) when it shares only its service with the
   plugin (Wiki Blaze, Smoke Signals); it gets its own repository when it has its own tools,
   content or licensing (Beacon Hunt).
+- **This project's `status` issue has only its version, what's next, and what's done**, in under 2,000 characters.
+  Anything still to do gets its own issue, and reference goes in `docs/` (togetherings-org/plans' README, "Current
+  progress").
+- **New issues** get the labels in togetherings-org/plans' README: `planned` or `idea`, `from-owner` or `from-claude`,
+  and a kind when one fits (`bug`, `accessibility`, `translation`, `documentation`, `help wanted`).
+- **Test pictures never go in the repository** (`screenshots/`, `kolibri-screenshots/`,
+  `games-page-screenshots/`).
 - Writing style for anything users see: plain words, sentence case, active voice.
 - Beacon Hunt (github.com/togetherings-org/beacon-hunt) uses the photo-guess service; the photo-pack
   format in docs/PHOTO_PACKS.md is shared with its pack tool, so change both together.

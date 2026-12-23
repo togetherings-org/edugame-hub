@@ -31,6 +31,8 @@
   pages, and `Template:Periodic_table`). Ten titles written with `%` codes (such as `Gr%C3%A9vy%27s_zebra`) are written out, and 11 articles from openZIM's 2021 copy of the list that had dropped out because of misspelled titles are back, each with its subject. Every title is now the article's own title rather than a redirect to it, so no article is listed twice (199 repeats removed); six titles lost stray characters, and five articles Wikipedia has deleted are out. It now has 10,234 articles, the same as the ZIM made from it. docs/WIKI_BLAZE.md says how to make a Wikipedia for Schools ZIM from it
   with mwoffliner.
 - Wiki BLAZE and Smoke Signals each have an ACCESSIBILITY.md (what they do so that everyone can play, and their known gaps) and a `catalogue` section in their `edugame-hub.json` (both games, with Kolibri's categories and a subtitle) for the website.
+- Wiki Blaze and Smoke Signals: their descriptions start with what you do in the game. What the old names stood for is
+  still on their pages.
 
 ## 0.3.0
 
