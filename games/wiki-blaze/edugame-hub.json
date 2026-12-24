@@ -4,7 +4,7 @@
   "id": "org.togetherings.wiki-blaze",
   "version": "0.2.0",
   "title": "Wiki Blaze",
-  "description": "Browsing Links A-to-Z Exploration: get from one Wikipedia article to another by following links, in as few links as you can.",
+  "description": "Get from one Wikipedia article to another by following links, in as few links as you can.",
   "entry": "index.html",
   "language": "en",
   "requires_platform": ">=0.3",
@@ -55,5 +55,5 @@
     "Togetherings"
   ],
   "license": "MIT",
-  "catalogue": {"category": "game", "kolibri": {"categories": ["reading_comprehension"], "activities": ["explore", "read"]}, "themes": ["our-world"], "players": "solo", "try_next": ["beacon-hunt"], "subtitle": {"en": "Wikipedia link race", "fr": "Course de liens sur Wikipédia"}}
+  "catalogue": {"category": "game", "kolibri": {"categories": ["reading_comprehension"], "activities": ["explore", "read"]}, "themes": ["our-world"], "players": "solo", "subtitle": {"en": "Wikipedia link race", "fr": "Course de liens sur Wikipédia"}}
 }

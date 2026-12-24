@@ -4,7 +4,7 @@
   "id": "org.togetherings.smoke-signals",
   "version": "0.2.0",
   "title": "Smoke Signals",
-  "description": "Sketches Morph Oddly, Kindling Excitement: write something, draw it, guess it, and pass it on. See how far each idea drifts by the end.",
+  "description": "Write something, draw it, guess it, and pass it on. See how far each idea drifts by the end.",
   "entry": "index.html",
   "language": "en",
   "requires_platform": ">=0.3",

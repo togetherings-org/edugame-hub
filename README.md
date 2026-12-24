@@ -1,4 +1,4 @@
-# Edugame Hub
+# <img src="https://faya.games/brand/edugame-hub.svg" alt="" width="32" height="32"> Edugame Hub
 
 Edugame Hub is a plugin for [Kolibri](https://learningequality.org/kolibri/) that adds a games
 page, scoreboards, challenges, and multiplayer games. It also runs on its own, without Kolibri
@@ -7,9 +7,10 @@ with [Edugame Kit](https://github.com/togetherings-org/edugame-kit) and
 [Edugame Template](https://github.com/togetherings-org/edugame-template). It works fully offline and
 is built with [Internet-in-a-Box](https://internet-in-a-box.org/) in mind.
 
-- Edugame Hubs site: <https://faya.togetherings.org/edugame-hub/>
-- Kit docs and examples: <https://faya.togetherings.org/edugame-kit/>
-- All our games and tools: <https://faya.togetherings.org/>
+- Edugame Hub's site: <https://faya.games/edugame-hub/>
+- Kit docs and examples: <https://faya.games/edugame-kit/>
+- All our games and tools: <https://faya.games/>
+- What's next: [Edugame Hub's plans](https://faya.games/plans/#edugame-hub)
 
 Edugame Hub is made by [Togetherings](https://github.com/togetherings-org), the makers of Faya Games.
 It's an independent project, not made by or connected with Learning Equality, the makers of
@@ -178,3 +179,7 @@ Kolibri, and the installer on an IIAB-like system for every pull request.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+Used to run games from [Faya Games](https://faya.games/), a project by [Togetherings](https://github.com/togetherings-org).
